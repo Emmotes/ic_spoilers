@@ -105,8 +105,8 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         }
     ],
     "requirements": [],
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 19582,
+    "large_graphic_id": 19578,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -159,8 +159,8 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         }
     ],
     "requirements": [],
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 5870,
+    "large_graphic_id": 5871,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -206,8 +206,8 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         }
     ],
     "requirements": [],
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 5872,
+    "large_graphic_id": 5873,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -300,7 +300,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 1995,
-    "large_graphic_id": 0,
+    "large_graphic_id": 1995,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -351,7 +351,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 1995,
-    "large_graphic_id": 0,
+    "large_graphic_id": 1995,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -390,7 +390,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 1996,
-    "large_graphic_id": 0,
+    "large_graphic_id": 1996,
     "properties": {
         "is_formation_ability": true,
         "show_incoming": false,
@@ -427,7 +427,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 1996,
-    "large_graphic_id": 0,
+    "large_graphic_id": 1996,
     "properties": {
         "is_formation_ability": true,
         "show_incoming": false,
@@ -464,7 +464,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 1996,
-    "large_graphic_id": 0,
+    "large_graphic_id": 1996,
     "properties": {
         "is_formation_ability": true,
         "show_incoming": false,
