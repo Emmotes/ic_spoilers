@@ -6,9 +6,15 @@ We've been told a rework to the Trials and Legendaries systems are in the works 
 
 Below are all the data we have for these reworks.
 
-# Dev Insights Comments
+# Official Comments
 
-## 17 September 2026
+## 2 December 2026 (Roadmap Stream)
+
+- Internal testing will begin some time during December and continue into 2027.
+- CNE will be widely previewing the new systems at least one month before rollout to ensure everyone knows what will be arriving.
+- The existing Trials system will be disabled a couple of weeks before the new system is released.
+
+## 17 September 2026 (Dev Insights)
 
 1. Blood Vials will not be a thing after the rework. Ordinary ones will "poof" away and paid-for Prismatic Vials will "poof" away and turn into Platinum.
 2. Upgrading legendaries will no longer cost favour. In response to this - the current design has Thellora getting three new feats. One of each uncommon rare and epic and they will add one two and three zones to her skip respectively. You will apparently be able to equip multiple of these at the same time which will allow for a variance of 0-6 extra zones.
@@ -123,6 +129,45 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 
 > "key": "recall_hero_confirmation",  
 > "contents": "Recall $heroName from this mission?"
+
+> "key": "trials2_stat_missions_completed",  
+> "contents": "Missions Completed"
+
+> "key": "trials2_stat_epic_missions_completed",  
+> "contents": "Epic Missions Completed"
+
+> "key": "trials2_stat_epic_cooldowns_skipped",  
+> "contents": "Epic Cooldowns Skipped"
+
+> "key": "trials2_stat_epic_mission_difficulty",  
+> "contents": "Epic Mission Difficulty"
+
+> "key": "trials2_stat_total_damage_dealt",  
+> "contents": "Total Damage Dealth"
+
+> "key": "trials2_stat_lifetime_mission_success",  
+> "contents": "Lifetime Mission Success"
+
+> "key": "trials2_stat_lifetime_scales_earned",  
+> "contents": "Lifetime Scales Earned"
+
+> "key": "trials2_stat_arcana_chests_opened",  
+> "contents": "Arcana Chests Opened"
+
+> "key": "trials2_stat_arcana_chest_resets",  
+> "contents": "Arcana Chest Resets"
+
+> "key": "trials2_stat_total_arcana_ilvls",  
+> "contents": "Total Arcana iLvls"
+
+> "key": "trials2_stat_arcana_disenchanted",  
+> "contents": "Arcama Disenchanted"
+
+> "key": "trials2_stat_lifetime_incarnum_earned",  
+> "contents": "Lifetime Incarnum Earned"
+
+> "key": "trials2_stat_scales_earned",  
+> "contents": "Scales Earned"
 
 [Back to Top](#top)
 
