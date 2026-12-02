@@ -151,10 +151,10 @@ Skins that are upcoming. Most skins are real money purchases only.
             Gingerbread Gromma
         </span>
         <span class="skinTableSource">
-            Newsletter (Guess)
+            Newsletter
         </span>
         <span class="skinTableCost">
-            Free?
+            Free
         </span>
         <span class="skinTableDate">
             23 Dec 2026
