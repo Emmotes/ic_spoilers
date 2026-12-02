@@ -119,7 +119,7 @@ These are the new event champions that are upcoming and all the information we k
                 <span class="indexChampionTableNoLink">Half-Elf (Guess)</span>
             </span>
             <span class="indexChampionTableEvent">
-                <span class="indexChampionTableNoLink">Festival of Fools - 7 April 2027 (Guess)</span>
+                <span class="indexChampionTableNoLink">The Great Modron March - 5 May 2027 (Guess)</span>
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
@@ -646,7 +646,7 @@ Events will have either one rework OR three rebalances.
 </span>
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" style="padding-left:8px">
-## Festival of Fools - 7 April 2027 (Guess)
+## The Great Modron March - 5 May 2027 (Guess)
 <span class="indexChampionTableColumn" style="margin:-15px 0 -20px -8px">
 {::nomarkdown}
 <a href="breezy.html">

@@ -35,11 +35,6 @@ Riverwind will be a new champion in the Fleetswake event on 3 March 2027.
 # Formation
 
 Unknown.
-{% comment %}
-<span class="formationBorder">
-    ![Formation Layout](images/riverwind/formation.png)
-</span>
-{% endcomment %}
 
 # Attacks
 
