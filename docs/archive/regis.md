@@ -17,7 +17,7 @@ As a poor urchin on the streets of Calimport, Regis quickly learned that surviva
 
 # Changes
 
-Regis will be a reworked champion in the Simril event on 2 December 2026.
+Regis will be a reworked champion in the Wintershield event on 6 January 2027.
 
 Only abilities that have seen some changes will be displayed here - and be aware that there's a lot of guesswork involved. Some abilities may not have names - some may have the *wrong* names - or specialisations might not be marked as such - etc.. Focus on the effect data itself.
 
