@@ -5,13 +5,13 @@
 </span>
 {% endcomment %}
 
-# Full Name If Applicable - Remove If Not
+# Riverwind
 
 [Riverwind - Dragonlace Fandom Wiki](https://dragonlance.fandom.com/wiki/Riverwind){:target="_blank"}
 
 # Basic Information
 
-Full Name If Applicable - Remove If Not will be a new champion in the Fleetswake event on 3 March 2027.
+Riverwind will be a new champion in the Fleetswake event on 3 March 2027.
 
 <span class="champStatsTableGridSmall">
   <span>**Seat**:</span>

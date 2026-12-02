@@ -117,7 +117,7 @@ These are the new event champions that are upcoming and all the information we k
         </span>
         <span class="indexChampionTableInfo">
             <span class="indexChampionTableChampion">
-                Full Name If Applicable - Remove If Not
+                Riverwind
             </span>
             <span class="indexChampionTableEvent">
                 <span class="indexChampionTableNoLink">Human Ranger of Heroes of the Lance (Guess)</span>
@@ -792,7 +792,7 @@ Events will have either one rework OR three rebalances.
         </span>
         <span class="indexChampionTableInfo">
             <span class="indexChampionTableChampion">
-                Full Name If Applicable - Remove If Not
+                Riverwind
             </span>
             <span class="indexChampionTableEvent">
                 <span class="indexChampionTableNoLink">Human Ranger of Heroes of the Lance (Guess)</span>
