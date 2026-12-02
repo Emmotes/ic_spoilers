@@ -27,14 +27,14 @@ These are the new event champions that are upcoming and all the information we k
 {:/nomarkdown}
     <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
-            ![Tanthalas Half-Elven Portrait Icon](images/tanis/portrait.png)
+            ![Tanis Portrait Icon](images/tanis/portrait.png)
         </span>
         <span class="indexChampionTableInfo">
             <span class="indexChampionTableChampion">
-                Tanthalas Half-Elven
+                Tanis
             </span>
             <span class="indexChampionTableEvent">
-                <span class="indexChampionTableNoLink">Half-Elf Fighter of Heroes of the Lance (Guess)</span>
+                <span class="indexChampionTableNoLink">Half-Elf Fighter of Heroes of the Lance</span>
             </span>
             <span class="indexChampionTableEvent">
                 <span class="indexChampionTableNoLink">Simril - 2 December 2026</span>
@@ -73,7 +73,7 @@ These are the new event champions that are upcoming and all the information we k
             ![Melee Attack Icon](images/general/icon_melee.png)
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            New ⭐
+            New ⭐<br>Roadmapped 🗺️
         </span>
     </span>
 {::nomarkdown}
@@ -97,8 +97,37 @@ These are the new event champions that are upcoming and all the information we k
                 <span class="indexChampionTableNoLink">Grand Revel - 3 February 2027</span>
             </span>
         </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            New ⭐
+            New ⭐<br>Roadmapped 🗺️
+        </span>
+    </span>
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+{::nomarkdown}
+<a href="riverwind.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
+        <span class="indexChampionTableIcon">
+            ![Unknown or Missing Portrait Icon](images/general/unknown_champion.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Full Name If Applicable - Remove If Not
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Ranger of Heroes of the Lance (Guess)</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Fleetswake - 3 March 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            New ⭐<br>Roadmapped 🗺️
         </span>
     </span>
 {::nomarkdown}
@@ -119,7 +148,7 @@ These are the new event champions that are upcoming and all the information we k
                 <span class="indexChampionTableNoLink">Half-Elf (Guess)</span>
             </span>
             <span class="indexChampionTableEvent">
-                <span class="indexChampionTableNoLink">Fleetswake - 3 March 2027 (Guess)</span>
+                <span class="indexChampionTableNoLink">Festival of Fools - 7 April 2027 (Guess)</span>
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
@@ -243,7 +272,7 @@ Events will have either one rework OR three rebalances.
             ![Magic Attack Icon](images/general/icon_magic.png)
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
 {::nomarkdown}
@@ -271,7 +300,7 @@ Events will have either one rework OR three rebalances.
             ![Melee Attack Icon](images/general/icon_melee.png)
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
 {::nomarkdown}
@@ -299,12 +328,145 @@ Events will have either one rework OR three rebalances.
             ![Ranged Attack Icon](images/general/icon_ranged.png)
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
 {::nomarkdown}
 </a>
 {:/nomarkdown}
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Fen Portrait Icon](images/fen/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Fen
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Dhampir Elf (Drow) Warlock / Rogue of Black Dice Society</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Grand Revel - 3 February 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Paultin Seppa Portrait Icon](images/paultin/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Paultin Seppa
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Bard of Waffle Crew</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Grand Revel - 3 February 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+            ![Ranged Attack Icon](images/general/icon_ranged.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Vi Portrait Icon](images/vi/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Vi
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Gnome Artificer of Acquisitions Incorporated</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Grand Revel - 3 February 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Ranged Attack Icon](images/general/icon_ranged.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![The Black Viper Portrait Icon](images/blackviper/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                The Black Viper
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Rogue</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Fleetswake - 3 March 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Nrakk Portrait Icon](images/nrakk/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Nrakk
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Githzerai Monk</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Fleetswake - 3 March 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Orisha Portrait Icon](images/orisha/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Orisha
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Aasimar Cleric / Bard of Sirens of the Realms</span>
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Fleetswake - 3 March 2027</span>
+            </span>
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+    </span>
 </span>
 
 {::nomarkdown}
@@ -326,14 +488,14 @@ Events will have either one rework OR three rebalances.
 {:/nomarkdown}
     <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
-            ![Tanthalas Half-Elven Portrait Icon](images/tanis/portrait.png)
+            ![Tanis Portrait Icon](images/tanis/portrait.png)
         </span>
         <span class="indexChampionTableInfo">
             <span class="indexChampionTableChampion">
-                Tanthalas Half-Elven
+                Tanis
             </span>
             <span class="indexChampionTableEvent">
-                <span class="indexChampionTableNoLink">Half-Elf Fighter of Heroes of the Lance (Guess)</span>
+                <span class="indexChampionTableNoLink">Half-Elf Fighter of Heroes of the Lance</span>
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
@@ -443,7 +605,7 @@ Events will have either one rework OR three rebalances.
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            New ⭐
+            New ⭐<br>Roadmapped 🗺️
         </span>
         <span class="indexChampionTableAttack">
             ![Melee Attack Icon](images/general/icon_melee.png)
@@ -468,7 +630,7 @@ Events will have either one rework OR three rebalances.
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
         <span class="indexChampionTableAttack">
             ![Melee Attack Icon](images/general/icon_melee.png)
@@ -493,7 +655,7 @@ Events will have either one rework OR three rebalances.
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
         <span class="indexChampionTableAttack">
             ![Ranged Attack Icon](images/general/icon_ranged.png)
@@ -518,7 +680,7 @@ Events will have either one rework OR three rebalances.
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            Rebalance 🛠️
+            Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
         <span class="indexChampionTableAttack">
             ![Magic Attack Icon](images/general/icon_magic.png)
@@ -548,16 +710,162 @@ Events will have either one rework OR three rebalances.
             </span>
         </span>
         <span class="indexChampionTableType indexChampionTableNoLink">
-            New ⭐
+            New ⭐<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+            ![Melee Attack Icon](images/general/icon_melee.png)
         </span>
     </span>
 {::nomarkdown}
 </a>
 {:/nomarkdown}
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Paultin Seppa Portrait Icon](images/paultin/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Paultin Seppa
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Bard of Waffle Crew</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+            ![Ranged Attack Icon](images/general/icon_ranged.png)
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Vi Portrait Icon](images/vi/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Vi
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Gnome Artificer of Acquisitions Incorporated</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Ranged Attack Icon](images/general/icon_ranged.png)
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Fen Portrait Icon](images/fen/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Fen
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Dhampir Elf (Drow) Warlock / Rogue of Black Dice Society</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+    </span>
 </span>
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" style="padding-left:8px">
-## Fleetswake - 3 March 2027 (Guess)
+## Fleetswake - 3 March 2027
+<span class="indexChampionTableColumn" style="margin:-15px 0 -20px -8px">
+{::nomarkdown}
+<a href="riverwind.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
+        <span class="indexChampionTableIcon">
+            ![Unknown or Missing Portrait Icon](images/general/unknown_champion.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Full Name If Applicable - Remove If Not
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Ranger of Heroes of the Lance (Guess)</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            New ⭐<br>Roadmapped 🗺️
+        </span>
+    </span>
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Nrakk Portrait Icon](images/nrakk/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Nrakk
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Githzerai Monk</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![The Black Viper Portrait Icon](images/blackviper/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                The Black Viper
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Human Rogue</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Melee Attack Icon](images/general/icon_melee.png)
+        </span>
+    </span>
+    <span class="indexChampionTableRowNoHover">
+        <span class="indexChampionTableIcon">
+            ![Orisha Portrait Icon](images/orisha/portrait.png)
+        </span>
+        <span class="indexChampionTableInfo">
+            <span class="indexChampionTableChampion">
+                Orisha
+            </span>
+            <span class="indexChampionTableEvent">
+                <span class="indexChampionTableNoLink">Aasimar Cleric / Bard of Sirens of the Realms</span>
+            </span>
+        </span>
+        <span class="indexChampionTableType indexChampionTableNoLink">
+            Rebalance 🛠️<br>Roadmapped 🗺️
+        </span>
+        <span class="indexChampionTableAttack">
+            ![Magic Attack Icon](images/general/icon_magic.png)
+        </span>
+    </span>
+</span>
+</div></div>
+<div markdown="1" class="abilityBorder"><div markdown="1" style="padding-left:8px">
+## Festival of Fools - 7 April 2027 (Guess)
 <span class="indexChampionTableColumn" style="margin:-15px 0 -20px -8px">
 {::nomarkdown}
 <a href="breezy.html">
@@ -596,7 +904,7 @@ Miscellaneous spoilers with due dates.
 
 * Winterfest Celebration - 2 December 2026
 * [Unknown Exclusive Giveaway](platform_giveaway_797.md) - 10 December 2026
-* Emergence 18 - 30 December 2026
+* [Emergence 18](emergence_18.md) - 30 December 2026
 * [Trials & Legendaries](trialsLegs.md) - ???
 
 # Misc
