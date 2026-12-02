@@ -79,6 +79,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "total_title": "Gold Collected Bonus",
             "stacks_on_trigger": "will_stack_manually",
             "use_computed_amount_for_description": true,
+            "stack_string_newline": true,
             "desc_forced_order": 1
         }
     ],
@@ -185,7 +186,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "max_stacks": 20,
             "more_triggers": [
                 {
-                    "trigger": "area_changed",
+                    "trigger": "boss_area_complete",
                     "action": {
                         "type": "reduce_percent",
                         "percent": 100
@@ -228,7 +229,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         {
             "effect_string": "buff_upgrade,400,21689,0",
             "off_when_benched": true,
-            "show_stacks": true,
+            "show_stacks": false,
             "amount_func": "mult",
             "show_bonus": true,
             "stack_func": "per_hero_attribute",
@@ -237,7 +238,23 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "post_process_expr": "input * min(1, max(0, input - stack_threshold))",
             "amount_updated_listeners": [
                 "slot_changed"
-            ]
+            ],
+            "desc_forced_order": 2
+        },
+        {
+            "effect_string": "do_nothing,0",
+            "off_when_benched": true,
+            "show_stacks": true,
+            "amount_func": "mult",
+            "show_bonus": false,
+            "stack_func": "per_hero_attribute",
+            "stack_title": "Champions Affected By Paid Up Front",
+            "per_hero_expr": "NumUpgradeEffectsAppliedToHero(21689) > 0",
+            "amount_updated_listeners": [
+                "slot_changed"
+            ],
+            "stack_string_newline": true,
+            "desc_forced_order": 1
         }
     ],
     "requirements": [],
@@ -277,7 +294,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         {
             "effect_string": "buff_upgrade,500,21689,0",
             "off_when_benched": true,
-            "show_stacks": true,
+            "show_stacks": false,
             "amount_func": "mult",
             "show_bonus": true,
             "stack_func": "per_hero_attribute",
@@ -286,7 +303,23 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "post_process_expr": "input * min(1, max(0, input - stack_threshold))",
             "amount_updated_listeners": [
                 "slot_changed"
-            ]
+            ],
+            "desc_forced_order": 2
+        },
+        {
+            "effect_string": "do_nothing,0",
+            "off_when_benched": true,
+            "show_stacks": true,
+            "amount_func": "mult",
+            "show_bonus": false,
+            "stack_func": "per_hero_attribute",
+            "stack_title": "Champions Affected By Paid Up Front",
+            "per_hero_expr": "NumUpgradeEffectsAppliedToHero(21689) > 0",
+            "amount_updated_listeners": [
+                "slot_changed"
+            ],
+            "stack_string_newline": true,
+            "desc_forced_order": 1
         }
     ],
     "requirements": [],
@@ -326,7 +359,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         {
             "effect_string": "buff_upgrade,600,21689,0",
             "off_when_benched": true,
-            "show_stacks": true,
+            "show_stacks": false,
             "amount_func": "mult",
             "show_bonus": true,
             "stack_func": "per_hero_attribute",
@@ -335,7 +368,22 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "post_process_expr": "input * min(1, max(0, input - stack_threshold))",
             "amount_updated_listeners": [
                 "slot_changed"
-            ]
+            ],
+            "desc_forced_order": 2
+        },
+        {
+            "effect_string": "do_nothing,0",
+            "off_when_benched": true,
+            "show_stacks": true,
+            "amount_func": "mult",
+            "show_bonus": false,
+            "stack_func": "per_hero_attribute",
+            "stack_title": "Champions Affected By Paid Up Front",
+            "per_hero_expr": "NumUpgradeEffectsAppliedToHero(21689) > 0",
+            "amount_updated_listeners": [
+                "slot_changed"
+            ],
+            "desc_forced_order": 1
         }
     ],
     "requirements": [],
@@ -375,7 +423,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         {
             "effect_string": "buff_upgrade,700,21689,0",
             "off_when_benched": true,
-            "show_stacks": true,
+            "show_stacks": false,
             "amount_func": "mult",
             "show_bonus": true,
             "stack_func": "per_hero_attribute",
@@ -384,7 +432,22 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "post_process_expr": "input * min(1, max(0, input - stack_threshold))",
             "amount_updated_listeners": [
                 "slot_changed"
-            ]
+            ],
+            "desc_forced_order": 2
+        },
+        {
+            "effect_string": "do_nothing,0",
+            "off_when_benched": true,
+            "show_stacks": true,
+            "amount_func": "mult",
+            "show_bonus": false,
+            "stack_func": "per_hero_attribute",
+            "stack_title": "Champions Affected By Paid Up Front",
+            "per_hero_expr": "NumUpgradeEffectsAppliedToHero(21689) > 0",
+            "amount_updated_listeners": [
+                "slot_changed"
+            ],
+            "desc_forced_order": 1
         }
     ],
     "requirements": [],
@@ -417,7 +480,8 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     },
     "effect_keys": [
         {
-            "effect_string": "buff_upgrade,1500,3326"
+            "effect_string": "buff_upgrade,1500,21689,0",
+            "off_when_benched": true
         }
     ],
     "requirements": [],
@@ -480,7 +544,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Specialisation: Unknown** (Guess)
-> The effect of Paid Up-Front is increased by 100% for each Champion in the formation with a CHA score of 12 or lower.
+> The effect of Paid Up-Front is increased by 150% for each Champion in the formation with a CHA score of 12 or lower.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -493,7 +557,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrade,100,21689",
+            "effect_string": "buff_upgrade,150,21689",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "GetStat(`cha`)<=12",
             "amount_func": "mult",
@@ -525,7 +589,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Specialisation: Unknown** (Guess)
-> The effect of Paid Up-Front is increased by 100% for each Champion in the formation from the Acquisitions Incorporated or The "C"-Team affiliations.
+> The effect of Paid Up-Front is increased by 125% for each Champion in the formation from the Acquisitions Incorporated or The "C"-Team affiliations.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -538,7 +602,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrade,100,21689",
+            "effect_string": "buff_upgrade,125,21689",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "HasTag(`acqinc`) || HasTag(`cteam`)",
             "amount_func": "mult",
