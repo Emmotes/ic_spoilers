@@ -165,8 +165,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
-        "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
+        "per_effect_index_bonuses": true
     }
 }
 </pre>
@@ -281,8 +280,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 0,
-        "retain_on_slot_changed": true
+        "default_bonus_index": 0
     }
 }
 </pre>
@@ -307,7 +305,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrade,200,7535"
+            "effect_string": "buff_upgrade,200,21672"
         }
     ],
     "requirements": "",
@@ -335,7 +333,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "id": 3113,
     "flavour_text": "",
     "description": {
-        "desc": "Each time Gazrick applies a stack of Armor Ablation, the effect of Frosty Friendship is increased by $amount%, stacking multiplicatively up to $max_stacks times. Stacks reset when changing areas."
+        "desc": "Each time Gazrick applies a stack of Armor Ablation, the effect of Frosty Friendship is increased by $(not_buffed amount)%, stacking multiplicatively up to $max_stacks times. Stacks reset when changing areas."
     },
     "effect_keys": [
         {
@@ -441,7 +439,8 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "formation_circle_icon": false
+        "formation_circle_icon": false,
+        "default_bonus_index": 0
     }
 }
 </pre>
