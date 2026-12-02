@@ -160,7 +160,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 # Abilities
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Blue Crystal Benediction** (Guess)
 > Goldmoon gains one stack of Benediction for each Champion adjacent to her. She increases the damage of those Champions by 100% for each stack of Benediction she has, stacking multiplicatively. Other abilities also increase her Benediction stacks.
 
 <span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
@@ -376,7 +376,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Mantle of Protection** (Guess)
 > Goldmoon blesses her allies with a Mantle of Protection. When any Champion in the formation is damaged, they can't take damage greater than 40% of their maximum health in a single hit.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -613,43 +613,6 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
-        "owner_use_outgoing_description": true,
-        "indexed_effect_properties": true,
-        "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
-    }
-}
-</pre>
-</p>
-</details>
-</div></div>
-
-<div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
-> The power of the Blue Crystal Staff stuns all enemies and pushes them to the edge of the screen, then revives all defeated Champions and escort NPCs in the formation and makes the formation invulnerable for 12 seconds. This ultimate can activate only once per area, and does so automatically if Goldmoon is defeated and it is not on cooldown.
-<details><summary><em>Raw Data</em></summary>
-<p>
-<pre>
-{
-    "id": 3204,
-    "flavour_text": "",
-    "description": {
-        "desc": "The power of the Blue Crystal Staff stuns all enemies and pushes them to the edge of the screen, then revives all defeated Champions and escort NPCs in the formation and makes the formation invulnerable for 12 seconds. This ultimate can activate only once per area, and does so automatically if Goldmoon is defeated and it is not on cooldown."
-    },
-    "effect_keys": [
-        {
-            "effect_string": "set_ultimate_attack,1024"
-        },
-        {
-            "effect_string": "goldmoon_ultimate_handler",
-            "off_when_benched": true
-        }
-    ],
-    "requirements": [],
-    "graphic_id": 0,
-    "large_graphic_id": 0,
-    "properties": {
-        "is_formation_ability": true,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
