@@ -855,6 +855,23 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Tanis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Everstrong Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2885**Everstrong (Tanis)**Perhaps I'll shave. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span><code>effect_def,3098</code></span>Everstrong
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Van Richten</span>
         </span>
         <span class="featTableIcon4">
@@ -947,6 +964,23 @@ These are the feats that have been filtered out of the list above due to having 
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">Adjacent Dwarves grant an additional stack for Flint's Forged Bonds ability.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Tanis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Deserving to Rule Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2888**Deserving to Rule (Tanis)**Don't. I've gotten used to it. ~Laurana<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Two Worlds Specialization by 20% for each elf Champion in the formation, stacking additively.</span><code>effect_def,3101</code></span>Deserving to Rule
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Tanis' Two Worlds Specialization by 20% for each elf Champion in the formation, stacking additively.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
