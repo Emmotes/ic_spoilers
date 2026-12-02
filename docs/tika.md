@@ -64,7 +64,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 {
     "id": 1017,
     "name": "Improvised Attack",
-    "description": "Tika takes a swing at the nearest enemy with whatever implement she happens to have on hand. ",
+    "description": "Tika takes a swing at the nearest enemy with whatever implement she happens to have on hand.",
     "long_description": "",
     "graphic_id": 0,
     "target": "front",
@@ -180,7 +180,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3120,
     "flavour_text": "",
     "description": {
-        "desc": "Tika may be used in any adventure or variant if Caramon is already in the formation, even if the Patron or variant restrictions would forbid it. Likewise, if Tika is in the formation, then Caramon may be used as well. "
+        "desc": "Tika may be used in any adventure or variant if Caramon is already in the formation, even if the Patron or variant restrictions would forbid it. Likewise, if Tika is in the formation, then Caramon may be used as well."
     },
     "effect_keys": [
         {
@@ -198,6 +198,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 0,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -227,11 +228,12 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "off_when_benched": true,
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
-            "per_hero_expr": "hero_positional_formation_abilities",
+            "per_hero_expr": "hero_positional_formation_abilities + 1",
+            "only_count_targets": true,
             "targets": [
                 "all"
             ],
-            "override_key_desc": "Increases the damage of $target by $(not_buffed amount)% for each positional buff affecting them",
+            "override_key_desc": "Increases the damage of $target by $(amount)%. This effect is increased by $(not_buffed amount)% for each positional buff affecting them",
             "per_hero_targets": [
                 "effect_key_slot"
             ],
@@ -244,7 +246,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "show_stacks": false,
             "show_stats_on_owner": true,
             "show_stats_on_receiver": true,
-            "show_bonus_on_receiver_only": true
+            "show_bonus_on_receiver_only": true,
+            "desc_stack_offset": -1
         },
         {
             "effect_string": "do_nothing",
@@ -255,6 +258,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "targets": [
                 "all"
             ],
+            "only_count_targets": true,
             "stack title": "Positional Buffs",
             "show_stacks": true,
             "show_bonus": false
@@ -265,7 +269,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31701,
     "properties": {
         "is_formation_ability": true,
-        "owner_use_outgoing_description": true,
+        "formation_circle_icon": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -279,8 +283,6 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Spirited Defiance** (Guess)
 > When Tika attacks an enemy that has attacked a Champion in the formation or been on screen for at least 15 seconds, that enemy gains a Defiance stack. Each Defiance stack causes that enemy to take 100% additional damage from all Champions' attacks, stacking multiplicatively to a maximum of 10 stacks.
-
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -288,7 +290,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3122,
     "flavour_text": "",
     "description": {
-        "pre": "When Tika attacks an enemy that has attacked a Champion in the formation or been on screen for at least $time___2 seconds, that enemy gains a Defiance stack. Each Defiance stack causes that enemy to take $amount% additional damage from all Champions' attacks, stacking multiplicatively to a maximum of $max_stacks___2 stacks. ",
+        "pre": "When Tika attacks an enemy that has attacked a Champion in the formation or been on screen for at least $time___2 seconds, that enemy gains a Defiance stack. Each Defiance stack causes that enemy to take $amount% additional damage from all Champions' attacks, stacking multiplicatively to a maximum of $max_stacks___2 stacks.",
         "post": {
             "conditions": [
                 {
@@ -309,6 +311,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "off_when_benched": true,
             "max_stacks": 10,
             "time": 15,
+            "show_stack_post_amounts": true,
             "debuffing_attack_ids": [
                 1017
             ],
@@ -328,7 +331,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
                 }
             ],
             "debuff_before_damage": true,
-            "show_bonus": true
+            "show_bonus": false
         }
     ],
     "requirements": "",
@@ -336,10 +339,11 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31702,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
+        "default_bonus_index": 1
     }
 }
 </pre>
@@ -408,6 +412,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31700,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -429,18 +434,13 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3134,
     "flavour_text": "",
     "description": {
-        "desc": "When Tika attacks an enemy with segmented health, the cooldown of her ultimate ability is reduced by 10 seconds. "
+        "desc": "When Tika attacks an enemy with segmented health, the cooldown of her ultimate ability is reduced by 10 seconds."
     },
     "effect_keys": [
         {
             "effect_string": "tika_adaptive_attack",
+            "override_key_desc": "When Tika attacks an enemy with segmented health, the cooldown of her ultimate ability is reduced by 10 seconds",
             "mode": "breaking"
-        },
-        {
-            "effect_string": "tika_breaker",
-            "targets": [
-                "all"
-            ]
         }
     ],
     "requirements": "",
@@ -449,7 +449,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Breaker",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -475,13 +477,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "effect_keys": [
         {
             "effect_string": "tika_adaptive_attack",
+            "override_key_desc": "When Tika attacks an enemy that is stunned, the duration of the stun is extended by 2 seconds.",
             "mode": "control"
-        },
-        {
-            "effect_string": "tika_control",
-            "targets": [
-                "all"
-            ]
         }
     ],
     "requirements": "",
@@ -490,7 +487,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Control",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -511,18 +510,13 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3136,
     "flavour_text": "",
     "description": {
-        "desc": "When Tika attacks an enemy that is affected by a Debuff effect she decreases the current attack cooldown of all Debuff Champions by 1 second. "
+        "desc": "When Tika attacks an enemy that is affected by a Debuff effect she decreases the current attack cooldown of all Debuff Champions by 1 second."
     },
     "effect_keys": [
         {
             "effect_string": "tika_adaptive_attack",
+            "override_key_desc": "When Tika attacks an enemy that is affected by a Debuff effect she decreases the current attack cooldown of all Debuff Champions by 1 second.",
             "mode": "debuff"
-        },
-        {
-            "effect_string": "tika_debuff",
-            "targets": [
-                "all"
-            ]
         }
     ],
     "requirements": "",
@@ -531,7 +525,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Debuff",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -552,23 +548,18 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3137,
     "flavour_text": "",
     "description": {
-        "desc": "Tika's base attack cooldown is quickened to match that of the fastest attacking Champion in the formation. "
+        "desc": "Tika's base attack cooldown is quickened to match that of the fastest attacking Champion in the formation."
     },
     "effect_keys": [
         {
             "effect_string": "base_attack_cooldown_override,0.01",
             "amount_func": "add",
             "stack_func": "per_hero_attribute",
-            "per_hero_expr": "as_int(hero_id == 183) * min(base_attack_cooldown, AggregateHeroExpressionsByTarget(`all`, `base_attack_cooldown`, `min`)) / 0.01)",
+            "per_hero_expr": "as_int(hero_id == 183) * (min(6.0, AggregateHeroExpressionsByTarget(`all`, `base_attack_cooldown + 0.005`, `min`)) / 0.01)",
+            "use_escort": false,
             "amount_updated_listeners": [
                 "slot_changed",
                 "base_attack_cooldown_changed"
-            ]
-        },
-        {
-            "effect_string": "tika_dps",
-            "targets": [
-                "all"
             ]
         }
     ],
@@ -578,7 +569,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "DPS",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -599,18 +592,13 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3138,
     "flavour_text": "",
     "description": {
-        "desc": "When Tika attacks an enemy, that enemy immediately drops 5% of the gold it would reward when defeated. "
+        "desc": "When Tika attacks an enemy, that enemy immediately drops 5% of the gold it would reward when defeated."
     },
     "effect_keys": [
         {
             "effect_string": "tika_adaptive_attack",
+            "override_key_desc": "When Tika attacks an enemy, that enemy immediately drops 5% of the gold it would reward when defeated.",
             "mode": "gold"
-        },
-        {
-            "effect_string": "tika_gold",
-            "targets": [
-                "all"
-            ]
         }
     ],
     "requirements": "",
@@ -619,7 +607,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Gold",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -644,13 +634,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "tika_adaptive_healing,50"
-        },
-        {
-            "effect_string": "tika_healing",
-            "targets": [
-                "all"
-            ]
+            "effect_string": "tika_adaptive_healing,50",
+            "override_key_desc": "Once per area, when Tika's health is reduced to zero, her health is instead restored to $amout%."
         }
     ],
     "requirements": "",
@@ -659,7 +644,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Healing",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -685,12 +672,6 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "effect_keys": [
         {
             "effect_string": "change_base_attack,1020"
-        },
-        {
-            "effect_string": "tika_hunter",
-            "targets": [
-                "all"
-            ]
         }
     ],
     "requirements": "",
@@ -699,7 +680,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Hunter",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -720,17 +703,11 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3141,
     "flavour_text": "",
     "description": {
-        "desc": "Bosses drop 1 additional gem upon being defeated. "
+        "desc": "Bosses drop 1 additional gem upon being defeated."
     },
     "effect_keys": [
         {
-            "effect_string": "increase_boss_gems,1"
-        },
-        {
-            "effect_string": "tika_speed",
-            "targets": [
-                "all"
-            ]
+            "effect_string": "tika_gem_add,1"
         }
     ],
     "requirements": "",
@@ -739,7 +716,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "properties": {
         "effect_name": "Speed",
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
+        "show_incoming": false,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
         "default_bonus_index": 0
@@ -762,7 +741,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3124,
     "flavour_text": "",
     "description": {
-        "desc": "Tika gains the Gold role. Tika increases your Gold Find bonus by 50% for each positional buff being counted by her Order Up! ability, stacking multiplicatively. "
+        "desc": "Tika gains the Gold role. Tika increases your Gold Find bonus by 50% for each positional buff being counted by her Order Up! ability, stacking multiplicatively."
     },
     "effect_keys": [
         {
@@ -774,6 +753,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "hero_positional_formation_abilities",
+            "only_count_targets": true,
             "post_process_expr": "input + as_int(GetFeatEquipped(2972)) * 5 + as_int(GetFeatEquipped(2973)) * 10 + as_int(GetFeatEquipped(2974)) * 20",
             "show_bonus": true,
             "amount_updated_listeners": [
@@ -788,6 +768,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31708,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -813,10 +794,20 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "add_hero_tags,10,healing"
+            "effect_string": "add_hero_tags,10,healing",
+            "amount_func": "by_expr",
+            "amount_by_expr": "ceil(GetHeroHP(183) * (amount * (GetUpgradeAmount(21954,2) / 100 + 1)) / 100)",
+            "show_bonus": true,
+            "percent_values": false,
+            "show_stack_type": false,
+            "total_title": "Total Temp HP",
+            "hide_stack_description": true,
+            "amount_updated_listeners": [
+                "max_health_changed,183"
+            ]
         },
         {
-            "effect_string": "grant_all_instant_temporary_hp,10",
+            "effect_string": "grant_all_instant_temporary_hp_with_bonus,10,21954",
             "off_when_benched": true,
             "use_percent_of_owner": true,
             "targets": [
@@ -830,8 +821,10 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "hero_positional_formation_abilities",
+            "only_count_targets": true,
             "post_process_expr": "input + as_int(GetFeatEquipped(2972)) * 5 + as_int(GetFeatEquipped(2973)) * 10 + as_int(GetFeatEquipped(2974)) * 20",
             "show_bonus": true,
+            "total_title": "Extra Bonus",
             "amount_updated_listeners": [
                 "slot_changed",
                 "feat_changed",
@@ -844,6 +837,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31711,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -873,8 +867,9 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
         },
         {
             "effect_string": "tika_fast_food,1",
-            "total_title": "Bonus Progress Per Dropped Potatos",
+            "total_title": "Bonus Progress Per Dropped Potatoes",
             "override_total_bonus_sentence": "$bonus",
+            "desc_forced_order": 1,
             "show_bonus": true
         },
         {
@@ -883,8 +878,25 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "amount_func": "add",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "hero_positional_formation_abilities",
+            "only_count_targets": true,
             "post_process_expr": "(input + as_int(GetFeatEquipped(2972)) * 5 + as_int(GetFeatEquipped(2973)) * 10 + as_int(GetFeatEquipped(2974)) * 20) / 15",
             "show_bonus": false,
+            "amount_updated_listeners": [
+                "slot_changed",
+                "feat_changed",
+                "hero_tags_changed"
+            ]
+        },
+        {
+            "effect_string": "do_nothing,100",
+            "off_when_benched": true,
+            "amount_func": "add",
+            "stack_func": "per_hero_attribute",
+            "per_hero_expr": "hero_positional_formation_abilities",
+            "post_process_expr": "(input + as_int(GetFeatEquipped(2972)) * 5 + as_int(GetFeatEquipped(2973)) * 10 + as_int(GetFeatEquipped(2974)) * 20)",
+            "show_bonus": false,
+            "show_stacks": true,
+            "desc_forced_order": 0,
             "amount_updated_listeners": [
                 "slot_changed",
                 "feat_changed",
@@ -897,6 +909,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31709,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -920,7 +933,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3127,
     "flavour_text": "",
     "description": {
-        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation with a total ability score of 78 or less, stacking multiplicatively. "
+        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by $amount% for each Champion in the formation with a total ability score of 78 or less, stacking multiplicatively."
     },
     "effect_keys": [
         {
@@ -929,7 +942,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
         },
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrades,100,21950,21951",
+            "effect_string": "buff_upgrade,100,21950",
             "amount_expr": "upgrade_amount(21956,0)",
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
@@ -937,7 +950,22 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "per_hero_expr": "GetStat(`total_ability_score`) <= 78",
             "amount_updated_listeners": [
                 "slot_changed",
-                "hero_tags_changed"
+                "hero_tags_changed",
+                "ability_score_changed"
+            ]
+        },
+        {
+            "off_when_benched": true,
+            "effect_string": "buff_upgrade,100,21951,1",
+            "amount_expr": "upgrade_amount(21956,0)",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "show_bonus": false,
+            "per_hero_expr": "GetStat(`total_ability_score`) <= 78",
+            "amount_updated_listeners": [
+                "slot_changed",
+                "hero_tags_changed",
+                "ability_score_changed"
             ]
         }
     ],
@@ -946,6 +974,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31713,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -970,7 +999,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3128,
     "flavour_text": "",
     "description": {
-        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation with a Constitution score of 13 or higher, stacking multiplicatively. "
+        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by $amount% for each Champion in the formation with a Constitution score of 13 or higher, stacking multiplicatively."
     },
     "effect_keys": [
         {
@@ -979,11 +1008,25 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
         },
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrades,100,21950,21951",
+            "effect_string": "buff_upgrade,100,21950",
             "amount_expr": "upgrade_amount(21957,0)",
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
             "show_bonus": true,
+            "per_hero_expr": "GetStat(`con`) >= 13",
+            "amount_updated_listeners": [
+                "slot_changed",
+                "hero_tags_changed",
+                "ability_score_changed"
+            ]
+        },
+        {
+            "off_when_benched": true,
+            "effect_string": "buff_upgrade,100,21951,1",
+            "amount_expr": "upgrade_amount(21957,0)",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "show_bonus": false,
             "per_hero_expr": "GetStat(`con`) >= 13",
             "amount_updated_listeners": [
                 "slot_changed",
@@ -996,6 +1039,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31710,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
@@ -1020,7 +1064,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "id": 3129,
     "flavour_text": "",
     "description": {
-        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation who belongs to the Heroes of the Lance affiliation, stacking multiplicatively. "
+        "desc": "Tika increases the effect of her Order Up! and Spirited Defiance abilities by $amount% for each Champion in the formation who belongs to the Heroes of the Lance affiliation, stacking multiplicatively."
     },
     "effect_keys": [
         {
@@ -1029,7 +1073,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
         },
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrades,100,21950,21951",
+            "effect_string": "buff_upgrade,100,21950",
             "amount_expr": "upgrade_amount(21958,0)",
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
@@ -1037,7 +1081,22 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "per_hero_expr": "HasTag(`heroeslance`)",
             "amount_updated_listeners": [
                 "slot_changed",
-                "hero_tags_changed"
+                "hero_tags_changed",
+                "ability_score_changed"
+            ]
+        },
+        {
+            "off_when_benched": true,
+            "effect_string": "buff_upgrade,100,21951,1",
+            "amount_expr": "upgrade_amount(21958,0)",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "show_bonus": false,
+            "per_hero_expr": "HasTag(`heroeslance`)",
+            "amount_updated_listeners": [
+                "slot_changed",
+                "hero_tags_changed",
+                "ability_score_changed"
             ]
         }
     ],
@@ -1046,6 +1105,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "large_graphic_id": 31711,
     "properties": {
         "is_formation_ability": true,
+        "formation_circle_icon": false,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
