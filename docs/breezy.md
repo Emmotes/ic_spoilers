@@ -11,7 +11,7 @@
 
 # Basic Information
 
-Briennelle Zaharina will be a new champion - potentially in the Fleetswake event on 3 March 2027.
+Briennelle Zaharina will be a new champion - potentially in the Festival of Fools event on 7 April 2027.
 
 <span class="champStatsTableGridSmall">
   <span>**Seat**:</span>
