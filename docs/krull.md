@@ -229,7 +229,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 6791,
-    "large_graphic_id": 0,
+    "large_graphic_id": 6791,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -384,7 +384,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 6793,
-    "large_graphic_id": 0,
+    "large_graphic_id": 6793,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -444,7 +444,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     ],
     "requirements": [],
     "graphic_id": 6790,
-    "large_graphic_id": 0,
+    "large_graphic_id": 6790,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -460,7 +460,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Dark Order Synergy** (Guess)
-> Increase the effect of $(upgrade_name id) by 100% for each of the following attributes that an adjacent Champion shares with Krull: Affiliation, Good/Evil Alignment Axis, Lawful/Chaotic Alignment Axis, Class, or Species).
+> Increase the effect of Arkhan's Army by 100% for each of the following attributes that an adjacent Champion shares with Krull: Affiliation, Good/Evil Alignment Axis, Lawful/Chaotic Alignment Axis, Class, or Species).
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -507,7 +507,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **The Master's Call** (Guess)
-> Krull increases the effect of Arkhan's Bulk Up and Usurped Power abilities by 400%.
+> Krull increases the effect of Arkhan's Bulk Up and Usurped Power Specializations by 400%.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -515,7 +515,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "id": 3055,
     "flavour_text": "",
     "description": {
-        "desc": "Krull increases the effect of Arkhan's Bulk Up and Usurped Power abilities by $(amount)%."
+        "desc": "Krull increases the effect of Arkhan's Bulk Up and Usurped Power Specializations by $(amount)%."
     },
     "effect_keys": [
         {
