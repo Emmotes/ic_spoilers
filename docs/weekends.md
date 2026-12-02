@@ -47,7 +47,7 @@ Here are the upcoming weekends with their *estimated* dates - the *estimated* pu
                     </span>
                     <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/tanis.png')">
                         <span class="weekendTableChampionNameplate">Tanis</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 182**Tanthalas Half-Elven**</span>
+                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 182**Tanis**</span>
                     </span>
                 </span>
             </span>
