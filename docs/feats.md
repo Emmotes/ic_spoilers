@@ -192,7 +192,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Increases the effect of Talin's Spot Weakness ability by 80%.</span>
         </span>
         <span class="featTableSource">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Emergence 18</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">30 Dec 2026</span>
@@ -209,7 +209,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Changes the minimum stacks of Cruel Cunning to 2.</span>
         </span>
         <span class="featTableSource">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Emergence 18</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">30 Dec 2026</span>
@@ -226,7 +226,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Additively increases the effect of Desmond's Devotion in Dark Times ability by 80%.</span>
         </span>
         <span class="featTableSource">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Emergence 18</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">30 Dec 2026</span>
@@ -243,7 +243,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">All Champions damage +100%. Laurana's attacks have a 50% chance to taunt enemies.</span>
         </span>
         <span class="featTableSource">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Emergence 18</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">30 Dec 2026</span>

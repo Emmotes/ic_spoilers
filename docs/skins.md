@@ -179,23 +179,6 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Werewolf Nerys Portrait](images/skin_portraits/werewolfnerys.png)<span class="featTooltipContents">ID: 762**Werewolf Nerys (Nerys)**<img src="images/skin_models/werewolfnerys.webp" alt="Werewolf Nerys Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Werewolf Nerys
-        </span>
-        <span class="skinTableSource">
-            ???
-        </span>
-        <span class="skinTableCost">
-            ???
-        </span>
-        <span class="skinTableDate">
-            30 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Frostreaver Laurana Portrait](images/skin_portraits/frostreaverlaurana.png)<span class="featTooltipContents">ID: 760**Frostreaver Laurana (Laurana)**<img src="images/skin_models/frostreaverlaurana.webp" alt="Frostreaver Laurana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
@@ -206,6 +189,23 @@ Skins that are upcoming. Most skins are real money purchases only.
         </span>
         <span class="skinTableCost">
             8,000p
+        </span>
+        <span class="skinTableDate">
+            30 Dec 2026
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Werewolf Nerys Portrait](images/skin_portraits/werewolfnerys.png)<span class="featTooltipContents">ID: 762**Werewolf Nerys (Nerys)**<img src="images/skin_models/werewolfnerys.webp" alt="Werewolf Nerys Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+        </span>
+        <span class="skinTableName">
+            Werewolf Nerys
+        </span>
+        <span class="skinTableSource">
+            Emergence 18
+        </span>
+        <span class="skinTableCost">
+            ???
         </span>
         <span class="skinTableDate">
             30 Dec 2026
