@@ -43,10 +43,10 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Regis Goblin Shaman Kllug Portrait](images/skin_portraits/regisgoblinshamankllug.png)<span class="featTooltipContents">ID: 757**Regis Goblin Shaman Kllug (Regis)**<img src="images/skin_models/regisgoblinshamankllug.webp" alt="Regis Goblin Shaman Kllug Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Goblin Shaman Kllug Regis Portrait](images/skin_portraits/goblinshamankllugregis.png)<span class="featTooltipContents">ID: 757**Goblin Shaman Kllug Regis (Regis)**<img src="images/skin_models/goblinshamankllugregis.webp" alt="Goblin Shaman Kllug Regis Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
-            Regis Goblin Shaman Kllug
+            Goblin Shaman Kllug Regis
         </span>
         <span class="skinTableSource">
             Goblin Shaman Kllug Regis Skin & Feat Pack
@@ -145,6 +145,23 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Gingerbread Gromma Portrait](images/skin_portraits/gingerbreadgromma.png)<span class="featTooltipContents">ID: 773**Gingerbread Gromma (Gromma)**<img src="images/skin_models/gingerbreadgromma.webp" alt="Gingerbread Gromma Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+        </span>
+        <span class="skinTableName">
+            Gingerbread Gromma
+        </span>
+        <span class="skinTableSource">
+            Newsletter (Guess)
+        </span>
+        <span class="skinTableCost">
+            Free?
+        </span>
+        <span class="skinTableDate">
+            23 Dec 2026
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Snow Day Hank Portrait](images/skin_portraits/snowdayhank.png)<span class="featTooltipContents">ID: 772**Snow Day Hank (Hank)**<img src="images/skin_models/snowdayhank.webp" alt="Snow Day Hank Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
@@ -162,7 +179,41 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Inn of the Last Home Tika Portrait](images/skin_portraits/innofthelasthometika.png)<span class="featTooltipContents">ID: 766**Inn of the Last Home Tika (Tika)**</span><span style="position:absolute;bottom:-6px;right:-18px">❌</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Werewolf Nerys Portrait](images/skin_portraits/werewolfnerys.png)<span class="featTooltipContents">ID: 762**Werewolf Nerys (Nerys)**<img src="images/skin_models/werewolfnerys.webp" alt="Werewolf Nerys Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+        </span>
+        <span class="skinTableName">
+            Werewolf Nerys
+        </span>
+        <span class="skinTableSource">
+            ???
+        </span>
+        <span class="skinTableCost">
+            ???
+        </span>
+        <span class="skinTableDate">
+            30 Dec 2026
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Frostreaver Laurana Portrait](images/skin_portraits/frostreaverlaurana.png)<span class="featTooltipContents">ID: 760**Frostreaver Laurana (Laurana)**<img src="images/skin_models/frostreaverlaurana.webp" alt="Frostreaver Laurana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+        </span>
+        <span class="skinTableName">
+            Frostreaver Laurana
+        </span>
+        <span class="skinTableSource">
+            Champions of Renown: Year 9 All Star Pack
+        </span>
+        <span class="skinTableCost">
+            8,000p
+        </span>
+        <span class="skinTableDate">
+            30 Dec 2026
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Inn of the Last Home Tika Portrait](images/skin_portraits/innofthelasthometika.png)<span class="featTooltipContents">ID: 766**Inn of the Last Home Tika (Tika)**<img src="images/skin_models/innofthelasthometika.webp" alt="Inn of the Last Home Tika Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Inn of the Last Home Tika
@@ -179,7 +230,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 767**Wintershield Knight Barrowin (Barrowin)**<img src="images/skin_models/wintershieldknightbarrowin.webp" alt="Wintershield Knight Barrowin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span><span style="position:absolute;bottom:-6px;right:-18px">✔️</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Wintershield Knight Barrowin Portrait](images/skin_portraits/wintershieldknightbarrowin.png)<span class="featTooltipContents">ID: 767**Wintershield Knight Barrowin (Barrowin)**<img src="images/skin_models/wintershieldknightbarrowin.webp" alt="Wintershield Knight Barrowin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Wintershield Knight Barrowin
@@ -213,7 +264,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Wintershield Knight Gazrick Portrait](images/skin_portraits/wintershieldknightgazrick.png)<span class="featTooltipContents">ID: 769**Wintershield Knight Gazrick (Gazrick)**<img src="images/skin_models/wintershieldknightgazrick.webp" alt="Wintershield Knight Gazrick Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Wintershield Knight Gazrick Portrait](images/skin_portraits/wintershieldknightgazrick.png)<span class="featTooltipContents">ID: 769**Wintershield Knight Gazrick (Gazrick)**<span style="display:flex;flex-direction:row;flex-wrap:wrap"><img src="images/skin_models/wintershieldknightgazrick.webp" alt="Wintershield Knight Gazrick Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"><img src="images/skin_models/wintershieldknightgazrick-1.webp" alt="Wintershield Knight Gazrick Alternate Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span></span>
         </span>
         <span class="skinTableName">
             Wintershield Knight Gazrick
@@ -396,6 +447,159 @@ Skins that are upcoming. Most skins are real money purchases only.
         </span>
         <span class="skinTableDate">
             24 Feb 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 784**Autumn Twilight Groom Riverwind (Riverwind)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Autumn Twilight Groom Riverwind
+        </span>
+        <span class="skinTableSource">
+            Autumn Twilight Groom Riverwind Theme Pack
+        </span>
+        <span class="skinTableCost">
+            3,830p
+        </span>
+        <span class="skinTableDate">
+            03 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 785**Copper Masquerade Black Viper (Black Viper)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Copper Masquerade Black Viper
+        </span>
+        <span class="skinTableSource">
+            Copper Masquerade Black Viper Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            03 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Silverwing Diva Orisha
+        </span>
+        <span class="skinTableSource">
+            Silverwing Diva Orisha Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            03 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 787**Ascetic of the Bronze Wyrm Nrakk (Nrakk)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Ascetic of the Bronze Wyrm Nrakk
+        </span>
+        <span class="skinTableSource">
+            Ascetic of the Bronze Wyrm Nrakk Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            10 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 788**Aurum Archmage Gale (Gale)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Aurum Archmage Gale
+        </span>
+        <span class="skinTableSource">
+            Aurum Archmage Gale Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            10 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 789**Brass Courtier Volo (Volo)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Brass Courtier Volo
+        </span>
+        <span class="skinTableSource">
+            Brass Courtier Volo Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            17 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 790**Bronze Honor Guard Ravengard (Ravengard)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Bronze Honor Guard Ravengard
+        </span>
+        <span class="skinTableSource">
+            Bronze Honor Guard Ravengard Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            24 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 791**Brass Hatchling Rider Trixie (Trixie)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Brass Hatchling Rider Trixie
+        </span>
+        <span class="skinTableSource">
+            Brass Hatchling Rider Trixie Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            31 Mar 2027
+        </span>
+    </span>
+    <span class="skinTableRow">
+        <span class="skinTableIcon">
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 792**Gilded Protector Anson (Anson)**</span></span>
+        </span>
+        <span class="skinTableName">
+            Gilded Protector Anson
+        </span>
+        <span class="skinTableSource">
+            Gilded Protector Anson Skin & Feat Pack
+        </span>
+        <span class="skinTableCost">
+            1,680p
+        </span>
+        <span class="skinTableDate">
+            31 Mar 2027
         </span>
     </span>
 </span>

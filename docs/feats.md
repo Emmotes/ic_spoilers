@@ -50,10 +50,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Krull</span>
         </span>
         <span class="featTableIcon4">
-            ![Hell's Glory Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2781**Hell's Glory (Krull)**I fight, and I kill, in Arkhan's name. But the pleasure of the act? All mine.<br><br><span style="color:var(--Flavescent)">Increases the effect of Krull's $(upgrade_name id) ability by 80%.</span><code>buff_upgrade,80,21581</code></span>Hell's Glory
+            ![Hell's Glory Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2781**Hell's Glory (Krull)**I fight, and I kill, in Arkhan's name. But the pleasure of the act? All mine.<br><br><span style="color:var(--Flavescent)">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span><code>buff_upgrade,80,21581</code></span>Hell's Glory
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Krull's $(upgrade_name id) ability by 80%.</span>
+            <span class="featTableInner">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -67,16 +67,33 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Regis</span>
         </span>
         <span class="featTableIcon4">
-            ![Goblin Glitch Icon](images/featicons/glitch.png)<span class="featTooltipContents">ID: 2853**Goblin Glitch (Regis)**Fires down. Dark and quiet, all.<code>todo<br>DevNote: Goblin Glitch - Counts as Goblin +100% to Spec 1 for each Goblin in the formation (additive) (epic)</code></span>Goblin Glitch
+            ![Goblin Glitch Icon](images/featicons/glitch.png)<span class="featTooltipContents">ID: 2853**Goblin Glitch (Regis)**Fires down. Dark and quiet, all.<br><br><span style="color:var(--Flavescent)">Regis also counts as a Goblin.</span><code>add_hero_tags,0,goblin<br>effect_def,3169<br>DevNote: Goblin Glitch - Counts as Goblin +100% to Spec 1 for each Goblin in the formation (additive) (epic)</code></span>Goblin Glitch
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Regis also counts as a Goblin.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">02 Dec 2026<br>02 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Tanis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Improvised Tactics Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2879**Improvised Tactics (Tanis)**My decision was made a long time ago, Kitiara. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span><code>buff_upgrade,80,21571</code></span>Improvised Tactics
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">3,830 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">02 Dec 2026<br>02 Feb 2027</span>
         </span>
     </span>
     <span class="featTableRow">
@@ -169,10 +186,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Talin</span>
         </span>
         <span class="featTableIcon4">
-            ![Massive Damage Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2900**Massive Damage (Talin)**Even a giant has to have a weak point.<br><br><span style="color:var(--Flavescent)">Increases the effect of Talin's $(upgrade_name id) ability by 80%.</span><code>buff_upgrade,80,21606</code></span>Massive Damage
+            ![Massive Damage Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2900**Massive Damage (Talin)**Even a giant has to have a weak point.<br><br><span style="color:var(--Flavescent)">Increases the effect of Talin's Spot Weakness ability by 80%.</span><code>buff_upgrade,80,21606</code></span>Massive Damage
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Talin's $(upgrade_name id) ability by 80%.</span>
+            <span class="featTableInner">Increases the effect of Talin's Spot Weakness ability by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -434,6 +451,142 @@ Feats that have already released in a premium pack and are in their exclusivity 
         </span>
         <span class="featTableDate">
             <span class="featTableInner">24 Feb 2027<br>24 May 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Black Viper</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2983**TBD Black Viper Feat (Do not translate) (Black Viper)**</span>TBD Black Viper Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">03 Mar 2027<br>03 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Orisha</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2984**TBD Orisha Feat (Do not translate) (Orisha)**</span>TBD Orisha Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">03 Mar 2027<br>03 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Nrakk</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2985**TBD Nrakk Feat (Do not translate) (Nrakk)**</span>TBD Nrakk Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">10 Mar 2027<br>10 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Gale</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2986**TBD Gale Feat (Do not translate) (Gale)**</span>TBD Gale Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">10 Mar 2027<br>10 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Volo</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2987**TBD Volo Feat (Do not translate) (Volo)**</span>TBD Volo Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">17 Mar 2027<br>17 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Ravengard</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2988**TBD Duke Ravengard Feat (Do not translate) (Ravengard)**</span>TBD Duke Ravengard Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">24 Mar 2027<br>24 Jun 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Trixie</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2989**TBD Trixie Feat (Do not translate) (Trixie)**</span>TBD Trixie Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">31 Mar 2027<br>01 Jul 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Anson</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2990**TBD Anson Feat (Do not translate) (Anson)**</span>TBD Anson Feat (Do not translate)
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">31 Mar 2027<br>01 Jul 2027</span>
         </span>
     </span>
 </span>
@@ -1008,6 +1161,23 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Krull</span>
+        </span>
+        <span class="featTableIcon2">
+            ![Frugal Icon](images/featicons/goldfind.png)<span class="featTooltipContents">ID: 2766**Frugal (Krull)**Alchemical supplies are costly, you know.<br><br><span style="color:var(--Flavescent)">Gold Found +10%.</span><code>gold_multiplier_mult,10</code></span>Frugal
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Gold Found +10%.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">Free</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Wulfgar</span>
         </span>
         <span class="featTableIcon3">
@@ -1032,6 +1202,23 @@ These are the feats that have been filtered out of the list above due to having 
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Diana</span>
+        </span>
+        <span class="featTableIcon5">
+            ![Astral-Touched Tadpole Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Astral-Touched Tadpole (Diana)**Wow, this week really flew by! <br><br><span style="color:var(--Flavescent)">do_nothing</span><code>do_nothing</code></span>Astral-Touched Tadpole
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">do_nothing</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1841,6 +2028,23 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Krull</span>
+        </span>
+        <span class="featTableIcon3">
+            ![Keen Actor Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2767**Keen Actor (Krull)**I must help my master control the Hand of Vecna.<br><br><span style="color:var(--Flavescent)">Increases the Intelligence and Charisma scores of Krull by 1.</span><code>increase_ability_score,int,1<br>increase_ability_score,cha,1</code></span>Keen Actor
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the Intelligence and Charisma scores of Krull by 1.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Binwin</span>
         </span>
         <span class="featTableIcon3">
@@ -1963,7 +2167,7 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Krull</span>
         </span>
         <span class="featTableIcon4">
-            ![Richly Deserved Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 312**Richly Deserved (Krull)**They had it coming.<br><br><span style="color:var(--Flavescent)">Increases the effect of Plague: Pilfer by 80%.</span><code>buff_upgrade,80,3210,1</code></span>Richly Deserved
+            ![Richly Deserved Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 312**Richly Deserved (Krull)**They had it coming.<br><br><span style="color:var(--Flavescent)">Increases the effect of Plague: Pilfer by 80%.</span><code>buff_upgrade,80,21579,1</code></span>Richly Deserved
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">Increases the effect of Plague: Pilfer by 80%.</span>
