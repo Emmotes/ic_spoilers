@@ -24,7 +24,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 762**Werewolf Nerys (Nerys)**</span></span>
+            <span class="tooltipHolder">![Werewolf Nerys Skin Portrait](images/emergence_18/skin_762.png)<span class="itemTooltipContents">ID: 762**Werewolf Nerys (Nerys)**<img src="images/emergence_18/skin_762.webp" alt="Werewolf Nerys Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
@@ -33,7 +33,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Feat Icon](images/general/unknown.png)
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Taunt Feat Icon](images/emergence_18/feat_2576.png)<span class="featTooltipContents">ID: 2576**Taunt (Laurana)**Soliasi Arath! ~Laurana<br><br><span style="color:var(--Flavescent)">All Champions damage +100%. Laurana's attacks have a 50% chance to taunt enemies.</span><code>global_dps_multiplier_mult,100<br>taunt,50</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -43,7 +43,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Feat Icon](images/general/unknown.png)
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Maneater Feat Icon](images/emergence_18/feat_2796.png)<span class="featTooltipContents">ID: 2796**Maneater (Kitiara)**He was my friend, too. I knew - the moment I killed him. ~Kitiara<br><br><span style="color:var(--Flavescent)">Changes the minimum stacks of Cruel Cunning to 2.</span><code>change_upgrade_data,20600,0</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -53,7 +53,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Feat Icon](images/general/unknown.png)
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Massive Damage Feat Icon](images/emergence_18/feat_2900.png)<span class="featTooltipContents">ID: 2900**Massive Damage (Talin)**Even a giant has to have a weak point.<br><br><span style="color:var(--Flavescent)">Increases the effect of Talin's Spot Weakness ability by 80%.</span><code>buff_upgrade,80,21606</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -63,7 +63,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Feat Icon](images/general/unknown.png)
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Amidst the Dark Feat Icon](images/emergence_18/feat_2901.png)<span class="featTooltipContents">ID: 2901**Amidst the Dark (Desmond)**This is what we do.<br><br><span style="color:var(--Flavescent)">Additively increases the effect of Desmond's Devotion in Dark Times ability by 80%.</span><code>buff_upgrade_add_flat_amount,80,7301</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
