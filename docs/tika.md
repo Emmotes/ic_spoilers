@@ -1194,16 +1194,35 @@ Unknown.
 > Help a poor map find its way home for the holidays.
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 1: Variant 1** (Complete Area 75)
-> 
+![The Old Man Icon](images/tika/31722.png) **Variant 1: The Old Man** (Complete Area 75)
+> Tika starts in the formation. She can be moved, but not removed.   
+> Fizban joins the formation and cannot be moved.   
+> Fizban buffs all the Champions adjacent to him with 5 positional formation abilities.  
+> - Old One's Demand: Grants 6 to 9 stacks of comfortable chairs to sit near the fireplace.   
+> - Old One's Climb: Improves the Champion's ability to handle 'a great many stairs.'   
+> - Old One's Assessment: Improves the dramatic lighting of the Champion.   
+> - Old One's Promise: The Champion's readiness for 'a party such as the world of Krynn has not seen since before the Cataclysm' improves by one order of magnitude.   
+> - Old One's Order: Grants 1 mug of ale (or apple juice, for the young ones).   
+> 5 Goblins spawn alongside the second wave in all non-boss areas. They drop no gold nor count toward quest progress.   
+> A Hobgoblin Fewmaster spawns in each boss area alongside the normal boss. It must also be defeated in order to progress.   
+> <b>Getting to Know Tika:</b> Tika increases the damage of all Champions based on the number of positional formation abilities affecting them.
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 2: Variant 2** (Complete Area 125)
-> 
+![War of the Pans Icon](images/tika/31723.png) **Variant 2: War of the Pans** (Complete Area 125)
+> Tika starts in the formation. She can be moved, but not removed.   
+> You may only use Champions who have a Constitution of 13 or higher, a total ability score of 78 or less, or are members of the Heroes of the Lance affiliation.   
+> A Baaz Draconian spawns in the first wave of each area in all non-boss areas.   
+> The Baaz Draconian is immune to all damage unless it has one or more Defiance stacks from Tika's Spirited Defiance ability.   
+> If Caramon is in the formation, Tika feels inspired to fight harder. Each of her attacks applies two stacks of Defiance instead of one.  
+> <b>Getting to Know Tika:</b> Tika applies a debuff to enemies every time she attacks them. The more times she hits the same enemy, the more damage that enemy takes from all attacks!
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 3: Variant 3** (Complete Area 175)
-> 
+![Last Homecoming Icon](images/tika/31724.png) **Variant 3: Last Homecoming** (Complete Area 175)
+> Tika starts in the formation. She can be moved, but not removed.   
+> You cannot have more than two of any non-Support, non-Tanking role in the formation. If you do, all Champion damage is set to 0.    
+> Only Tika and Champions adjacent to her can deal damage.   
+> After area 450, Champions must also match one or more of Tika's non-Support roles in order to deal damage.   
+> <b>Getting to Know Tika:</b> Tika learns how to adapt to her situation by following the lead of other seasoned adventurers. Try using Champions with various roles to get the most out of Tika!
 </div></div>
 
 # Other Champion Images
