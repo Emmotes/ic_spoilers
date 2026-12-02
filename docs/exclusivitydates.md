@@ -35,57 +35,6 @@ These are feats that were previously released in premium packs and are now sitti
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Stoki</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Demon Fist Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2743**Demon Fist (Stoki)**Fear the monk who has practiced one punch ten thousand times.<br><br><span style="color:var(--Flavescent)">Increases the effect of Stoki's Focused Strike ability by 80%.</span><code>buff_upgrade,80,20260,1</code></span>Demon Fist
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Stoki's Focused Strike ability by 80%.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">02 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
-            <span class="featTableInner">Caramon</span>
-        </span>
-        <span class="featTableIcon4">
-            ![His Brother's Strength Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2757**His Brother's Strength (Caramon)**Remember, my brother! This happens because I choose it to happen! ~Raistlin<br><br><span style="color:var(--Flavescent)">Increases the effect of Caramon's Brother's Keeper ability by 80%. (Prestack)</span><code>buff_upgrade,80,20185</code></span>His Brother's Strength
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Caramon's Brother's Keeper ability by 80%. (Prestack)</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">02 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
-            <span class="featTableInner">Bobby</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Temper Tantrum Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2635**Temper Tantrum (Bobby)**Bobby, please calm down! Oh, brother. ~Sheila<br><br><span style="color:var(--Flavescent)">Increases the effect of Bobby's Stunning Strength and Group Charge specializations by 80%.</span><code>buff_upgrade,80,15447,0<br>buff_upgrade,80,15448,0</code></span>Temper Tantrum
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Bobby's Stunning Strength and Group Charge specializations by 80%.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">02 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Pwent</span>
         </span>
         <span class="featTableIcon4">
@@ -256,6 +205,23 @@ These are feats that were previously released in premium packs and are now sitti
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Tanis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Improvised Tactics Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2879**Improvised Tactics (Tanis)**My decision was made a long time ago, Kitiara. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span><code>buff_upgrade,80,21571</code></span>Improvised Tactics
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">02 Feb 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Widdle</span>
         </span>
         <span class="featTableIcon4">
@@ -354,6 +320,40 @@ These are feats that were previously released in premium packs and are now sitti
         </span>
         <span class="featTableDate">
             <span class="featTableInner">25 Feb 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Krull</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Hell's Glory Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2781**Hell's Glory (Krull)**I fight, and I kill, in Arkhan's name. But the pleasure of the act? All mine.<br><br><span style="color:var(--Flavescent)">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span><code>buff_upgrade,80,21581</code></span>Hell's Glory
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">02 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Regis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Goblin Glitch Icon](images/featicons/glitch.png)<span class="featTooltipContents">ID: 2853**Goblin Glitch (Regis)**Fires down. Dark and quiet, all.<br><br><span style="color:var(--Flavescent)">Regis also counts as a Goblin.</span><code>add_hero_tags,0,goblin<br>effect_def,3169<br>DevNote: Goblin Glitch - Counts as Goblin +100% to Spec 1 for each Goblin in the formation (additive) (epic)</code></span>Goblin Glitch
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Regis also counts as a Goblin.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">02 Mar 2027</span>
         </span>
     </span>
 </span>
