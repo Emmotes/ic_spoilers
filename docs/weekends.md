@@ -7,54 +7,6 @@ Here are the upcoming weekends with their *estimated* dates - the *estimated* pu
 <span class="weekendsTableColumn">
     <span class="weekendTableRow">
         <span class="weekendTableIcon">
-            <img src="images/weekends/856.png">
-            <span class="weekendTooltipContents">ID: 856**Gold Cloaked Chest**Loot for: Bruenor, Nayeli, Laurana, Kitiara and Tanis<code>"for_crusaders":[1,3,175,180,182]</code></span>
-        </span>
-        <span class="weekendTableMain">
-            <span class="weekendTableTitleRow">
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    **Cloak & Dagger**
-                </span>
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    04 December 2026
-                </span>
-            </span>
-            <span class="weekendTableContentBlock">
-                <span class="weekendTableReward">
-                    <span class="weekendTableContents" style="padding-top:5px">
-                        Assumed Reward:
-                    </span>
-                    <span class="weekendTableContents">
-                        Golden Epic for Tanis
-                    </span>
-                </span>
-                <span class="weekendTableChampions">
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/bruenor.png')">
-                        <span class="weekendTableChampionNameplate">Bruenor</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 1**Bruenor Battlehammer**Increases the effect of Bruenor's Rally ability by 200%.<code>buff_upgrade,200,4</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/nayeli.png')">
-                        <span class="weekendTableChampionNameplate">Nayeli</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 3**Nayeli Goldflower**Increases the effect of Nayeli's Aura of Courage ability by 200%.<code>buff_upgrade,200,38</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/laurana.png')">
-                        <span class="weekendTableChampionNameplate">Laurana</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 175**Lauralanthalasa Kanan**Increases the effect of Laurana's Battle Plan: Charge, Battle Plan: Fortify and Battle Plan: Outflank by 200%.<code>buff_upgrades,200,19354,19356,19355</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/kitiara.png')">
-                        <span class="weekendTableChampionNameplate">Kitiara</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 180**Kitiara Uth Matar**Increases the effect of Kitiara's Merciless Resolve ability by 200%.<code>buff_upgrade,200,20597</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/tanis.png')">
-                        <span class="weekendTableChampionNameplate">Tanis</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 182**Tanis**</span>
-                    </span>
-                </span>
-            </span>
-        </span>
-    </span>
-    <span class="weekendTableRow">
-        <span class="weekendTableIcon">
             <img src="images/weekends/857.png">
             <span class="weekendTooltipContents">ID: 857**Gold Prismeer Hero Chest**Loot for: Minsc, Asharra, Hew Maan, Dark Urge and Talin<code>"for_crusaders":[7,6,75,146,74]</code></span>
         </span>
