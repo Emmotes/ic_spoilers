@@ -298,8 +298,32 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,0",
-            "todo": "Benediction increases + effects per stack"
+            "effect_string": "goldmoon_light_bringer_handler,1",
+            "off_when_benched": true,
+            "stacks_on_trigger": "will_stack_manually",
+            "amount_updated_listeners": [
+                "slot_changed",
+                "collection_and_guide_quest_changed"
+            ],
+            "stack_title": "Compassion Stacks",
+            "show_stacks": true,
+            "improved_offline_stacking_adventure_ids": [
+                65,
+                441,
+                1236,
+                1624,
+                1804,
+                1830,
+                1844,
+                1860,
+                1878,
+                1885,
+                1988,
+                1998,
+                2042,
+                2047
+            ],
+            "dev_note": "Adventures that damage champions in ways not already covered within the handler should be added to this list for a slight boost to Goldmoon's offline stacking."
         },
         {
             "effect_string": "do_nothing,1",
@@ -326,8 +350,11 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "todo": "Mantle of Protection Buff 2"
         },
         {
-            "effect_string": "goldmoon_light_bringer",
-            "todo": "Handler!"
+            "effect_string": "extra_benediction_stacks",
+            "off_when_benched": true,
+            "stacks_on_trigger": "will_stack_manually",
+            "stack_title": "Bonus Benediction Stacks",
+            "show_stacks": true
         }
     ],
     "requirements": "",
