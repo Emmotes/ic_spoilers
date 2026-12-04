@@ -974,6 +974,23 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Regis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Amplified Exhultation Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2647**Amplified Exhultation (Regis)**That'll do it! Now we're having fun!<br><br><span style="color:var(--Flavescent)">Increases the effect of Regis's Ruby Amplification ability by 80%. (Prestack)</span><code>buff_upgrade,80,21591</code></span>Amplified Exhultation
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Regis's Ruby Amplification ability by 80%. (Prestack)</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Tanis</span>
         </span>
         <span class="featTableIcon4">
@@ -1127,16 +1144,33 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Krull</span>
+            <span class="featTableInner">Regis</span>
         </span>
-        <span class="featTableIcon2">
-            ![Frugal Icon](images/featicons/goldfind.png)<span class="featTooltipContents">ID: 2766**Frugal (Krull)**Alchemical supplies are costly, you know.<br><br><span style="color:var(--Flavescent)">Gold Found +10%.</span><code>gold_multiplier_mult,10</code></span>Frugal
+        <span class="featTableIcon4">
+            ![Guided Strike Icon](images/featicons/critchanceincrease.png)<span class="featTooltipContents">ID: 2649**Guided Strike (Regis)**Many blades, one purpose.<br><br><span style="color:var(--Flavescent)">Regis increases his crit chance by 5% for each adjacent Champion.</span><code>effect_def,3065</code></span>Guided Strike
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Gold Found +10%.</span>
+            <span class="featTableInner">Regis increases his crit chance by 5% for each adjacent Champion.</span>
         </span>
         <span class="featTableSource">
-            <span class="featTableInner">Free</span>
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Regis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Ruby Expansion Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2650**Ruby Expansion (Regis)**Just a bit farther now...<br><br><span style="color:var(--Flavescent)">Increases the range of Regis' Ruby Encouragement Specialization by one column.</span><code>change_upgrade_targets,21593<br>change_upgrade_targets,21594</code></span>Ruby Expansion
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the range of Regis' Ruby Encouragement Specialization by one column.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">01 Jan 2032</span>
@@ -1178,13 +1212,64 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
+            <span class="featTableInner">Delina</span>
+        </span>
+        <span class="featTableIcon5">
+            ![Wild Ways Icon](images/featicons/delina.png)<span class="featTooltipContents">ID: 3004**Wild Ways (Delina)**Here's the important part - I'm still me... No matter what.<code>effect_def,3209</code></span>Wild Ways
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
             <span class="featTableInner">Diana</span>
         </span>
         <span class="featTableIcon5">
-            ![Astral-Touched Tadpole Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Astral-Touched Tadpole (Diana)**Wow, this week really flew by! <br><br><span style="color:var(--Flavescent)">do_nothing</span><code>do_nothing</code></span>Astral-Touched Tadpole
+            ![Weekend Warrior Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Weekend Warrior (Diana)**Wow, this week really flew by! <code>effect_def,3207</code></span>Weekend Warrior
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">do_nothing</span>
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Jaheira</span>
+        </span>
+        <span class="featTableIcon5">
+            ![High Harper Icon](images/featicons/jaheira.png)<span class="featTooltipContents">ID: 3006**High Harper (Jaheira)**TBD<code>effect_def,3211</code></span>High Harper
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">???</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">01 Jan 2032</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Krydle</span>
+        </span>
+        <span class="featTableIcon5">
+            ![Inspired Evasion Icon](images/featicons/krydle.png)<span class="featTooltipContents">ID: 3005**Inspired Evasion (Krydle)**They're my crew - no, my family.<code>effect_def,3210</code></span>Inspired Evasion
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">???</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
