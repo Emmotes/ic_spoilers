@@ -250,7 +250,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "desc_stack_offset": -1
         },
         {
-            "effect_string": "do_nothing",
+            "effect_string": "do_nothing,0",
             "off_when_benched": true,
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
@@ -259,7 +259,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
                 "all"
             ],
             "only_count_targets": true,
-            "stack title": "Positional Buffs",
+            "stack_title": "Positional Buffs",
             "show_stacks": true,
             "show_bonus": false
         }
@@ -893,6 +893,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "amount_func": "add",
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "hero_positional_formation_abilities",
+            "only_count_targets": true,
             "post_process_expr": "(input + as_int(GetFeatEquipped(2972)) * 5 + as_int(GetFeatEquipped(2973)) * 10 + as_int(GetFeatEquipped(2974)) * 20)",
             "show_bonus": false,
             "show_stacks": true,
