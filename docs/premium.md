@@ -4,28 +4,6 @@
 
 Upcoming real-money shop items.
 
-<div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner rel"><div class="abilityBorderID">ID: 841</div>
-### From the Vault: Armored Boo Familiar Pack - 1,000 Platinum  
-Date of release: 03 Dec 2026
-
-> Available till the end of the event - From the Vault: Armored Boo
-
-Contents:
-
-<span class="premiumsTableRow">
-    <span class="premiumsTableItem">
-        <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Armored Boo Familiar Portrait](images/premiums/familiar_217.png)<span class="itemTooltipContents">ID: 217**Armored Boo**GO FOR THE - oh. Good job, Boo!<img src="images/premiums/familiar_217.webp" alt="Familiar Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Familiar**</span>
-            <span style="margin-left:15px">Armored Boo</span>
-        </span>
-    </span>
-</span>
-</div></div>
-
-
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner rel"><div class="abilityBorderID">ID: 791</div>
 ### Avatar of Lolth Familiar Pack - 1,680 Platinum  
 Date of release: 09 Dec 2026
@@ -1782,7 +1760,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 778**Lunar Vestments Kalix (Kalix)**</span></span>
+            <span class="tooltipHolder">![Lunar Vestments Kalix Skin Portrait](images/premiums/skin_778.png)<span class="itemTooltipContents">ID: 778**Lunar Vestments Kalix (Kalix)**<img src="images/premiums/skin_778.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
@@ -1895,7 +1873,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 779**Stargazer Presto (Presto)**</span></span>
+            <span class="tooltipHolder">![Stargazer Presto Skin Portrait](images/premiums/skin_779.png)<span class="itemTooltipContents">ID: 779**Stargazer Presto (Presto)**<img src="images/premiums/skin_779.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>

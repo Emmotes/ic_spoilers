@@ -332,7 +332,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 778**Lunar Vestments Kalix (Kalix)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Lunar Vestments Kalix Portrait](images/skin_portraits/lunarvestmentskalix.png)<span class="featTooltipContents">ID: 778**Lunar Vestments Kalix (Kalix)**<img src="images/skin_models/lunarvestmentskalix.webp" alt="Lunar Vestments Kalix Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Lunar Vestments Kalix
@@ -349,7 +349,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 779**Stargazer Presto (Presto)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Stargazer Presto Portrait](images/skin_portraits/stargazerpresto.png)<span class="featTooltipContents">ID: 779**Stargazer Presto (Presto)**<img src="images/skin_models/stargazerpresto.webp" alt="Stargazer Presto Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Stargazer Presto
