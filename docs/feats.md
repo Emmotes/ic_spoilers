@@ -1215,10 +1215,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Delina</span>
         </span>
         <span class="featTableIcon5">
-            ![Wild Ways Icon](images/featicons/delina.png)<span class="featTooltipContents">ID: 3004**Wild Ways (Delina)**Here's the important part - I'm still me... No matter what.<code>effect_def,3209</code></span>Wild Ways
+            ![Wild Ways Icon](images/featicons/delina.png)<span class="featTooltipContents">ID: 3004**Wild Ways (Delina)**Here's the important part - I'm still me... No matter what.<br><br><span style="color:var(--Flavescent)">The pre-stack effects of Surge of Power and Spell Bombardment are increased by 100%. If there are at least 10 Heroes of Baldur's Gate Champions in the formation, the chances of Twinned Spell and Empowered Spell triggering are each additively increased by 5%.</span><code>effect_def,3209</code></span>Wild Ways
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">The pre-stack effects of Surge of Power and Spell Bombardment are increased by 100%. If there are at least 10 Heroes of Baldur's Gate Champions in the formation, the chances of Twinned Spell and Empowered Spell triggering are each additively increased by 5%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1232,10 +1232,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Diana</span>
         </span>
         <span class="featTableIcon5">
-            ![Weekend Warrior Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Weekend Warrior (Diana)**Wow, this week really flew by! <code>effect_def,3207</code></span>Weekend Warrior
+            ![Weekend Warrior Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Weekend Warrior (Diana)**Wow, this week really flew by! <br><br><span style="color:var(--Flavescent)">Diana increases the effect of her Inspire specialization by 100% for each 5% of her current Electrum Chest Scavenger cap that she has collected. If at least 10 Champions qualify for Diana's Inspire specialization, her We'll Be Right Back ability is increased by 20%, ignoring the existing cap. The requirement is reduced by 1 if it's the weekend.</span><code>effect_def,3207</code></span>Weekend Warrior
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Diana increases the effect of her Inspire specialization by 100% for each 5% of her current Electrum Chest Scavenger cap that she has collected. If at least 10 Champions qualify for Diana's Inspire specialization, her We'll Be Right Back ability is increased by 20%, ignoring the existing cap. The requirement is reduced by 1 if it's the weekend.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1249,10 +1249,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Jaheira</span>
         </span>
         <span class="featTableIcon5">
-            ![High Harper Icon](images/featicons/jaheira.png)<span class="featTooltipContents">ID: 3006**High Harper (Jaheira)**TBD<code>effect_def,3211</code></span>High Harper
+            ![High Harper Icon](images/featicons/jaheira.png)<span class="featTooltipContents">ID: 3006**High Harper (Jaheira)**TBD<br><br><span style="color:var(--Flavescent)">The pre-stack effect of Jaheira's Class Act specialization is increased by 900%. If her Class Act specialization is buffing at least 10 Champions, all Champions with the Absolute Adversaries affiliation gain the Heroes of Baldur's Gate affiliation, and all Champions with the Heroes of Baldur's Gate affiliation gain the Absolute Adversaries affiliation.</span><code>effect_def,3211</code></span>High Harper
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">The pre-stack effect of Jaheira's Class Act specialization is increased by 900%. If her Class Act specialization is buffing at least 10 Champions, all Champions with the Absolute Adversaries affiliation gain the Heroes of Baldur's Gate affiliation, and all Champions with the Heroes of Baldur's Gate affiliation gain the Absolute Adversaries affiliation.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1266,10 +1266,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Krydle</span>
         </span>
         <span class="featTableIcon5">
-            ![Inspired Evasion Icon](images/featicons/krydle.png)<span class="featTooltipContents">ID: 3005**Inspired Evasion (Krydle)**They're my crew - no, my family.<code>effect_def,3210</code></span>Inspired Evasion
+            ![Inspired Evasion Icon](images/featicons/krydle.png)<span class="featTooltipContents">ID: 3005**Inspired Evasion (Krydle)**They're my crew - no, my family.<br><br><span style="color:var(--Flavescent)">The pre-stack effect of Krydle's Charismatic Leader is increased by 900%. If there are at least 10 Champions with the Healing role in the formation, Krydle restores 1 additional stack of Evasion every second for each Heroes of Baldur's Gate Champion in the formation.</span><code>effect_def,3210</code></span>Inspired Evasion
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">The pre-stack effect of Krydle's Charismatic Leader is increased by 900%. If there are at least 10 Champions with the Healing role in the formation, Krydle restores 1 additional stack of Evasion every second for each Heroes of Baldur's Gate Champion in the formation.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
