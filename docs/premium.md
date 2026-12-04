@@ -1416,7 +1416,7 @@ Contents:
 <span class="premiumsTableRow">
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Champion Unlock Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 184**Goldmoon**</span></span>
+            <span class="tooltipHolder">![Goldmoon Champion Unlock Portrait](images/premiums/unlock_champion_184.png)<span class="itemTooltipContents">ID: 184**Goldmoon**</span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Champion Unlock**</span>
