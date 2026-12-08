@@ -1,8 +1,8 @@
 [Back to Main](index.md)
 
-# Unknown Exclusive Giveaway
+# EGS Exclusive Giveaway
 
-Contents of an upcoming Unknown exclusive platform giveaway have been spoiled.
+Contents of an upcoming EGS exclusive platform giveaway have been spoiled.
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner rel"><div class="abilityBorderID">ID: 797</div>
 ### Snow Day Diana Holiday Pack - $24.99  

@@ -683,7 +683,7 @@ Events will have either one rework OR three rebalances.
 
 Miscellaneous spoilers with due dates.
 
-* [Unknown Exclusive Giveaway](platform_giveaway_797.md) - 10 December 2026
+* [EGS Exclusive Giveaway](platform_giveaway_797.md) - 10 December 2026
 * [Emergence 18](emergence_18.md) - 30 December 2026
 * [Trials & Legendaries](trialsLegs.md) - ???
 
