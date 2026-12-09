@@ -7,23 +7,6 @@ Upcoming familiars that are found in future premiums or simply listed as unavail
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Avatar of Lolth Portrait](images/familiars/avataroflolth.png)<span class="featTooltipContents">ID: 348**Avatar of Lolth**One of the most accursed of the Spider Queen’s gifts is transformation into a drider.<img src="images/familiars/avataroflolth.webp" alt="Avatar of Lolth Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Avatar of Lolth
-        </span>
-        <span class="skinTableSource">
-            Avatar of Lolth Familiar Pack
-        </span>
-        <span class="skinTableCost">
-            1,680p
-        </span>
-        <span class="skinTableDate">
-            09 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Sage the Elemental Owl Portrait](images/familiars/sagetheelementalowl.png)<span class="featTooltipContents">ID: 349**Sage the Elemental Owl**Beware his icicle wingspan!<img src="images/familiars/sagetheelementalowl.webp" alt="Sage the Elemental Owl Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">

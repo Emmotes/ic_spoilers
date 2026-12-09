@@ -221,7 +221,10 @@ Events will have either one rework OR three rebalances.
 {::nomarkdown}
 </a>
 {:/nomarkdown}
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+<a href="fen.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Fen Portrait Icon](images/fen/portrait.png)
         </span>
@@ -243,7 +246,13 @@ Events will have either one rework OR three rebalances.
             Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+{::nomarkdown}
+<a href="paultin.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Paultin Seppa Portrait Icon](images/paultin/portrait.png)
         </span>
@@ -266,7 +275,13 @@ Events will have either one rework OR three rebalances.
             Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+{::nomarkdown}
+<a href="vi.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Vi Portrait Icon](images/vi/portrait.png)
         </span>
@@ -288,6 +303,9 @@ Events will have either one rework OR three rebalances.
             Rebalance 🛠️<br>Roadmapped 🗺️
         </span>
     </span>
+{::nomarkdown}
+</a>
+{:/nomarkdown}
     <span class="indexChampionTableRowNoHover">
         <span class="indexChampionTableIcon">
             ![The Black Viper Portrait Icon](images/blackviper/portrait.png)
@@ -501,7 +519,10 @@ Events will have either one rework OR three rebalances.
 {::nomarkdown}
 </a>
 {:/nomarkdown}
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+<a href="paultin.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Paultin Seppa Portrait Icon](images/paultin/portrait.png)
         </span>
@@ -521,7 +542,13 @@ Events will have either one rework OR three rebalances.
             ![Ranged Attack Icon](images/general/icon_ranged.png)
         </span>
     </span>
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+{::nomarkdown}
+<a href="vi.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Vi Portrait Icon](images/vi/portrait.png)
         </span>
@@ -540,7 +567,13 @@ Events will have either one rework OR three rebalances.
             ![Ranged Attack Icon](images/general/icon_ranged.png)
         </span>
     </span>
-    <span class="indexChampionTableRowNoHover">
+{::nomarkdown}
+</a>
+{:/nomarkdown}
+{::nomarkdown}
+<a href="fen.html">
+{:/nomarkdown}
+    <span class="indexChampionTableRow">
         <span class="indexChampionTableIcon">
             ![Fen Portrait Icon](images/fen/portrait.png)
         </span>
@@ -559,6 +592,9 @@ Events will have either one rework OR three rebalances.
             ![Melee Attack Icon](images/general/icon_melee.png)
         </span>
     </span>
+{::nomarkdown}
+</a>
+{:/nomarkdown}
 </span>
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" style="padding-left:8px">

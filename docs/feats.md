@@ -30,40 +30,6 @@ Feats that have already released in a premium pack and are in their exclusivity 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Yorven</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Night of the Lepus Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2872**Night of the Lepus (Yorven)**You're late, you're late, for a very violent fate.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,3170<br>DevNote: Buff FA4 20%for each Non-Standard Species additive</code></span>Night of the Lepus
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the damage of all Champions by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">09 Dec 2026<br>09 Mar 2027</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
-            <span class="featTableInner">Shadowheart</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<code>todo<br>DevNote: Buff All Specs [pre-stack]</code></span>Burden of Knowledge
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">???</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">09 Dec 2026<br>09 Mar 2027</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Diana</span>
         </span>
         <span class="featTableIcon4">
@@ -1249,7 +1215,7 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Jaheira</span>
         </span>
         <span class="featTableIcon5">
-            ![High Harper Icon](images/featicons/jaheira.png)<span class="featTooltipContents">ID: 3006**High Harper (Jaheira)**TBD<br><br><span style="color:var(--Flavescent)">The pre-stack effect of Jaheira's Class Act specialization is increased by 900%. If her Class Act specialization is buffing at least 10 Champions, all Champions with the Absolute Adversaries affiliation gain the Heroes of Baldur's Gate affiliation, and all Champions with the Heroes of Baldur's Gate affiliation gain the Absolute Adversaries affiliation.</span><code>effect_def,3211</code></span>High Harper
+            ![High Harper Icon](images/featicons/jaheira.png)<span class="featTooltipContents">ID: 3006**High Harper (Jaheira)**I've lived long enough to see so many lights burn out, while the shadows cling stubbornly on.<br><br><span style="color:var(--Flavescent)">The pre-stack effect of Jaheira's Class Act specialization is increased by 900%. If her Class Act specialization is buffing at least 10 Champions, all Champions with the Absolute Adversaries affiliation gain the Heroes of Baldur's Gate affiliation, and all Champions with the Heroes of Baldur's Gate affiliation gain the Absolute Adversaries affiliation.</span><code>effect_def,3211</code></span>High Harper
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">The pre-stack effect of Jaheira's Class Act specialization is increased by 900%. If her Class Act specialization is buffing at least 10 Champions, all Champions with the Absolute Adversaries affiliation gain the Heroes of Baldur's Gate affiliation, and all Champions with the Heroes of Baldur's Gate affiliation gain the Absolute Adversaries affiliation.</span>

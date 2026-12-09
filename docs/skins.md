@@ -9,40 +9,6 @@ Skins that are upcoming. Most skins are real money purchases only.
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Feywild Fairytale Yorven Portrait](images/skin_portraits/feywildfairytaleyorven.png)<span class="featTooltipContents">ID: 759**Feywild Fairytale Yorven (Yorven)**<span style="display:flex;flex-direction:row;flex-wrap:wrap"><img src="images/skin_models/feywildfairytaleyorven.webp" alt="Feywild Fairytale Yorven Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"><img src="images/skin_models/feywildfairytaleyorven-shadow_mastiff.webp" alt="Feywild Fairytale Yorven Alternate Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span></span>
-        </span>
-        <span class="skinTableName">
-            Feywild Fairytale Yorven
-        </span>
-        <span class="skinTableSource">
-            Feywild Fairytale Yorven Skin & Feat Pack
-        </span>
-        <span class="skinTableCost">
-            1,680p
-        </span>
-        <span class="skinTableDate">
-            09 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Infernal Shadowheart Portrait](images/skin_portraits/infernalshadowheart.png)<span class="featTooltipContents">ID: 758**Infernal Shadowheart (Shadowheart)**<img src="images/skin_models/infernalshadowheart.webp" alt="Infernal Shadowheart Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Infernal Shadowheart
-        </span>
-        <span class="skinTableSource">
-            Infernal Shadowheart Skin & Feat Pack
-        </span>
-        <span class="skinTableCost">
-            1,680p
-        </span>
-        <span class="skinTableDate">
-            09 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Snow Day Diana Portrait](images/skin_portraits/snowdaydiana.png)<span class="featTooltipContents">ID: 764**Snow Day Diana (Diana)**<img src="images/skin_models/snowdaydiana.webp" alt="Snow Day Diana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
@@ -60,13 +26,13 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 781**Moonlit Towers Infiltrator Halsin (Halsin)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**</span></span>
         </span>
         <span class="skinTableName">
-            Moonlit Towers Infiltrator Halsin
+            Moonrise Towers Infiltrator Halsin
         </span>
         <span class="skinTableSource">
-            Moonlit Towers Infiltrator Halsin Skin & Feat Pack
+            Moonrise Towers Infiltrator Halsin Skin & Feat Pack
         </span>
         <span class="skinTableCost">
             1,680p
@@ -247,7 +213,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 783**Snow Day Sheila (Sheila)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Snow Day Sheila Portrait](images/skin_portraits/snowdaysheila.png)<span class="featTooltipContents">ID: 783**Snow Day Sheila (Sheila)**<img src="images/skin_models/snowdaysheila.webp" alt="Snow Day Sheila Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Snow Day Sheila
