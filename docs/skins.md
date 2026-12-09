@@ -281,7 +281,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Clockwork Cosmos Vi Portrait](images/skin_portraits/clockworkcosmosvi.png)<span class="featTooltipContents">ID: 777**Clockwork Cosmos Vi (Vi)**</span><span style="position:absolute;bottom:-6px;right:-18px">❌</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Clockwork Cosmos Vi Portrait](images/skin_portraits/clockworkcosmosvi.png)<span class="featTooltipContents">ID: 777**Clockwork Cosmos Vi (Vi)**<img src="images/skin_models/clockworkcosmosvi.webp" alt="Clockwork Cosmos Vi Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Clockwork Cosmos Vi
