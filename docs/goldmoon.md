@@ -225,7 +225,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Unknown** (Guess)
-> Goldmoon heals damaged Champions for 2% of her own maximum health each second.
+> Goldmoon heals damaged Champions for $(active_upgrade_value 22040,0)% of her own maximum health each second.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -233,12 +233,14 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3194,
     "flavour_text": "",
     "description": {
-        "desc": "Goldmoon heals damaged Champions for $amount% of her own maximum health each second."
+        "desc": "Goldmoon heals damaged Champions for $(active_upgrade_value 22040,0)% of her own maximum health each second."
     },
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "do_nothing,2"
+            "use_computed_amount_for_description": true,
+            "effect_string": "do_nothing,2",
+            "show_bonus": false
         },
         {
             "effect_string": "do_nothing,0",
@@ -248,7 +250,8 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "listen_for_computed_changes": true,
             "amount_updated_listeners": [
                 "max_health_changed,184"
-            ]
+            ],
+            "show_bonus": false
         },
         {
             "effect_string": "heal,0",
@@ -257,6 +260,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "targets": [
                 "all_slots"
             ],
+            "use_computed_amount_for_description": true,
             "heal_only_when_injured": true,
             "show_bonus": true
         }
@@ -269,7 +273,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 1
+        "default_bonus_index": 0
     }
 }
 </pre>
@@ -326,7 +330,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "dev_note": "Adventures that damage champions in ways not already covered within the handler should be added to this list for a slight boost to Goldmoon's offline stacking."
         },
         {
-            "effect_string": "do_nothing,1",
+            "effect_string": "buff_upgrade_add_flat_amount,1,22040",
             "todo": "Healing Hand Buff 1"
         },
         {
@@ -334,7 +338,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "todo": "Attack change"
         },
         {
-            "effect_string": "do_nothing,0",
+            "effect_string": "buff_upgrade_add_flat_amount,1,22040",
             "todo": "Healing Hand Buff 2"
         },
         {
@@ -342,7 +346,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "todo": "Mantle of Protection Buff 1"
         },
         {
-            "effect_string": "do_nothing,0",
+            "effect_string": "buff_upgrade_add_flat_amount,1,22040",
             "todo": "Healing Hand Buff 1"
         },
         {
@@ -422,7 +426,12 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,40"
+            "effect_string": "max_health_percent_per_hit,40",
+            "off_when_benched": true,
+            "use_computed_amount_for_description": true,
+            "targets": [
+                "all"
+            ]
         }
     ],
     "requirements": "",
