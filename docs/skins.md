@@ -281,7 +281,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 777**Clockwork Cosmos Vi (Vi)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Clockwork Cosmos Vi Portrait](images/skin_portraits/clockworkcosmosvi.png)<span class="featTooltipContents">ID: 777**Clockwork Cosmos Vi (Vi)**</span><span style="position:absolute;bottom:-6px;right:-18px">❌</span></span>
         </span>
         <span class="skinTableName">
             Clockwork Cosmos Vi
@@ -383,7 +383,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Silverwing Diva Orisha Portrait](images/skin_portraits/silverwingdivaorisha.png)<span class="featTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**</span><span style="position:absolute;bottom:-6px;right:-18px">❌</span></span>
         </span>
         <span class="skinTableName">
             Silverwing Diva Orisha
