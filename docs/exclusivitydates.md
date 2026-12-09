@@ -35,40 +35,6 @@ These are feats that were previously released in premium packs and are now sitti
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Pwent</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Hyperhidrosis Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2744**Hyperhidrosis (Pwent)**What do ye mean 'too much sweat'!? Don't talk nonsense!<br><br><span style="color:var(--Flavescent)">Increases the effect of Pwent's Bruenor, Me King! ability by 80%. (Prestack)</span><code>buff_upgrade,80,20272</code></span>Hyperhidrosis
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Pwent's Bruenor, Me King! ability by 80%. (Prestack)</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">09 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
-            <span class="featTableInner">Wulfgar</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Guided Strike Icon](images/featicons/critchanceincrease.png)<span class="featTooltipContents">ID: 2777**Guided Strike (Wulfgar)**Watch and learn!<br><br><span style="color:var(--Flavescent)">Wulfgar increases his crit chance by 5% for each adjacent Champion.</span><code>effect_def,2985</code></span>Guided Strike
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Wulfgar increases his crit chance by 5% for each adjacent Champion.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">09 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Cazrin</span>
         </span>
         <span class="featTableIcon4">
@@ -344,7 +310,7 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Regis</span>
         </span>
         <span class="featTableIcon4">
-            ![Goblin Glitch Icon](images/featicons/glitch.png)<span class="featTooltipContents">ID: 2853**Goblin Glitch (Regis)**Fires down. Dark and quiet, all.<br><br><span style="color:var(--Flavescent)">Regis also counts as a Goblin.</span><code>add_hero_tags,0,goblin<br>effect_def,3169<br>DevNote: Goblin Glitch - Counts as Goblin +100% to Spec 1 for each Goblin in the formation (additive) (epic)</code></span>Goblin Glitch
+            ![Goblin Glitch Icon](images/featicons/glitch.png)<span class="featTooltipContents">ID: 2853**Goblin Glitch (Regis)**Fires down. Dark and quiet, all.<br><br><span style="color:var(--Flavescent)">Regis also counts as a Goblin.</span><code>add_hero_tags,0,goblin<br>add_hero_tags,0,small<br>effect_def,3169<br>DevNote: Goblin Glitch - Counts as Goblin +100% to Spec 1 for each Goblin in the formation (additive) (epic)</code></span>Goblin Glitch
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">Regis also counts as a Goblin.</span>
@@ -354,6 +320,40 @@ These are feats that were previously released in premium packs and are now sitti
         </span>
         <span class="featTableDate">
             <span class="featTableInner">02 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Yorven</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Night of the Lepus Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2872**Night of the Lepus (Yorven)**You're late, you're late, for a very violent fate.<br><br><span style="color:var(--Flavescent)">Increases the effect of Follow The Rabbit Hole by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,3170<br>DevNote: Buff FA4 20%for each Non-Standard Species additive</code></span>Night of the Lepus
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Follow The Rabbit Hole by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">09 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Shadowheart</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shadowheart's Specializations by 100%. (Prestack)</span><code>buff_upgrade,100,13279,4<br>buff_upgrade,100,13280,1<br>buff_upgrade,100,13281,1</code></span>Burden of Knowledge
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Shadowheart's Specializations by 100%. (Prestack)</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">09 Mar 2027</span>
         </span>
     </span>
 </span>
@@ -368,61 +368,6 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
 
 <span class="postSeasonTableColumn">
 <span class="postSeasonTableRow postSeasonTableRowShowHideAll"><a id="showHideAll" onClick="exclusiveToggleAllContents()" style="cursor:pointer">[show all contents]</a></span>
-    <span class="postSeasonTableRow">
-        <span class="postSeasonTableRowInner">
-            <span class="postSeasonTableTitle">
-                <a id="g1a" onclick="exclusiveToggleContent(`g1`)">
-                    <span class="postSeasonTableShowContents">[show contents]</span>
-                </a>
-                ![Anniversary Giveaway Anniversary Celebration Icon](images/general/anniversary.png)**Anniversary Giveaway** - Anniversary Celebration
-            </span>
-        </span>
-        <span id="g1" class="postSeasonTableRowShowHide" hidden>
-            <span class="postSeasonTableRowContents">
-                <span class="postSeasonTableRowContentsItem">
-                    <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Prodigal Leader Feat Icon](images/featicons/globaldps.png)<span class="featTooltipContents">ID: 2776**Prodigal Leader (Volo)**Want to know a dark secret? Ask a hag. The trick lies in getting truth out of her.<br><br><span style="color:var(--Flavescent)">All Champions damage +50%.</span><code>global_dps_multiplier_mult,50</code></span></span>
-                    </span>
-                    <span class="emergenceShopTableTextColumn">
-                        <span style="margin-left:5px">**Feat**</span>
-                        <span style="margin-left:15px">Prodigal Leader</span>
-                        <span style="margin-left:15px">Volo</span>
-                    </span>
-                </span>
-                <span class="postSeasonTableRowContentsItem">
-                    <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Guest Lecturer Volo Skin Icon](images/exclusivities/skin_30379.png)<span class="featTooltipContents">ID: 708**Guest Lecturer Volo (Volo)**<img src="images/exclusivities/skin_30383.webp" alt="Guest Lecturer Volo Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-                    </span>
-                    <span class="emergenceShopTableTextColumn">
-                        <span style="margin-left:5px">**Skin**</span>
-                        <span style="margin-left:15px">Guest Lecturer Volo</span>
-                    </span>
-                </span>
-            </span>
-        </span>
-        <span class="postSeasonTableRowInner">
-            <span class="postSeasonTableDateHeader">
-                <span>**Start Date**</span>
-            </span>
-            <span class="postSeasonTableDateHeader">
-                <span>**End Date**</span>
-            </span>
-            <span class="postSeasonTableDateHeader">
-                <span>**Exclusive Date**</span>
-            </span>
-        </span>
-        <span class="postSeasonTableRowInner">
-            <span class="postSeasonTableDate">
-                <span>02 September 2026</span>
-            </span>
-            <span class="postSeasonTableDate">
-                <span>09 September 2026</span>
-            </span>
-            <span class="postSeasonTableDate">
-                <span>09 December 2026 (Guess)</span>
-            </span>
-        </span>
-    </span>
     <span class="postSeasonTableRow">
         <span class="postSeasonTableRowInner">
             <span class="postSeasonTableTitle">
@@ -551,13 +496,13 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
     <span class="postSeasonTableRow">
         <span class="postSeasonTableRowInner">
             <span class="postSeasonTableTitle">
-                <a id="g2a" onclick="exclusiveToggleContent(`g2`)">
+                <a id="g1a" onclick="exclusiveToggleContent(`g1`)">
                     <span class="postSeasonTableShowContents">[show contents]</span>
                 </a>
                 ![EGS Giveaway Morte's Renown Pack Icon](images/general/egs.png)**EGS Giveaway** - Morte's Renown Pack
             </span>
         </span>
-        <span id="g2" class="postSeasonTableRowShowHide" hidden>
+        <span id="g1" class="postSeasonTableRowShowHide" hidden>
             <span class="postSeasonTableRowContents">
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
@@ -596,13 +541,13 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
     <span class="postSeasonTableRow">
         <span class="postSeasonTableRowInner">
             <span class="postSeasonTableTitle">
-                <a id="g3a" onclick="exclusiveToggleContent(`g3`)">
+                <a id="g2a" onclick="exclusiveToggleContent(`g2`)">
                     <span class="postSeasonTableShowContents">[show contents]</span>
                 </a>
                 ![Years End Giveaway Winterfest Celebration Icon](images/general/years end.png)**Years End Giveaway** - Winterfest Celebration
             </span>
         </span>
-        <span id="g3" class="postSeasonTableRowShowHide" hidden>
+        <span id="g2" class="postSeasonTableRowShowHide" hidden>
             <span class="postSeasonTableRowContents">
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
