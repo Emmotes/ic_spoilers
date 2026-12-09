@@ -143,7 +143,7 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 > "contents": "Epic Mission Difficulty"
 
 > "key": "trials2_stat_total_damage_dealt",  
-> "contents": "Total Damage Dealth"
+> "contents": "Total Damage Dealt"
 
 > "key": "trials2_stat_lifetime_mission_success",  
 > "contents": "Lifetime Mission Success"
