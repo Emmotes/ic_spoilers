@@ -64,12 +64,18 @@ Unknown.
 
 Unknown.
 
-{% comment %}
 # Other Champion Images
 
 <span class="championImagesColumn">
+    <span class="championImagesRow">
+        <span class="championImagesChests">
+            ![Riverwind Gold Chest Icon](images/riverwind/chest_gold.png)Gold Chest Icon
+        </span>
+        <span class="championImagesChests">
+            ![Riverwind Silver Chest Icon](images/riverwind/chest_silver.png)Silver Chest Icon
+        </span>
+    </span>
 </span>
-{% endcomment %}
 
 [Back to Top](#top)
 
