@@ -708,12 +708,15 @@ Unknown.
 > <b>Getting to Know Goldmoon:</b> Goldmoon's Miracle of Mishakal ultimate can undo even the gravest of fates!
 </div></div>
 
-{% comment %}
 # Other Champion Images
 
 <span class="championImagesColumn">
+    <span class="championImagesRow">
+        <span class="championImagesPortrait">
+            ![Goldmoon Console Portrait](images/goldmoon/console.png)Console Portrait
+        </span>
+    </span>
 </span>
-{% endcomment %}
 
 [Back to Top](#top)
 
