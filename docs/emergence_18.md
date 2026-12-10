@@ -33,6 +33,15 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
+            <span class="tooltipHolder">![Chosen of Tiamat Windfall Skin Portrait](images/emergence_18/skin_795.png)<span class="itemTooltipContents">ID: 795**Chosen of Tiamat Windfall (Windfall)**<img src="images/emergence_18/skin_795.webp" alt="Chosen of Tiamat Windfall Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Skin**</span>
+            <span style="margin-left:15px">Chosen of Tiamat Windfall</span>
+        </span>
+    </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
             <span class="emergenceShopFeatIcon4 tooltipHolder">![Taunt Feat Icon](images/emergence_18/feat_2576.png)<span class="featTooltipContents">ID: 2576**Taunt (Laurana)**Soliasi Arath! ~Laurana<br><br><span style="color:var(--Flavescent)">All Champions damage +100%. Laurana's attacks have a 50% chance to taunt enemies.</span><code>global_dps_multiplier_mult,100<br>taunt,50</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
