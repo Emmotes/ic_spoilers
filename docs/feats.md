@@ -33,7 +33,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Halsin</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2980**TBD Halsin Feat (Do not translate) (Halsin)**</span>TBD Halsin Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2980**Misdirection (Halsin)**</span>Misdirection
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -186,7 +186,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Imoen</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2981**TBD Imoen Feat (Do not translate) (Imoen)**</span>TBD Imoen Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2981**Standard Affair (Imoen)**</span>Standard Affair
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -220,7 +220,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Sheila</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2982**TBD Sheila Feat (Do not translate) (Sheila)**</span>TBD Sheila Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2982**Imperceptible Approach (Sheila)**</span>Imperceptible Approach
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -237,7 +237,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Fen</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2902**TBD Fen Feat (Do not translate) (Fen)**</span>TBD Fen Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2902**Deeper Darkness (Fen)**</span>Deeper Darkness
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -254,7 +254,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Karlach</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2903**TBD Karlach Feat (Do not translate) (Karlach)**</span>TBD Karlach Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2903**Immolation (Karlach)**</span>Immolation
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -271,7 +271,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Vi</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2904**TBD Vi Feat (Do not translate) (Vi)**</span>TBD Vi Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2904**Adaptable Ideals (Vi)**</span>Adaptable Ideals
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -288,7 +288,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Kalix</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2905**TBD Kalix Feat (Do not translate) (Kalix)**</span>TBD Kalix Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2905**Non-Standard Affair (Kalix)**</span>Non-Standard Affair
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -305,7 +305,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Presto</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2906**TBD Presto Feat (Do not translate) (Presto)**</span>TBD Presto Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2906**Standard Affair (Presto)**</span>Standard Affair
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -322,7 +322,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Jaheira</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2907**TBD Jaheira Feat (Do not translate) (Jaheira)**</span>TBD Jaheira Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2907**Harsh Lesson (Jaheira)**</span>Harsh Lesson
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -339,7 +339,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Black Viper</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2983**TBD Black Viper Feat (Do not translate) (Black Viper)**</span>TBD Black Viper Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2983**Notorious (Black Viper)**</span>Notorious
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -356,7 +356,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Orisha</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2984**TBD Orisha Feat (Do not translate) (Orisha)**</span>TBD Orisha Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2984**Signature Song (Orisha)**</span>Signature Song
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -373,7 +373,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Nrakk</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2985**TBD Nrakk Feat (Do not translate) (Nrakk)**</span>TBD Nrakk Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2985**Philosophy of Battle (Nrakk)**</span>Philosophy of Battle
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -390,7 +390,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Gale</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2986**TBD Gale Feat (Do not translate) (Gale)**</span>TBD Gale Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2986**Standard Affair (Gale)**</span>Standard Affair
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -407,7 +407,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Volo</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2987**TBD Volo Feat (Do not translate) (Volo)**</span>TBD Volo Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2987**Volo's Ludicrous Lessons (Volo)**</span>Volo's Ludicrous Lessons
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -424,7 +424,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Ravengard</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2988**TBD Duke Ravengard Feat (Do not translate) (Ravengard)**</span>TBD Duke Ravengard Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2988**Imperious Order (Ravengard)**</span>Imperious Order
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -441,7 +441,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Trixie</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2989**TBD Trixie Feat (Do not translate) (Trixie)**</span>TBD Trixie Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2989**Showstopper (Trixie)**</span>Showstopper
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -458,7 +458,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Anson</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2990**TBD Anson Feat (Do not translate) (Anson)**</span>TBD Anson Feat (Do not translate)
+            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2990**Unbreakable (Anson)**</span>Unbreakable
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
