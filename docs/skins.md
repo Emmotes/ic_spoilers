@@ -179,7 +179,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 782**Wintershield Knight Imoen (Imoen)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Wintershield Knight Imoen Portrait](images/skin_portraits/wintershieldknightimoen.png)<span class="featTooltipContents">ID: 782**Wintershield Knight Imoen (Imoen)**<img src="images/skin_models/wintershieldknightimoen.webp" alt="Wintershield Knight Imoen Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Wintershield Knight Imoen
@@ -383,7 +383,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Silverwing Diva Orisha Portrait](images/skin_portraits/silverwingdivaorisha.png)<span class="featTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**</span><span style="position:absolute;bottom:-6px;right:-18px">❌</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Silverwing Diva Orisha Portrait](images/skin_portraits/silverwingdivaorisha.png)<span class="featTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**<img src="images/skin_models/silverwingdivaorisha.webp" alt="Silverwing Diva Orisha Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Silverwing Diva Orisha

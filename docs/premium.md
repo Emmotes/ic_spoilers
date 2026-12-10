@@ -1047,7 +1047,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 782**Wintershield Knight Imoen (Imoen)**</span></span>
+            <span class="tooltipHolder">![Wintershield Knight Imoen Skin Portrait](images/premiums/skin_782.png)<span class="itemTooltipContents">ID: 782**Wintershield Knight Imoen (Imoen)**<img src="images/premiums/skin_782.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
@@ -2004,7 +2004,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Silverwing Diva Orisha Skin Portrait](images/premiums/skin_786.png)<span class="itemTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**</span></span>
+            <span class="tooltipHolder">![Silverwing Diva Orisha Skin Portrait](images/premiums/skin_786.png)<span class="itemTooltipContents">ID: 786**Silverwing Diva Orisha (Orisha)**<img src="images/premiums/skin_786.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
