@@ -9,23 +9,6 @@ Skins that are upcoming. Most skins are real money purchases only.
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Snow Day Diana Portrait](images/skin_portraits/snowdaydiana.png)<span class="featTooltipContents">ID: 764**Snow Day Diana (Diana)**<img src="images/skin_models/snowdaydiana.webp" alt="Snow Day Diana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Snow Day Diana
-        </span>
-        <span class="skinTableSource">
-            Snow Day Diana Holiday Pack
-        </span>
-        <span class="skinTableCost">
-            $24.99
-        </span>
-        <span class="skinTableDate">
-            10 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**</span></span>
         </span>
         <span class="skinTableName">
