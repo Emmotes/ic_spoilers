@@ -718,6 +718,51 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
             </span>
         </span>
     </span>
+    <span class="postSeasonTableRow">
+        <span class="postSeasonTableRowInner">
+            <span class="postSeasonTableTitle">
+                <a id="g3a" onclick="exclusiveToggleContent(`g3`)">
+                    <span class="postSeasonTableShowContents">[show contents]</span>
+                </a>
+                ![EGS Giveaway Snow Day Diana Holiday Pack Icon](images/general/egs.png)**EGS Giveaway** - Snow Day Diana Holiday Pack
+            </span>
+        </span>
+        <span id="g3" class="postSeasonTableRowShowHide" hidden>
+            <span class="postSeasonTableRowContents">
+                <span class="postSeasonTableRowContentsItem">
+                    <span class="emergenceShopTableIcon">
+                        <span class="tooltipHolder">![Snow Day Diana Skin Icon](images/exclusivities/skin_31794.png)<span class="featTooltipContents">ID: 764**Snow Day Diana (Diana)**<img src="images/exclusivities/skin_31758.webp" alt="Snow Day Diana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+                    </span>
+                    <span class="emergenceShopTableTextColumn">
+                        <span style="margin-left:5px">**Skin**</span>
+                        <span style="margin-left:15px">Snow Day Diana</span>
+                    </span>
+                </span>
+            </span>
+        </span>
+        <span class="postSeasonTableRowInner">
+            <span class="postSeasonTableDateHeader">
+                <span>**Start Date**</span>
+            </span>
+            <span class="postSeasonTableDateHeader">
+                <span>**End Date**</span>
+            </span>
+            <span class="postSeasonTableDateHeader">
+                <span>**Exclusive Date**</span>
+            </span>
+        </span>
+        <span class="postSeasonTableRowInner">
+            <span class="postSeasonTableDate">
+                <span>10 December 2026</span>
+            </span>
+            <span class="postSeasonTableDate">
+                <span>07 January 2027</span>
+            </span>
+            <span class="postSeasonTableDate">
+                <span>07 April 2027 (Guess)</span>
+            </span>
+        </span>
+    </span>
 </span>
 
 # Old Exclusive Special Events
