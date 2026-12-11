@@ -7,54 +7,6 @@ Here are the upcoming weekends with their *estimated* dates - the *estimated* pu
 <span class="weekendsTableColumn">
     <span class="weekendTableRow">
         <span class="weekendTableIcon">
-            <img src="images/weekends/857.png">
-            <span class="weekendTooltipContents">ID: 857**Gold Prismeer Hero Chest**Loot for: Minsc, Asharra, Hew Maan, Dark Urge and Talin<code>"for_crusaders":[7,6,75,146,74]</code></span>
-        </span>
-        <span class="weekendTableMain">
-            <span class="weekendTableTitleRow">
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    **Heroes of Prismeer**
-                </span>
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    11 December 2026
-                </span>
-            </span>
-            <span class="weekendTableContentBlock">
-                <span class="weekendTableReward">
-                    <span class="weekendTableContents" style="padding-top:5px">
-                        Assumed Reward:
-                    </span>
-                    <span class="weekendTableContents">
-                        Golden Epic for Talin
-                    </span>
-                </span>
-                <span class="weekendTableChampions">
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/minsc.png')">
-                        <span class="weekendTableChampionNameplate">Minsc</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 7**Minsc**Increases the effect of Minsc's Favored Enemy: Beasts, Favored Enemy: Fey, Favored Enemy: Humanoids, Favored Enemy: Monstrosities and Favored Enemy: Undead by 200%.<code>buff_upgrades,200,109,111,108,112,110</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/asharra.png')">
-                        <span class="weekendTableChampionNameplate">Asharra</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 6**Asharra**Increases the effect of Asharra's Bond: Dwarves and Elves, Bond: Exotic Species, Bond: Half n' Half, Bond: Humans, Bond: Potpourri and Bond: Short-folk by 200%.<code>buff_upgrades,200,91,976,975,90,92,977</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/hewmaan.png')">
-                        <span class="weekendTableChampionNameplate">Hew Maan</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 75**Hew Maan**Increases the effect of Hew Maan's Hello, Fellow Humans ability by 200%.<code>buff_upgrade,200,10649</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/darkurge.png')">
-                        <span class="weekendTableChampionNameplate">Dark Urge</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 146**The Dark Urge**Increases the effect of Dark Urge's The Urge ability by 200%.<code>buff_upgrade,200,14379</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/talin.png')">
-                        <span class="weekendTableChampionNameplate">Talin</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 74**Talin Uran**</span>
-                    </span>
-                </span>
-            </span>
-        </span>
-    </span>
-    <span class="weekendTableRow">
-        <span class="weekendTableIcon">
             <img src="images/weekends/858.png">
             <span class="weekendTooltipContents">ID: 858**Gold Rising Darkness Chest**Loot for: Arkhan, Makos, Torogar, Artemis and Krull<code>"for_crusaders":[12,9,69,54,53]</code></span>
         </span>
