@@ -9,7 +9,7 @@ Skins that are upcoming. Most skins are real money purchases only.
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Moonrise Towers Infiltrator Halsin Portrait](images/skin_portraits/moonrisetowersinfiltratorhalsin.png)<span class="featTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**<img src="images/skin_models/moonrisetowersinfiltratorhalsin.webp" alt="Moonrise Towers Infiltrator Halsin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Moonrise Towers Infiltrator Halsin
