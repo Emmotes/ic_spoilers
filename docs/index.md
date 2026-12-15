@@ -668,6 +668,7 @@ Events will have either one rework OR three rebalances.
 Miscellaneous spoilers with due dates.
 
 * [Emergence 18](emergence_18.md) - 30 December 2026
+* Emergence 19 - 31 March 2027
 * [Trials & Legendaries](trialsLegs.md) - ???
 
 # Misc
