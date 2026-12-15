@@ -27,7 +27,8 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
             ![Unknown Golden Epic](images/general/unknown.png)
         </span>
         <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:5px">**Golden Epic**</span>
+            <span style="margin-left:15px">Unknown GE</span>
             <span style="margin-left:15px">Azaka (Slot ?)</span>
         </span>
     </span>
@@ -36,7 +37,8 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
             ![Unknown Golden Epic](images/general/unknown.png)
         </span>
         <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:5px">**Golden Epic**</span>
+            <span style="margin-left:15px">Unknown GE</span>
             <span style="margin-left:15px">Tanis (Slot ?)</span>
         </span>
     </span>
@@ -45,7 +47,8 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
             ![Unknown Golden Epic](images/general/unknown.png)
         </span>
         <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:5px">**Golden Epic**</span>
+            <span style="margin-left:15px">Unknown GE</span>
             <span style="margin-left:15px">Rosie (Slot ?)</span>
         </span>
     </span>
