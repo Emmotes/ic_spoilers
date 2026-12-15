@@ -107,6 +107,16 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
             <span style="margin-left:15px">Desmond</span>
         </span>
     </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
+            ![Unknown Feat Icon](images/general/unknown.png)
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Feat**</span>
+            <span style="margin-left:15px">Unknown Feat</span>
+            <span style="margin-left:15px">Tanis</span>
+        </span>
+    </span>
 </span>
 
 [Back to Top](#top)
