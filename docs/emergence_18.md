@@ -24,6 +24,33 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
+            ![Unknown Golden Epic](images/general/unknown.png)
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:15px">Azaka (Slot ?)</span>
+        </span>
+    </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
+            ![Unknown Golden Epic](images/general/unknown.png)
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:15px">Tanis (Slot ?)</span>
+        </span>
+    </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
+            ![Unknown Golden Epic](images/general/unknown.png)
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Unknown GE**</span>
+            <span style="margin-left:15px">Rosie (Slot ?)</span>
+        </span>
+    </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
             <span class="tooltipHolder">![Werewolf Nerys Skin Portrait](images/emergence_18/skin_762.png)<span class="itemTooltipContents">ID: 762**Werewolf Nerys (Nerys)**<img src="images/emergence_18/skin_762.webp" alt="Werewolf Nerys Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
@@ -81,12 +108,6 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
         </span>
     </span>
 </span>
-
-{% comment %}
-# Emergence FAQ
-
-
-{% endcomment %}
 
 [Back to Top](#top)
 
