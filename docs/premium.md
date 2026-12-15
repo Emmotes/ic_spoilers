@@ -1099,7 +1099,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 774**Autumn Twilight Bride Goldmoon (Goldmoon)**</span></span>
+            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 774**Autumn Twilight Bride Goldmoon (Goldmoon)**<img src="images/premiums/skin_774.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
@@ -1801,7 +1801,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Skin Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 785**Copper Masquerade Black Viper (Black Viper)**</span></span>
+            <span class="tooltipHolder">![Copper Masquerade Black Viper Skin Portrait](images/premiums/skin_785.png)<span class="itemTooltipContents">ID: 785**Copper Masquerade Black Viper (Black Viper)**<img src="images/premiums/skin_785.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>

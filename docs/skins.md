@@ -230,7 +230,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 774**Autumn Twilight Bride Goldmoon (Goldmoon)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 774**Autumn Twilight Bride Goldmoon (Goldmoon)**<img src="images/skin_models/autumntwilightbridegoldmoon.webp" alt="Autumn Twilight Bride Goldmoon Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span><span style="position:absolute;bottom:-6px;right:-18px">✔️</span></span>
         </span>
         <span class="skinTableName">
             Autumn Twilight Bride Goldmoon
@@ -366,7 +366,7 @@ Skins that are upcoming. Most skins are real money purchases only.
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 785**Copper Masquerade Black Viper (Black Viper)**</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Copper Masquerade Black Viper Portrait](images/skin_portraits/coppermasqueradeblackviper.png)<span class="featTooltipContents">ID: 785**Copper Masquerade Black Viper (Black Viper)**<img src="images/skin_models/coppermasqueradeblackviper.webp" alt="Copper Masquerade Black Viper Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Copper Masquerade Black Viper
