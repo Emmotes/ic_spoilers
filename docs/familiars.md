@@ -7,23 +7,6 @@ Upcoming familiars that are found in future premiums or simply listed as unavail
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Sage the Elemental Owl Portrait](images/familiars/sagetheelementalowl.png)<span class="featTooltipContents">ID: 349**Sage the Elemental Owl**Beware his icicle wingspan!<img src="images/familiars/sagetheelementalowl.webp" alt="Sage the Elemental Owl Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Sage the Elemental Owl
-        </span>
-        <span class="skinTableSource">
-            Sage the Elemental Owl Familiar Pack
-        </span>
-        <span class="skinTableCost">
-            1,140p
-        </span>
-        <span class="skinTableDate">
-            16 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Slushie the White Dragon Wyrmling Portrait](images/familiars/slushiethewhitedragonwyrmling.png)<span class="featTooltipContents">ID: 352**Slushie the White Dragon Wyrmling**Among the most primal chromatic dragons, white dragons prioritize survival over all.<img src="images/familiars/slushiethewhitedragonwyrmling.webp" alt="Slushie the White Dragon Wyrmling Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">

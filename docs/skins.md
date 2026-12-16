@@ -9,23 +9,6 @@ Skins that are upcoming. Most skins are real money purchases only.
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Moonrise Towers Infiltrator Halsin Portrait](images/skin_portraits/moonrisetowersinfiltratorhalsin.png)<span class="featTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**<span style="display:flex;flex-direction:row;flex-wrap:wrap"><img src="images/skin_models/moonrisetowersinfiltratorhalsin.webp" alt="Moonrise Towers Infiltrator Halsin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"><img src="images/skin_models/moonrisetowersinfiltratorhalsin-bear.webp" alt="Moonrise Towers Infiltrator Halsin Alternate Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span></span>
-        </span>
-        <span class="skinTableName">
-            Moonrise Towers Infiltrator Halsin
-        </span>
-        <span class="skinTableSource">
-            Moonrise Towers Infiltrator Halsin Skin & Feat Pack
-        </span>
-        <span class="skinTableCost">
-            1,680p
-        </span>
-        <span class="skinTableDate">
-            16 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Gingerbread Gromma Portrait](images/skin_portraits/gingerbreadgromma.png)<span class="featTooltipContents">ID: 773**Gingerbread Gromma (Gromma)**<img src="images/skin_models/gingerbreadgromma.webp" alt="Gingerbread Gromma Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
