@@ -313,7 +313,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "time": 15,
             "show_stack_post_amounts": true,
             "debuffing_attack_ids": [
-                1017
+                1017,
+                1020
             ],
             "debuff_effects": [
                 {
@@ -635,7 +636,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
     "effect_keys": [
         {
             "effect_string": "tika_adaptive_healing,50",
-            "override_key_desc": "Once per area, when Tika's health is reduced to zero, her health is instead restored to $amout%."
+            "override_key_desc": "Once per area, when Tika's health is reduced to zero, her health is instead restored to $amount%."
         }
     ],
     "requirements": "",
@@ -1031,7 +1032,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
             "per_hero_expr": "GetStat(`con`) >= 13",
             "amount_updated_listeners": [
                 "slot_changed",
-                "hero_tags_changed"
+                "hero_tags_changed",
+                "ability_score_changed"
             ]
         }
     ],
