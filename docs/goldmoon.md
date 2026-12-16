@@ -9,6 +9,14 @@
             Portrait
         </span>
     </span>
+    <span class="championPortraitsColumn">
+        <span class="championPortraitsImage">
+            ![Model WebP of Goldmoon](images/goldmoon/model.webp)
+        </span>
+        <span>
+            Model
+        </span>
+    </span>
 </span>
 
 # Goldmoon
@@ -106,6 +114,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "animations": [
         {
             "type": "melee_attack",
+            "attack_seq": "attack_b",
             "target_offset_x": -34,
             "damage_frame": 2
         }
@@ -136,7 +145,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "name": "Miracle of Mishakal",
     "description": "Goldmoon pushes away all enemies, then revives everyone in the formation and makes them briefly invulnerable.",
     "long_description": "The power of Mishakal breathes life into the fallen, shelters the faithful, and casts out their foes. Goldmoon stuns and knocks back all enemies, then revives all Champions and NPCs in the formation and makes them invulnerable for a short time.",
-    "graphic_id": 1,
+    "graphic_id": 31982,
     "target": "none",
     "num_targets": 1,
     "aoe_radius": 0,
@@ -194,11 +203,10 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "stack_title": "Benediction Stacks",
             "amount_func": "mult",
             "show_bonus": true,
-            "show_stacks": true,
             "stack_func": "per_hero_attribute",
             "per_hero_expr": "NumUpgradeEffectsAppliedToHero(22039,1) > 0",
-            "post_process_expr": "input + 3",
-            "___post_process_expr": "input + as_int(GetUpgradeStacks(22041,1))",
+            "___post_process_expr": "input + 3",
+            "post_process_expr": "input + as_int(GetUpgradeStacks(22041,7))",
             "amount_updated_listeners": [
                 "slot_changed"
             ],
@@ -207,8 +215,8 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31966,
+    "large_graphic_id": 31962,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -224,7 +232,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Healing Hand** (Guess)
 > Goldmoon heals damaged Champions for $(active_upgrade_value 22040,0)% of her own maximum health each second.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -262,12 +270,13 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             ],
             "use_computed_amount_for_description": true,
             "heal_only_when_injured": true,
-            "show_bonus": true
+            "show_bonus": true,
+            "graphic_id": 31942
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31967,
+    "large_graphic_id": 31963,
     "properties": {
         "is_formation_ability": true,
         "owner_use_outgoing_description": true,
@@ -282,8 +291,8 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
-> Goldmoon remembers each and every life she has restored through the power of Mishakal. Each time she heals a Champion, she gains one stack of Compassion. At various thresholds, she permanently gains the listed benefits. Stacks persist between resets and cap at 4,000,000,000.  
+**Light Bringer** (Guess)
+> Goldmoon remembers each and every life she has restored through the power of Mishakal. Each time she heals a Champion, she gains one stack of Compassion. At various thresholds, she permanently gains the listed benefits. Stacks persist between resets and cap at 3200000000.  
 > - 1,000 - +1 Benediction stack, and additive +1% to Healing Hand.  
 > - 10,000 - +1 Benediction stack, and Goldmoon's base attack becomes Healing Strike.  
 > - 100,000 - +1 Benediction stack, and additive +1% to Healing Hand.  
@@ -298,19 +307,44 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3195,
     "flavour_text": "",
     "description": {
-        "desc": "Goldmoon remembers each and every life she has restored through the power of Mishakal. Each time she heals a Champion, she gains one stack of Compassion. At various thresholds, she permanently gains the listed benefits. Stacks persist between resets and cap at 4,000,000,000.^- 1,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 10,000 - +1 Benediction stack, and Goldmoon's base attack becomes Healing Strike.^- 100,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 1,000,000 - +1 Benediction stack, and Mantle of Protection threshold halved.^- 10,000,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 100,000,000 - +1 Benediction stack, and Mantle of Protection threshold halved.^- Every 2x after that: +1 Benediction stack."
+        "desc": "Goldmoon remembers each and every life she has restored through the power of Mishakal. Each time she heals a Champion, she gains one stack of Compassion. At various thresholds, she permanently gains the listed benefits. Stacks persist between resets and cap at $max_stacks.^- 1,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 10,000 - +1 Benediction stack, and Goldmoon's base attack becomes Healing Strike.^- 100,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 1,000,000 - +1 Benediction stack, and Mantle of Protection threshold halved.^- 10,000,000 - +1 Benediction stack, and additive +1% to Healing Hand.^- 100,000,000 - +1 Benediction stack, and Mantle of Protection threshold halved.^- Every 2x after that: +1 Benediction stack."
     },
     "effect_keys": [
         {
-            "effect_string": "goldmoon_light_bringer_handler,1",
+            "effect_string": "goldmoon_light_bringer_handler",
             "off_when_benched": true,
             "stacks_on_trigger": "will_stack_manually",
             "amount_updated_listeners": [
                 "slot_changed",
                 "collection_and_guide_quest_changed"
             ],
-            "stack_title": "Compassion Stacks",
             "show_stacks": true,
+            "bonus_effect_indexes": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "compassion_stack_milestones": [
+                1000,
+                10000,
+                100000,
+                1000000,
+                10000000,
+                100000000,
+                200000000,
+                400000000,
+                800000000,
+                1600000000,
+                3200000000
+            ],
+            "healing_strike_attack_id": 1023,
+            "max_stacks": 3200000000,
+            "bonus_benediction_stack_index": 7,
+            "stack_title": "Compassion Stacks",
+            "stack_string_newline": true,
             "improved_offline_stacking_adventure_ids": [
                 65,
                 441,
@@ -327,43 +361,50 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
                 2042,
                 2047
             ],
-            "dev_note": "Adventures that damage champions in ways not already covered within the handler should be added to this list for a slight boost to Goldmoon's offline stacking."
+            "healing_hand_upgrade_id": 22040,
+            "healing_hand_upgrade_index": 2,
+            "mishakal_favor_upgrade_id": 22042,
+            "mishakal_favor_upgrade_index": 0,
+            "achievement_compassion_stacks": 20000,
+            "achievement_favor_stacks": 200,
+            "dev_note": "Adventures that damage champions in ways not already covered within the handler should be added to the improved_offline_stacking_adventure_ids list for a slight boost to Goldmoon's offline stacking."
         },
         {
             "effect_string": "buff_upgrade_add_flat_amount,1,22040",
-            "todo": "Healing Hand Buff 1"
+            "apply_manually": true
         },
         {
-            "effect_string": "do_nothing,0",
-            "todo": "Attack change"
-        },
-        {
-            "effect_string": "buff_upgrade_add_flat_amount,1,22040",
-            "todo": "Healing Hand Buff 2"
-        },
-        {
-            "effect_string": "do_nothing,0",
-            "todo": "Mantle of Protection Buff 1"
+            "effect_string": "change_base_attack,1023",
+            "apply_manually": true
         },
         {
             "effect_string": "buff_upgrade_add_flat_amount,1,22040",
-            "todo": "Healing Hand Buff 1"
+            "apply_manually": true
         },
         {
-            "effect_string": "do_nothing,0",
-            "todo": "Mantle of Protection Buff 2"
+            "effect_string": "buff_upgrade_subtract_flat_amount,20,22043",
+            "apply_manually": true
+        },
+        {
+            "effect_string": "buff_upgrade_add_flat_amount,1,22040",
+            "apply_manually": true
+        },
+        {
+            "effect_string": "buff_upgrade_subtract_flat_amount,10,22043",
+            "apply_manually": true
         },
         {
             "effect_string": "extra_benediction_stacks",
             "off_when_benched": true,
             "stacks_on_trigger": "will_stack_manually",
             "stack_title": "Bonus Benediction Stacks",
-            "show_stacks": true
+            "show_stacks": true,
+            "stack_string_newline": true
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31968,
+    "large_graphic_id": 31964,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -379,7 +420,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Mishakals Favour** (Guess)
 > Goldmoon gains personal favor with Mishakal. For each permanent campaign in the game, she gains stacks of Mishakal's Favor based on the order of magnitude of that campaign's total earned favor. Each stack of Mishakal's Favor increases the effect of Blue Crystal Benediction by 10%, stacking multiplicatively.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -392,12 +433,21 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,10"
+            "off_when_benched": true,
+            "effect_string": "buff_upgrade,10,22039,1",
+            "stack_title": "Total Permanent Campaign Favor",
+            "amount_func": "mult",
+            "stack_func": "per_permanent_favor_order_of_magnitude",
+            "stacks_multiply": true,
+            "show_bonus": true,
+            "amount_updated_listeners": [
+                "blessings_changed"
+            ]
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31969,
+    "large_graphic_id": 31965,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -414,7 +464,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Mantle of Protection** (Guess)
-> Goldmoon blesses her allies with a Mantle of Protection. When any Champion in the formation is damaged, they can't take damage greater than 40% of their maximum health in a single hit.
+> Goldmoon blesses her allies with a Mantle of Protection. When any Champion in the formation is damaged, they can't take damage greater than $(active_upgrade_value 22043,0)% of their maximum health in a single hit.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -422,7 +472,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3197,
     "flavour_text": "",
     "description": {
-        "desc": "Goldmoon blesses her allies with a Mantle of Protection. When any Champion in the formation is damaged, they can't take damage greater than $amount% of their maximum health in a single hit."
+        "desc": "Goldmoon blesses her allies with a Mantle of Protection. When any Champion in the formation is damaged, they can't take damage greater than $(active_upgrade_value 22043,0)% of their maximum health in a single hit."
     },
     "effect_keys": [
         {
@@ -431,12 +481,13 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
             "use_computed_amount_for_description": true,
             "targets": [
                 "all"
-            ]
+            ],
+            "show_bonus": false
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 32106,
+    "large_graphic_id": 32105,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -454,7 +505,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 # Specialisations
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Banish the Darkness** (Guess)
 > The effect of Blue Crystal Benediction is increased by 100%, and it now targets non-adjacent Champions instead of adjacent.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -463,19 +514,22 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3198,
     "flavour_text": "",
     "description": {
-        "desc": "The effect of Blue Crystal Benediction is increased by $(not_buffed amount)%, and it now targets non-adjacent Champions instead of adjacent."
+        "desc": "The effect of Blue Crystal Benediction is increased by $amount%, and it now targets non-adjacent Champions instead of adjacent."
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,100"
+            "effect_string": "buff_upgrade,100,22039,1"
         },
         {
-            "effect_string": "do_nothing"
+            "effect_string": "change_upgrade_targets,22039",
+            "off_when_benched": true,
+            "new_targets": "non_adj",
+            "effect_index": 1
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31970,
+    "large_graphic_id": 31970,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -491,7 +545,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Defend the Endangered** (Guess)
 > The effect of Blue Crystal Benediction is increased by 100%, and the threshold of Mantle of Protection is additively decreased by 5%.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -500,19 +554,19 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3199,
     "flavour_text": "",
     "description": {
-        "desc": "The effect of Blue Crystal Benediction is increased by $(not_buffed amount)%, and the threshold of Mantle of Protection is additively decreased by $amount___2%."
+        "desc": "The effect of Blue Crystal Benediction is increased by $amount%, and the threshold of Mantle of Protection is additively decreased by $amount___2%."
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,100"
+            "effect_string": "buff_upgrade,100,22039,1"
         },
         {
-            "effect_string": "do_nothing,5"
+            "effect_string": "buff_upgrade_subtract_flat_amount,5,22043"
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31972,
+    "large_graphic_id": 31972,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -528,7 +582,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Nuture the World** (Guess)
 > The effect of Blue Crystal Benediction is increased by 100%, and for each area completed with Goldmoon in the formation and with this spec chosen, you gain a 0.01% bonus to the divine favor you earn when you complete your adventure.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -537,19 +591,27 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     "id": 3200,
     "flavour_text": "",
     "description": {
-        "desc": "The effect of Blue Crystal Benediction is increased by $(not_buffed amount)%, and for each area completed with Goldmoon in the formation and with this spec chosen, you gain a $(not_buffed amount___2)% bonus to the divine favor you earn when you complete your adventure."
+        "desc": "The effect of Blue Crystal Benediction is increased by $amount%, and for each area completed with Goldmoon in the formation and with this spec chosen, you gain a $(not_buffed amount___2)% bonus to the divine favor you earn when you complete your adventure."
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,100"
+            "effect_string": "buff_upgrade,100,22039,1"
         },
         {
-            "effect_string": "do_nothing,0.01"
+            "off_when_benched": true,
+            "effect_string": "goldmoon_nurture_the_world_handler,0.01",
+            "stacks_on_trigger": "will_stack_manually",
+            "stack_title": "Areas Completed With Goldmoon",
+            "total_title": "Total Bonus",
+            "stacks_multiply": false,
+            "show_bonus": true,
+            "upgrade_id": 22046,
+            "reset_if_respec_used": true
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31977,
+    "large_graphic_id": 31977,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
@@ -565,7 +627,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Bearers of Light** (Guess)
 > The effect of Blue Crystal Benediction is increased by 100% for each Cleric, Druid, Paladin, and Ranger in the formation.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -578,19 +640,29 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,100"
+            "effect_string": "buff_upgrade,100,22039,1",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "per_hero_expr": "HasTag(`cleric`) || HasTag(`druid`) || HasTag(`paladin`) || HasTag(`ranger`)",
+            "stacks_multiply": true,
+            "amount_updated_listeners": [
+                "slot_changed",
+                "hero_tags_changed"
+            ],
+            "show_bonus": true
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31971,
+    "large_graphic_id": 31971,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
+        "default_bonus_index": 0,
+        "spec_option_post_apply_info": "Qualified Champions: $num_stacks"
     }
 }
 </pre>
@@ -599,7 +671,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Leaders of Community** (Guess)
 > The effect of Blue Crystal Benediction is increased by 150% for each Champion with a WIS score of 16 or higher in the formation.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -612,19 +684,29 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,150"
+            "effect_string": "buff_upgrade,150,22039,1",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "per_hero_expr": "GetStat(`wis`)>=16",
+            "stacks_multiply": true,
+            "amount_updated_listeners": [
+                "slot_changed",
+                "ability_score_changed"
+            ],
+            "show_bonus": true
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31976,
+    "large_graphic_id": 31976,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
+        "default_bonus_index": 0,
+        "spec_option_post_apply_info": "Wise Champions: $num_stacks"
     }
 }
 </pre>
@@ -633,7 +715,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Unknown** (Guess)
+**Saviors of Krynn** (Guess)
 > The effect of Blue Crystal Benediction is increased by 200% for each Heroes of the Lance Champion or Champion with the Lawful Good alignment in the formation.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -646,19 +728,29 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
     },
     "effect_keys": [
         {
-            "effect_string": "do_nothing,200"
+            "effect_string": "buff_upgrade,200,22039,1",
+            "amount_func": "mult",
+            "stack_func": "per_hero_attribute",
+            "per_hero_expr": "HasTag(`heroeslance`) || (HasTag(`lawful`) && HasTag(`good`))",
+            "stacks_multiply": true,
+            "amount_updated_listeners": [
+                "slot_changed",
+                "hero_tags_changed"
+            ],
+            "show_bonus": true
         }
     ],
     "requirements": "",
-    "graphic_id": 0,
-    "large_graphic_id": 0,
+    "graphic_id": 31981,
+    "large_graphic_id": 31981,
     "properties": {
         "is_formation_ability": true,
         "formation_circle_icon": true,
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "default_bonus_index": 0
+        "default_bonus_index": 0,
+        "spec_option_post_apply_info": "Qualified Champions: $num_stacks"
     }
 }
 </pre>
@@ -668,7 +760,64 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 
 # Items
 
-Unknown.
+<span class="itemTableColumn">
+    <span class="itemTableRowHeader">
+        <span class="itemTableIcon" style="justify-content:flex-start">
+            <span style="margin-left:8px;">**Icons**</span>
+        </span>
+        <span class="itemTableNameSmall">
+            **Name**
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Clothingand Armor Icon](images/goldmoon/31925.png)</span><span class="itemTableIcon2">![Clothingand Armor Icon](images/goldmoon/31925.png)</span><span class="itemTableIcon3">![Clothingand Armor Icon](images/goldmoon/31926.png)</span><span class="itemTableIcon4">![Clothingand Armor Icon](images/goldmoon/31927.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Clothingand Armor
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Lovefor Riverwind Icon](images/goldmoon/31928.png)</span><span class="itemTableIcon2">![Lovefor Riverwind Icon](images/goldmoon/31928.png)</span><span class="itemTableIcon3">![Lovefor Riverwind Icon](images/goldmoon/31929.png)</span><span class="itemTableIcon4">![Lovefor Riverwind Icon](images/goldmoon/31930.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Lovefor Riverwind
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Practical Needs Icon](images/goldmoon/31931.png)</span><span class="itemTableIcon2">![Practical Needs Icon](images/goldmoon/31931.png)</span><span class="itemTableIcon3">![Practical Needs Icon](images/goldmoon/31932.png)</span><span class="itemTableIcon4">![Practical Needs Icon](images/goldmoon/31933.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Practical Needs
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Que Shu Gear Icon](images/goldmoon/31934.png)</span><span class="itemTableIcon2">![Que Shu Gear Icon](images/goldmoon/31934.png)</span><span class="itemTableIcon3">![Que Shu Gear Icon](images/goldmoon/31935.png)</span><span class="itemTableIcon4">![Que Shu Gear Icon](images/goldmoon/31936.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Que Shu Gear
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Staff Icon](images/goldmoon/31937.png)</span><span class="itemTableIcon2">![Staff Icon](images/goldmoon/31937.png)</span><span class="itemTableIcon3">![Staff Icon](images/goldmoon/31938.png)</span><span class="itemTableIcon4">![Staff Icon](images/goldmoon/31951.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Staff
+        </span>
+    </span>
+    <span class="itemTableRow">
+        <span class="itemTableIcon">
+            <span class="itemTableIcon1">![Tokensof Mishakal Icon](images/goldmoon/31939.png)</span><span class="itemTableIcon2">![Tokensof Mishakal Icon](images/goldmoon/31939.png)</span><span class="itemTableIcon3">![Tokensof Mishakal Icon](images/goldmoon/31940.png)</span><span class="itemTableIcon4">![Tokensof Mishakal Icon](images/goldmoon/31941.png)</span>
+        </span>
+        <span class="itemTableNameSmall">
+            Tokensof Mishakal
+        </span>
+    </span>
+</span>
 
 # Feats
 
@@ -685,14 +834,14 @@ Unknown.
 > Discover the fate of some merchants in the jungles of Chult.
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 1: Flight into Darkness** (Complete Area 75)
+![Flight into Darkness Icon](images/goldmoon/31958.png) **Variant 1: Flight into Darkness** (Complete Area 75)
 > Goldmoon starts in the formation with Blue Crystal Benediction unlocked. She can be moved, but not removed.  
 > Only Goldmoon and Champions being buffed by Goldmoon's Blue Crystal Benediction can deal damage.  
 > Additional 1-2 goblin enemies spawn in each wave. They do not drop gold nor quest items.  
 > <b>Getting to Know Goldmoon:</b> Goldmoon's main buff increases in power based on the number of affected Champions. Surround her with allies to get the most out of her power!
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 2: The Burning Plains** (Complete Area 125)
+![The Burning Plains Icon](images/goldmoon/31959.png) **Variant 2: The Burning Plains** (Complete Area 125)
 > Goldmoon starts in the formation. She can be moved, but not removed.  
 > You may only use Champions who are Clerics, Druids, Paladins, Rangers, have a WIS of 16 or higher, are members of the Heroes of the Lance affiliation, or are Lawful Good.  
 > Champions in the formation other than Goldmoon take damage equal to 1% of their max health every second.  
@@ -700,11 +849,11 @@ Unknown.
 > <b>Getting to Know Goldmoon:</b> Goldmoon constantly heals damaged Champions based on her own maximum health, and ensures they can endure massive damage!
 </div></div>
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Variant 3: Khisanth of Xak Tsaroth** (Complete Area 175)
+![Khisanth of Xak Tsaroth Icon](images/goldmoon/31960.png) **Variant 3: Khisanth of Xak Tsaroth** (Complete Area 175)
 > Goldmoon starts in the formation. She can be moved, but not removed.  
 > Riverwind starts in the formation.  
 > You may once again only use Champions who are Clerics, Druids, Paladins, Rangers, have a WIS of 16 or higher, are members of the Heroes of the Lance affiliation, or are Lawful Good.  
-> An extra Black Dragon armored boss appears at area 50, and must be defeated in order to progress. It breathes a gout of acid upon the entire formation when it appears, instantly defeating all Champions (and NPCs) other than Goldmoon.  
+> An extra Black Dragon armored boss appears every 50 areas, and must be defeated in order to progress. It breathes a gout of acid upon the entire formation when it appears, instantly defeating all Champions (and NPCs) other than Goldmoon.  
 > <b>Getting to Know Goldmoon:</b> Goldmoon's Miracle of Mishakal ultimate can undo even the gravest of fates!
 </div></div>
 
@@ -714,6 +863,14 @@ Unknown.
     <span class="championImagesRow">
         <span class="championImagesPortrait">
             ![Goldmoon Console Portrait](images/goldmoon/console.png)Console Portrait
+        </span>
+    </span>
+    <span class="championImagesRow">
+        <span class="championImagesChests">
+            ![Goldmoon Gold Chest Icon](images/goldmoon/chest_gold.png)Gold Chest Icon
+        </span>
+        <span class="championImagesChests">
+            ![Goldmoon Silver Chest Icon](images/goldmoon/chest_silver.png)Silver Chest Icon
         </span>
     </span>
 </span>
