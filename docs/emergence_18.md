@@ -1,8 +1,6 @@
 [Back to Main](index.md)
 
-{% comment %}
 ![Emergence 18 Banner](images/emergence_18/banner.png)
-{% endcomment %}
 
 # Emergence 18
 
@@ -24,32 +22,32 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Golden Epic](images/general/unknown.png)
+            <span class="tooltipHolder">![Golden Epic Icon for Azaka Slot 4](images/emergence_18/ge_712.png)<span class="itemTooltipContents">ID: 712**Beast's Teeth (Azaka)**In Chult, trophies from the jungle are hot commodities.<br><br><span style="color:var(--Flavescent)">Increases the effect of Azaka's Taste for Blood ability by 275%.</span><code>buff_upgrade,275,1234</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Golden Epic**</span>
-            <span style="margin-left:15px">Unknown GE</span>
-            <span style="margin-left:15px">Azaka (Slot ?)</span>
+            <span style="margin-left:15px">Beast's Teeth</span>
+            <span style="margin-left:15px">Azaka (Slot 4)</span>
         </span>
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Golden Epic](images/general/unknown.png)
+            <span class="tooltipHolder">![Golden Epic Icon for Rosie Slot 3](images/emergence_18/ge_972.png)<span class="itemTooltipContents">ID: 972**Honeycombed Beestinger Belt (Rosie)**What's the exact opposite of a chastity belt?<br><br><span style="color:var(--Flavescent)">Increases the effect of Rosie's Sassy ability by 275%. (Prestack)</span><code>buff_upgrade,275,15604,0</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Golden Epic**</span>
-            <span style="margin-left:15px">Unknown GE</span>
-            <span style="margin-left:15px">Tanis (Slot ?)</span>
+            <span style="margin-left:15px">Honeycombed Beestinger Belt</span>
+            <span style="margin-left:15px">Rosie (Slot 3)</span>
         </span>
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Golden Epic](images/general/unknown.png)
+            <span class="tooltipHolder">![Golden Epic Icon for Tanis Slot 4](images/emergence_18/ge_4433.png)<span class="itemTooltipContents">ID: 4433**The Miceram (Tanis)**One of us will rule by day and by night - me. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Focused Effort ability by 100%. (Prestack)</span><code>buff_upgrade,100,21572</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Golden Epic**</span>
-            <span style="margin-left:15px">Unknown GE</span>
-            <span style="margin-left:15px">Rosie (Slot ?)</span>
+            <span style="margin-left:15px">The Miceram</span>
+            <span style="margin-left:15px">Tanis (Slot 4)</span>
         </span>
     </span>
     <span class="emergenceShopTableItem">
@@ -92,6 +90,16 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Everstrong Feat Icon](images/emergence_18/feat_2885.png)<span class="featTooltipContents">ID: 2885**Everstrong (Tanis)**Perhaps I'll shave. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span><code>effect_def,3098</code></span></span>
+        </span>
+        <span class="emergenceShopTableTextColumn">
+            <span style="margin-left:5px">**Feat**</span>
+            <span style="margin-left:15px">Everstrong</span>
+            <span style="margin-left:15px">Tanis</span>
+        </span>
+    </span>
+    <span class="emergenceShopTableItem">
+        <span class="emergenceShopTableIcon">
             <span class="emergenceShopFeatIcon4 tooltipHolder">![Massive Damage Feat Icon](images/emergence_18/feat_2900.png)<span class="featTooltipContents">ID: 2900**Massive Damage (Talin)**Even a giant has to have a weak point.<br><br><span style="color:var(--Flavescent)">Increases the effect of Talin's Spot Weakness ability by 80%.</span><code>buff_upgrade,80,21606</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
@@ -112,15 +120,16 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            ![Unknown Feat Icon](images/general/unknown.png)
+            <span class="tooltipHolder">![Lycanthrope Emergence Chest Icon](images/emergence_18/chest_869.png)<span class="itemTooltipContents">ID: 869**Lycanthrope Emergence Chest**Loot for: Tanis, Azaka, Rosie, Desmond, Kitiara, Laurana, Nerys and Talin<code>"for_crusaders":[182,30,41,96,180,175,37,74]</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Feat**</span>
-            <span style="margin-left:15px">Unknown Feat</span>
-            <span style="margin-left:15px">Tanis</span>
+            <span style="margin-left:5px">**Chest**</span>
+            <span style="margin-left:15px">Lycanthrope Emergence Chest</span>
         </span>
     </span>
 </span>
+
+The Lycanthrope Emergence Chest will contain loot for Tanis, Azaka, Rosie, Desmond, Kitiara, Laurana, Nerys and Talin.
 
 [Back to Top](#top)
 
