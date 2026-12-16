@@ -23,6 +23,160 @@ Below are all the data we have for these reworks.
 
 We know from a leak that there is a new dialogue called "Missions of Tiamat". It was full of placeholder text and graphics though.
 
+# Images
+
+{::nomarkdown}
+
+<div style="display:flex;flex-wrap:wrap;gap:15px;">
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane1
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane1.webp" src="images/trialsLegs/Chest_Arcane1.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane2
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane2.webp" src="images/trialsLegs/Chest_Arcane2.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane3
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane3.webp" src="images/trialsLegs/Chest_Arcane3.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane4
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane4.webp" src="images/trialsLegs/Chest_Arcane4.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane5
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane5.webp" src="images/trialsLegs/Chest_Arcane5.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane6
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane6.webp" src="images/trialsLegs/Chest_Arcane6.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane7
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane7.webp" src="images/trialsLegs/Chest_Arcane7.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Arcane8
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Chest_Arcane8.webp" src="images/trialsLegs/Chest_Arcane8.webp">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Chestreset Inv
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_ChestReset_Inv.png" src="images/trialsLegs/Icon_ChestReset_Inv.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Chestreset
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_ChestReset.png" src="images/trialsLegs/Icon_ChestReset.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Incarnum Inv
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_Incarnum_Inv.png" src="images/trialsLegs/Icon_Incarnum_Inv.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Incarnum
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_Incarnum.png" src="images/trialsLegs/Icon_Incarnum.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Legendaryset Inv
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_LegendarySet_Inv.png" src="images/trialsLegs/Icon_LegendarySet_Inv.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Legendaryset
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_LegendarySet.png" src="images/trialsLegs/Icon_LegendarySet.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Metal Inv
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_Metal_Inv.png" src="images/trialsLegs/Icon_Metal_Inv.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Metal
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_Metal.png" src="images/trialsLegs/Icon_Metal.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Woodandstone Inv
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_WoodandStone_Inv.png" src="images/trialsLegs/Icon_WoodandStone_Inv.png">
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
+  <div style="font-size:0.9em">
+    Woodandstone
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
+    <img alt="Icon_WoodandStone.png" src="images/trialsLegs/Icon_WoodandStone.png">
+  </div>
+</div>
+</div>
+<br>
+
+{:/nomarkdown}
+
 # Text Defines
 
 > "key": "getting_trials_details",  
@@ -161,13 +315,43 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 > "contents": "Total Arcana iLvls"
 
 > "key": "trials2_stat_arcana_disenchanted",  
-> "contents": "Arcama Disenchanted"
+> "contents": "Arcana Disenchanted"
 
 > "key": "trials2_stat_lifetime_incarnum_earned",  
 > "contents": "Lifetime Incarnum Earned"
 
 > "key": "trials2_stat_scales_earned",  
 > "contents": "Scales Earned"
+
+> "key": "trials2_campaign_start_warning",  
+> "contents": "There is less than a day left in the current campaign against Tiamat. You can still start the campaign, complete missions, and earn scales, but you may not have time to fully defeat the evil Queen of Dragons. New campaigns start every Tuesday at noon server time."
+
+> "key": "trials2_stat_active_missions",  
+> "contents": "Active Missions"
+
+> "key": "trials2_stat_next_mission_completion",  
+> "contents": "Next Mission Completion in"
+
+> "key": "trials2_stat_available_missions",  
+> "contents": "Available Missions"
+
+> "key": "trials2_stat_missions_in_queue",  
+> "contents": "Missions in Queue"
+
+> "key": "trials2_stat_next_mission_available",  
+> "contents": "Next Mission Available in"
+
+> "key": "trials2_stat_champions_on_missions",  
+> "contents": "Champions on Missions"
+
+> "key": "trials2_stat_familiars_on_missions",  
+> "contents": "Familiars on Missions"
+
+> "key": "trials2_stat_arcana_on_missions",  
+> "contents": "Arcana on Missions"
+
+> "key": "complete_active_missions",  
+> "contents": "Complete Active Missions"
 
 [Back to Top](#top)
 
