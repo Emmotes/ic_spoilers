@@ -35,23 +35,6 @@ These are feats that were previously released in premium packs and are now sitti
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Cazrin</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Cazrin Family Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2745**Cazrin Family (Cazrin)**You know, I think she loves us. I do! In her own very gross way.<br><br><span style="color:var(--Flavescent)">Increases the effect of Cazrin's Unctuous Uggie ability by 80%.</span><code>buff_upgrade,80,17675</code></span>Cazrin Family
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Cazrin's Unctuous Uggie ability by 80%.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">50,000 Gems</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">16 Dec 2026</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Karlach</span>
         </span>
         <span class="featTableIcon4">
@@ -354,6 +337,23 @@ These are feats that were previously released in premium packs and are now sitti
         </span>
         <span class="featTableDate">
             <span class="featTableInner">09 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Halsin</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Misdirection Icon](images/featicons/stunimmunity.png)<span class="featTooltipContents">ID: 2980**Misdirection (Halsin)**Oak Father protect your servant as I enter this forsaken place...<br><br><span style="color:var(--Flavescent)">Enemies that attempt to attack this Champion will instead attack a different Champion, if possible.</span><code>global_dps_multiplier_mult,100<br>reverse_taunt</code></span>Misdirection
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Enemies that attempt to attack this Champion will instead attack a different Champion, if possible.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">50,000 Gems</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">16 Mar 2027</span>
         </span>
     </span>
 </span>
