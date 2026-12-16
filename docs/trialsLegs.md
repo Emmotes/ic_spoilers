@@ -94,26 +94,10 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Chestreset Inv
-  </div>
-  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_ChestReset_Inv.png" src="images/trialsLegs/Icon_ChestReset_Inv.png">
-  </div>
-</div>
-<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
-  <div style="font-size:0.9em">
     Chestreset
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
     <img alt="Icon_ChestReset.png" src="images/trialsLegs/Icon_ChestReset.png">
-  </div>
-</div>
-<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
-  <div style="font-size:0.9em">
-    Incarnum Inv
-  </div>
-  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_Incarnum_Inv.png" src="images/trialsLegs/Icon_Incarnum_Inv.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
@@ -126,14 +110,6 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Legendaryset Inv
-  </div>
-  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_LegendarySet_Inv.png" src="images/trialsLegs/Icon_LegendarySet_Inv.png">
-  </div>
-</div>
-<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
-  <div style="font-size:0.9em">
     Legendaryset
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
@@ -142,26 +118,10 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Metal Inv
-  </div>
-  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_Metal_Inv.png" src="images/trialsLegs/Icon_Metal_Inv.png">
-  </div>
-</div>
-<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
-  <div style="font-size:0.9em">
     Metal
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
     <img alt="Icon_Metal.png" src="images/trialsLegs/Icon_Metal.png">
-  </div>
-</div>
-<div style="display:flex;flex-direction:column;flex-wrap:wrap;">
-  <div style="font-size:0.9em">
-    Woodandstone Inv
-  </div>
-  <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_WoodandStone_Inv.png" src="images/trialsLegs/Icon_WoodandStone_Inv.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
