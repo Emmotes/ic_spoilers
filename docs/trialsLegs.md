@@ -25,79 +25,91 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
 
 # Images
 
+### Chests
+
 {::nomarkdown}
 
 <div style="display:flex;flex-wrap:wrap;gap:15px;">
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane1
+    Arcane 1
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane1.webp" src="images/trialsLegs/Chest_Arcane1.webp">
+    <img alt="Arcane1.webp" src="images/trialsLegs/Chests/Arcane1.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane2
+    Arcane 2
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane2.webp" src="images/trialsLegs/Chest_Arcane2.webp">
+    <img alt="Arcane2.webp" src="images/trialsLegs/Chests/Arcane2.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane3
+    Arcane 3
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane3.webp" src="images/trialsLegs/Chest_Arcane3.webp">
+    <img alt="Arcane3.webp" src="images/trialsLegs/Chests/Arcane3.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane4
+    Arcane 4
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane4.webp" src="images/trialsLegs/Chest_Arcane4.webp">
+    <img alt="Arcane4.webp" src="images/trialsLegs/Chests/Arcane4.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane5
+    Arcane 5
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane5.webp" src="images/trialsLegs/Chest_Arcane5.webp">
+    <img alt="Arcane5.webp" src="images/trialsLegs/Chests/Arcane5.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane6
+    Arcane 6
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane6.webp" src="images/trialsLegs/Chest_Arcane6.webp">
+    <img alt="Arcane6.webp" src="images/trialsLegs/Chests/Arcane6.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane7
+    Arcane 7
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane7.webp" src="images/trialsLegs/Chest_Arcane7.webp">
+    <img alt="Arcane7.webp" src="images/trialsLegs/Chests/Arcane7.webp">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Arcane8
+    Arcane 8
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Chest_Arcane8.webp" src="images/trialsLegs/Chest_Arcane8.webp">
+    <img alt="Arcane8.webp" src="images/trialsLegs/Chests/Arcane8.webp">
   </div>
 </div>
+</div>
+<br>
+
+{:/nomarkdown}
+
+### Icons
+
+{::nomarkdown}
+
+<div style="display:flex;flex-wrap:wrap;gap:15px;">
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Chestreset
+    Chest Reset
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_ChestReset.png" src="images/trialsLegs/Icon_ChestReset.png">
+    <img alt="ChestReset.png" src="images/trialsLegs/Icons/ChestReset.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
@@ -105,15 +117,15 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
     Incarnum
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_Incarnum.png" src="images/trialsLegs/Icon_Incarnum.png">
+    <img alt="Incarnum.png" src="images/trialsLegs/Icons/Incarnum.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Legendaryset
+    Legendary Set
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_LegendarySet.png" src="images/trialsLegs/Icon_LegendarySet.png">
+    <img alt="LegendarySet.png" src="images/trialsLegs/Icons/LegendarySet.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
@@ -121,15 +133,15 @@ We know from a leak that there is a new dialogue called "Missions of Tiamat". It
     Metal
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_Metal.png" src="images/trialsLegs/Icon_Metal.png">
+    <img alt="Metal.png" src="images/trialsLegs/Icons/Metal.png">
   </div>
 </div>
 <div style="display:flex;flex-direction:column;flex-wrap:wrap;">
   <div style="font-size:0.9em">
-    Woodandstone
+    Wood and Stone
   </div>
   <div style="display:flex;flex-wrap:wrap;align-content:center;justify-content:center;">
-    <img alt="Icon_WoodandStone.png" src="images/trialsLegs/Icon_WoodandStone.png">
+    <img alt="WoodandStone.png" src="images/trialsLegs/Icons/WoodandStone.png">
   </div>
 </div>
 </div>
