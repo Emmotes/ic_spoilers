@@ -66,7 +66,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Moonrise Towers Infiltrator Halsin Skin Portrait](images/premiums/skin_781.png)<span class="itemTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**<img src="images/premiums/skin_781.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
+            <span class="tooltipHolder">![Moonrise Towers Infiltrator Halsin Skin Portrait](images/premiums/skin_781.png)<span class="itemTooltipContents">ID: 781**Moonrise Towers Infiltrator Halsin (Halsin)**<span style="display:flex;flex-direction:row"><img src="images/premiums/skin_781.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"><img src="images/premiums/skin_781-bear.webp" alt="Skin Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Skin**</span>
@@ -75,7 +75,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2980**Misdirection**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Misdirection Feat Portrait](images/featicons/stunimmunity.png)<span class="itemTooltipContents">ID: 2980**Misdirection**Oak Father protect your servant as I enter this forsaken place...<br><br><span style="color:var(--Flavescent)">Enemies that attempt to attack this Champion will instead attack a different Champion, if possible.</span><code>global_dps_multiplier_mult,100<br>reverse_taunt</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -159,12 +159,12 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon2 tooltipHolder">![Selflessness Feat Portrait](images/featicons/globaldps.png)<span class="itemTooltipContents">ID: 1**Selflessness**Aye, a selfless dwarf I am.<br><br><span style="color:var(--Flavescent)">All Champions damage +10%.</span><code>global_dps_multiplier_mult,10</code></span></span>
+            <span class="emergenceShopFeatIcon5 tooltipHolder">![Astral-Touched Tadpole Feat Portrait](images/featicons/astraltouchedtadpole.png)<span class="itemTooltipContents">ID: 2875**Astral-Touched Tadpole**Are you watching, Father?<br><br><span style="color:var(--Flavescent)">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span><code>effect_def,3064</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
-            <span style="margin-left:15px">Selflessness</span>
-            <span style="margin-left:15px">Bruenor</span>
+            <span style="margin-left:15px">Astral-Touched Tadpole</span>
+            <span style="margin-left:15px">Dark Urge</span>
         </span>
     </span>
     <span class="premiumsTableItem">
@@ -407,21 +407,20 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon2 tooltipHolder">![Selflessness Feat Portrait](images/featicons/globaldps.png)<span class="itemTooltipContents">ID: 1**Selflessness**Aye, a selfless dwarf I am.<br><br><span style="color:var(--Flavescent)">All Champions damage +10%.</span><code>global_dps_multiplier_mult,10</code></span></span>
+            <span class="tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2976**Feat**???: 2976</span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
-            <span style="margin-left:15px">Selflessness</span>
-            <span style="margin-left:15px">Bruenor</span>
+            <span style="margin-left:15px">???: 2976</span>
         </span>
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Platinum Tanis Chest Chest Portrait](images/premiums/chests_851.png)<span class="itemTooltipContents">ID: 851**Platinum Tanis Chest**Loot for: Tanis<code>"for_crusaders":[182]</code></span></span>
+            <span class="tooltipHolder">![Platinum Tika Chest Chest Portrait](images/premiums/chests_861.png)<span class="itemTooltipContents">ID: 861**Platinum Tika Chest**Loot for: Tika<code>"for_crusaders":[183]</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Chest**</span>
-            <span style="margin-left:15px">Platinum Tanis Chest</span>
+            <span style="margin-left:15px">Platinum Tika Chest</span>
             <span style="margin-left:15px">x32 (Shinies x2)</span>
         </span>
     </span>
@@ -767,7 +766,7 @@ Contents:
 <span class="premiumsTableRow">
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Unknown Familiar Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 354**Flurry the Young Remorhaz**A centipede-like terror that burrows through snow and ice to ambush smaller creatures that trespass in their territory.</span></span>
+            <span class="tooltipHolder">![Flurry the Young Remorhaz Familiar Portrait](images/premiums/familiar_354.png)<span class="itemTooltipContents">ID: 354**Flurry the Young Remorhaz**A centipede-like terror that burrows through snow and ice to ambush smaller creatures that trespass in their territory.<img src="images/premiums/familiar_354.webp" alt="Familiar Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Familiar**</span>
@@ -924,7 +923,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2981**Standard Affair**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Standard Affair Feat Portrait](images/featicons/dpsallchampions.png)<span class="itemTooltipContents">ID: 2981**Standard Affair**It's easy to blend in when you know the right people.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2527</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -1037,7 +1036,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2982**Imperceptible Approach**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Imperceptible Approach Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2982**Imperceptible Approach**Gotcha! ...Not getting up? Guess they don't want to play anymore!<br><br><span style="color:var(--Flavescent)">Increases the Critical Hit chance bonus of Sheila's Invisible Cloak ability by 80%.</span><code>buff_upgrade,80,16539,0</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -1627,7 +1626,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2907**Harsh Lesson**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Harsh Lesson Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2907**Harsh Lesson**You should listen to your elders.<code>todo<br>DevNote: Buff FA4</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -1810,7 +1809,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2983**Notorious**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Notorious Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2983**Notorious**Don't act like you haven't heard of me.<code>todo<br>DevNote: Buff FA2 pre-stack</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -1881,7 +1880,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2984**Signature Song**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Signature Song Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2984**Signature Song**Time for the main event. Let's rock.<code>todo<br>DevNote: will need an effect string done after her rebalance is complete</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -1952,7 +1951,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2985**Philosophy of Battle**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Philosophy of Battle Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2985**Philosophy of Battle**Unity and intent matter far more than position and skill.<code>todo<br>DevNote: will need an effect string done after his rebalance is complete</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -2023,7 +2022,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2986**Standard Affair**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Standard Affair Feat Portrait](images/featicons/dpsallchampions.png)<span class="itemTooltipContents">ID: 2986**Standard Affair**Ambition is alive and well among mortals, I assure you.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2527</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -2146,7 +2145,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2987**Volo's Ludicrous Lessons**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Volo's Ludicrous Lessons Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2987**Volo's Ludicrous Lessons**Now, to fell a dragon, first one must understand color theory...<br><br><span style="color:var(--Flavescent)">Increases the effect of Volo's Volo's Guide to Combat ability by 80%.</span><code>buff_upgrade,80,16550</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -2285,7 +2284,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2988**Imperious Order**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Imperious Order Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2988**Imperious Order**Follow my commands, and we will live to see the end of this.<br><br><span style="color:var(--Flavescent)">Increases the effect of Ravengard's Position of Power ability by 80%.</span><code>buff_upgrade,80,15029</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -2398,7 +2397,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2989**Showstopper**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Showstopper Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2989**Showstopper**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span><code>buff_upgrade,80,19690</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>
@@ -2469,7 +2468,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unknown Feat Portrait](images/general/unknown.png)<span class="itemTooltipContents">ID: 2990**Unbreakable**</span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Unbreakable Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2990**Unbreakable**It doesn't matter who you are. I will not falter.<br><br><span style="color:var(--Flavescent)">Increases the effect of Anson's Unshakable ability by 80%.</span><code>buff_upgrade,80,18468,0</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>

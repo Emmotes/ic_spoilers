@@ -75,7 +75,7 @@ Upcoming familiars that are found in future premiums or simply listed as unavail
     </span>
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 354**Flurry the Young Remorhaz**A centipede-like terror that burrows through snow and ice to ambush smaller creatures that trespass in their territory.</span></span>
+            <span class="skinTooltipHolder" style="width:max-content">![Flurry the Young Remorhaz Portrait](images/familiars/flurrytheyoungremorhaz.png)<span class="featTooltipContents">ID: 354**Flurry the Young Remorhaz**A centipede-like terror that burrows through snow and ice to ambush smaller creatures that trespass in their territory.<img src="images/familiars/flurrytheyoungremorhaz.webp" alt="Flurry the Young Remorhaz Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
             Flurry the Young Remorhaz

@@ -33,16 +33,33 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Halsin</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2980**Misdirection (Halsin)**</span>Misdirection
+            ![Misdirection Icon](images/featicons/stunimmunity.png)<span class="featTooltipContents">ID: 2980**Misdirection (Halsin)**Oak Father protect your servant as I enter this forsaken place...<br><br><span style="color:var(--Flavescent)">Enemies that attempt to attack this Champion will instead attack a different Champion, if possible.</span><code>global_dps_multiplier_mult,100<br>reverse_taunt</code></span>Misdirection
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Enemies that attempt to attack this Champion will instead attack a different Champion, if possible.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
         </span>
         <span class="featTableDate">
             <span class="featTableInner">16 Dec 2026<br>16 Mar 2027</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Dark Urge</span>
+        </span>
+        <span class="featTableIcon5">
+            ![Astral-Touched Tadpole Icon](images/featicons/astraltouchedtadpole.png)<span class="featTooltipContents">ID: 2875**Astral-Touched Tadpole (Dark Urge)**Are you watching, Father?<br><br><span style="color:var(--Flavescent)">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span><code>effect_def,3064</code></span>Astral-Touched Tadpole
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">1,680 Platinum</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">23 Dec 2026</span>
         </span>
     </span>
     <span class="featTableRow">
@@ -71,6 +88,23 @@ Feats that have already released in a premium pack and are in their exclusivity 
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">Increases the effect of Talin's Spot Weakness ability by 80%.</span>
+        </span>
+        <span class="featTableSource">
+            <span class="featTableInner">Emergence 18</span>
+        </span>
+        <span class="featTableDate">
+            <span class="featTableInner">30 Dec 2026</span>
+        </span>
+    </span>
+    <span class="featTableRow">
+        <span class="featTableChampion">
+            <span class="featTableInner">Tanis</span>
+        </span>
+        <span class="featTableIcon4">
+            ![Everstrong Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2885**Everstrong (Tanis)**Perhaps I'll shave. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span><code>effect_def,3098</code></span>Everstrong
+        </span>
+        <span class="featTableEffect">
+            <span class="featTableInner">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">Emergence 18</span>
@@ -186,10 +220,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Imoen</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2981**Standard Affair (Imoen)**</span>Standard Affair
+            ![Standard Affair Icon](images/featicons/dpsallchampions.png)<span class="featTooltipContents">ID: 2981**Standard Affair (Imoen)**It's easy to blend in when you know the right people.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2527</code></span>Standard Affair
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -220,10 +254,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Sheila</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2982**Imperceptible Approach (Sheila)**</span>Imperceptible Approach
+            ![Imperceptible Approach Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2982**Imperceptible Approach (Sheila)**Gotcha! ...Not getting up? Guess they don't want to play anymore!<br><br><span style="color:var(--Flavescent)">Increases the Critical Hit chance bonus of Sheila's Invisible Cloak ability by 80%.</span><code>buff_upgrade,80,16539,0</code></span>Imperceptible Approach
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the Critical Hit chance bonus of Sheila's Invisible Cloak ability by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -237,10 +271,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Fen</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2902**Deeper Darkness (Fen)**</span>Deeper Darkness
+            ![Deeper Darkness Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2902**Deeper Darkness (Fen)**It's not our power that defines us. It's what we do with it.<br><br><span style="color:var(--Flavescent)">Increases the effect of all Fen's Specializations by 80%.</span><code>buff_upgrades,80,9761,9762</code></span>Deeper Darkness
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the effect of all Fen's Specializations by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -254,10 +288,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Karlach</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2903**Immolation (Karlach)**</span>Immolation
+            ![Immolation Icon](images/featicons/immolation.png)<span class="featTooltipContents">ID: 2903**Immolation (Karlach)**To hells with this. Burn it all down.<br><br><span style="color:var(--Flavescent)">Karlach's attacks deal an additional 1 second of BUD damage every second for 5 seconds.</span><code>immolation,1,5</code></span>Immolation
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Karlach's attacks deal an additional 1 second of BUD damage every second for 5 seconds.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -271,7 +305,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Vi</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2904**Adaptable Ideals (Vi)**</span>Adaptable Ideals
+            ![Adaptable Ideals Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2904**Adaptable Ideals (Vi)**Good? Bad? Doesn't matter. Let's get this job done.<code>todo<br>DevNote: Buff All Specs</code></span>Adaptable Ideals
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -288,10 +322,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Kalix</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2905**Non-Standard Affair (Kalix)**</span>Non-Standard Affair
+            ![Non-Standard Affair Icon](images/featicons/dpsallchampions.png)<span class="featTooltipContents">ID: 2905**Non-Standard Affair (Kalix)**It is the will of the hunter - not the form - that defines us.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2608</code></span>Non-Standard Affair
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the damage of all Champions by 20% for each non-Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -305,10 +339,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Presto</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2906**Standard Affair (Presto)**</span>Standard Affair
+            ![Standard Affair Icon](images/featicons/dpsallchampions.png)<span class="featTooltipContents">ID: 2906**Standard Affair (Presto)**Wow! For a magical world, there sure are a lot of humans!<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2527</code></span>Standard Affair
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -322,7 +356,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Jaheira</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2907**Harsh Lesson (Jaheira)**</span>Harsh Lesson
+            ![Harsh Lesson Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2907**Harsh Lesson (Jaheira)**You should listen to your elders.<code>todo<br>DevNote: Buff FA4</code></span>Harsh Lesson
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -339,7 +373,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Black Viper</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2983**Notorious (Black Viper)**</span>Notorious
+            ![Notorious Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2983**Notorious (Black Viper)**Don't act like you haven't heard of me.<code>todo<br>DevNote: Buff FA2 pre-stack</code></span>Notorious
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -356,7 +390,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Orisha</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2984**Signature Song (Orisha)**</span>Signature Song
+            ![Signature Song Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2984**Signature Song (Orisha)**Time for the main event. Let's rock.<code>todo<br>DevNote: will need an effect string done after her rebalance is complete</code></span>Signature Song
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -373,7 +407,7 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Nrakk</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2985**Philosophy of Battle (Nrakk)**</span>Philosophy of Battle
+            ![Philosophy of Battle Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2985**Philosophy of Battle (Nrakk)**Unity and intent matter far more than position and skill.<code>todo<br>DevNote: will need an effect string done after his rebalance is complete</code></span>Philosophy of Battle
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">???</span>
@@ -390,10 +424,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Gale</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2986**Standard Affair (Gale)**</span>Standard Affair
+            ![Standard Affair Icon](images/featicons/dpsallchampions.png)<span class="featTooltipContents">ID: 2986**Standard Affair (Gale)**Ambition is alive and well among mortals, I assure you.<br><br><span style="color:var(--Flavescent)">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span><code>effect_def,2527</code></span>Standard Affair
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the damage of all Champions by 20% for each Standard species in the formation, stacking additively. Standard species are Aasimar, Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling, Half-Orc, and Half-Elf.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -407,10 +441,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Volo</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2987**Volo's Ludicrous Lessons (Volo)**</span>Volo's Ludicrous Lessons
+            ![Volo's Ludicrous Lessons Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2987**Volo's Ludicrous Lessons (Volo)**Now, to fell a dragon, first one must understand color theory...<br><br><span style="color:var(--Flavescent)">Increases the effect of Volo's Volo's Guide to Combat ability by 80%.</span><code>buff_upgrade,80,16550</code></span>Volo's Ludicrous Lessons
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the effect of Volo's Volo's Guide to Combat ability by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -424,10 +458,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Ravengard</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2988**Imperious Order (Ravengard)**</span>Imperious Order
+            ![Imperious Order Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2988**Imperious Order (Ravengard)**Follow my commands, and we will live to see the end of this.<br><br><span style="color:var(--Flavescent)">Increases the effect of Ravengard's Position of Power ability by 80%.</span><code>buff_upgrade,80,15029</code></span>Imperious Order
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the effect of Ravengard's Position of Power ability by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -441,10 +475,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Trixie</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2989**Showstopper (Trixie)**</span>Showstopper
+            ![Showstopper Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2989**Showstopper (Trixie)**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span><code>buff_upgrade,80,19690</code></span>Showstopper
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -458,10 +492,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Anson</span>
         </span>
         <span class="featTableIcon4">
-            ![Empty Placeholder](images/general/unknown.png)<span class="featTooltipContents">ID: 2990**Unbreakable (Anson)**</span>Unbreakable
+            ![Unbreakable Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2990**Unbreakable (Anson)**It doesn't matter who you are. I will not falter.<br><br><span style="color:var(--Flavescent)">Increases the effect of Anson's Unshakable ability by 80%.</span><code>buff_upgrade,80,18468,0</code></span>Unbreakable
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">???</span>
+            <span class="featTableInner">Increases the effect of Anson's Unshakable ability by 80%.</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -804,23 +838,6 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Tanis</span>
-        </span>
-        <span class="featTableIcon4">
-            ![Everstrong Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2885**Everstrong (Tanis)**Perhaps I'll shave. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span><code>effect_def,3098</code></span>Everstrong
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Tanis' Two Worlds Specialization by 20% for each human Champion in the formation, stacking additively.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">???</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">01 Jan 2032</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Van Richten</span>
         </span>
         <span class="featTableIcon4">
@@ -1144,23 +1161,6 @@ These are the feats that have been filtered out of the list above due to having 
     </span>
     <span class="featTableRow">
         <span class="featTableChampion">
-            <span class="featTableInner">Dark Urge</span>
-        </span>
-        <span class="featTableIcon5">
-            ![Astral-Touched Tadpole Icon](images/featicons/astraltouchedtadpole.png)<span class="featTooltipContents">ID: 2875**Astral-Touched Tadpole (Dark Urge)**Are you watching, Father?<br><br><span style="color:var(--Flavescent)">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span><code>effect_def,3064</code></span>Astral-Touched Tadpole
-        </span>
-        <span class="featTableEffect">
-            <span class="featTableInner">The Dark Urge adds up the total ability scores of himself and all the Champions adjacent to him. He increases the effect of The Urge by 100% for every 25 total ability score he counts, stacking multiplicatively. If he has at least 20 stacks, your formation gains one additional Ceremorphosis stack.</span>
-        </span>
-        <span class="featTableSource">
-            <span class="featTableInner">???</span>
-        </span>
-        <span class="featTableDate">
-            <span class="featTableInner">01 Jan 2032</span>
-        </span>
-    </span>
-    <span class="featTableRow">
-        <span class="featTableChampion">
             <span class="featTableInner">Delina</span>
         </span>
         <span class="featTableIcon5">
@@ -1181,7 +1181,7 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Diana</span>
         </span>
         <span class="featTableIcon5">
-            ![Weekend Warrior Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Weekend Warrior (Diana)**Wow, this week really flew by! <br><br><span style="color:var(--Flavescent)">Diana increases the effect of her Inspire specialization by 100% for each 5% of her current Electrum Chest Scavenger cap that she has collected. If at least 10 Champions qualify for Diana's Inspire specialization, her We'll Be Right Back ability is increased by 20%, ignoring the existing cap. The requirement is reduced by 1 if it's the weekend.</span><code>effect_def,3207</code></span>Weekend Warrior
+            ![Weekend Warrior Icon](images/featicons/diana.png)<span class="featTooltipContents">ID: 3003**Weekend Warrior (Diana)**Wow, this week really flew by!<br><br><span style="color:var(--Flavescent)">Diana increases the effect of her Inspire specialization by 100% for each 5% of her current Electrum Chest Scavenger cap that she has collected. If at least 10 Champions qualify for Diana's Inspire specialization, her We'll Be Right Back ability is increased by 20%, ignoring the existing cap. The requirement is reduced by 1 if it's the weekend.</span><code>effect_def,3207</code></span>Weekend Warrior
         </span>
         <span class="featTableEffect">
             <span class="featTableInner">Diana increases the effect of her Inspire specialization by 100% for each 5% of her current Electrum Chest Scavenger cap that she has collected. If at least 10 Champions qualify for Diana's Inspire specialization, her We'll Be Right Back ability is increased by 20%, ignoring the existing cap. The requirement is reduced by 1 if it's the weekend.</span>
