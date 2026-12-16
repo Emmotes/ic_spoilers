@@ -227,7 +227,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 # Specialisations
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Specialisation: Unknown** (Guess)
+**Specialisation: Friends With Bad People** (Guess)
 > Fen's I've Got You, Friends gains an additional Friends stack for each Evil Champion in the formation.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -272,7 +272,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Specialisation: Unknown** (Guess)
+**Specialisation: Friends With Old People** (Guess)
 > Fen's I've Got You, Friends gains an additional Friends stack for each Champion in the formation who is 100 years old or older.
 <details><summary><em>Raw Data</em></summary>
 <p>
@@ -317,7 +317,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 </div></div>
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
-**Specialisation: Unknown** (Guess)
+**Specialisation: Friends With Sly People** (Guess)
 > Fen's I've Got You, Friends gains an additional Friends stack for each Rogue or Bard Champion in the formation.
 <details><summary><em>Raw Data</em></summary>
 <p>
