@@ -4,28 +4,6 @@
 
 Upcoming real-money shop items.
 
-<div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner rel"><div class="abilityBorderID">ID: 843</div>
-### From the Vault: Gift-Wrapped Mimic Familiar Pack - 1,000 Platinum  
-Date of release: 17 Dec 2026
-
-> Available till the end of the event - From the Vault: Gift-Wrapped Mimic
-
-Contents:
-
-<span class="premiumsTableRow">
-    <span class="premiumsTableItem">
-        <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Gift-Wrapped Mimic Familiar Portrait](images/premiums/familiar_12.png)<span class="itemTooltipContents">ID: 12**Gift-Wrapped Mimic**The reward for participating in the first anniversary event.<img src="images/premiums/familiar_12.webp" alt="Familiar Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="emergenceShopTableTextColumn">
-            <span style="margin-left:5px">**Familiar**</span>
-            <span style="margin-left:15px">Gift-Wrapped Mimic</span>
-        </span>
-    </span>
-</span>
-</div></div>
-
-
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner rel"><div class="abilityBorderID">ID: 795</div>
 ### The Dark Urge's Legendary Feat Pack - 1,680 Platinum  
 Date of release: 23 Dec 2026
