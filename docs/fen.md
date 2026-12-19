@@ -109,7 +109,10 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "stack_func": "per_hero_attribute",
             "post_process_expr": "GetUpgradeAmount(22240,0) / 0.5",
             "show_bonus": true,
-            "total_title": "Mischievous, but Dangerous Buff"
+            "total_title": "Mischievous, but Dangerous Buff",
+            "amount_updated_listeners": [
+                "slot_changed"
+            ]
         }
     ],
     "requirements": "",
