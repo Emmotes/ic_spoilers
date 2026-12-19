@@ -413,7 +413,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
         "owner_use_outgoing_description": true,
         "indexed_effect_properties": true,
         "per_effect_index_bonuses": true,
-        "spec_option_post_apply_info": "non-Good Champions: $num_stacks___2",
+        "spec_option_post_apply_info": "Non-Good Champions: $num_stacks___2",
         "default_bonus_index": 0
     }
 }
