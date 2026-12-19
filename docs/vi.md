@@ -27,7 +27,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **A Good Example** (Guess)
-> Neutral (Good/Evil axis) Champions' damage is increased by 300% for each Good, Acquisitions Incorporated, or "C" Team Champion in the formation, stacking multiplicatively.
+> Neutral (Good/Evil axis) Champions' damage is increased by 400% for each Good, Acquisitions Incorporated, or "C" Team Champion in the formation, stacking multiplicatively.
 
 <span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
 <details><summary><em>Raw Data</em></summary>
@@ -53,12 +53,12 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     },
     "effect_keys": [
         {
-            "effect_string": "pre_stack,300",
+            "effect_string": "pre_stack,400",
             "skip_effect_key_desc": true
         },
         {
             "off_when_benched": true,
-            "effect_string": "hero_dps_multiplier_mult,300",
+            "effect_string": "hero_dps_multiplier_mult,400",
             "amount_expr": "upgrade_amount(22229,0)",
             "targets": [
                 "all"
@@ -189,7 +189,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **I Can't Get No Sass-isfaction** (Guess)
-> Vi gains 1 Sass stack for each second she spends impatiently waiting. A Good Example is increased by 0.33% for each Sass stack, stacking multiplicatively, and Catch and Release's gold bonus is increased by 10% for every 50 Sass stacks, stacking multiplicatively. Sass stacks are capped at 10 times the highest area unlocked in the current adventure.
+> Vi gains 1 Sass stack for each second she spends impatiently waiting. A Good Example is increased by 0.5% for each Sass stack, stacking multiplicatively, and Catch and Release's gold bonus is increased by 10% for every 50 Sass stacks, stacking multiplicatively. Sass stacks are capped at 10 times the highest area unlocked in the current adventure.
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -202,7 +202,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "buff_upgrade,0.33,22229,1",
+            "effect_string": "buff_upgrade,0.5,22229,1",
             "stacks_multiply": true,
             "manual_stacking": true,
             "show_bonus": true,
@@ -232,7 +232,10 @@ Please do me a favour and don't get all melodramatic about what you find here. I
             "amount_func": "mult",
             "stack_func": "per_hero_attribute",
             "post_process_expr": "floor(GetUpgradeStacks(22232, 0) / 50)",
-            "total_title": "Catch and Release Gold Bonus:",
+            "total_title": "Catch and Release Gold Bonus",
+            "show_stacks": false,
+            "hide_stack_description": true,
+            "show_stack_type": true,
             "show_bonus": true
         }
     ],
@@ -269,7 +272,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "change_upgrade_data,22229,0",
+            "effect_string": "change_upgrade_data,22229,1",
             "data": {
                 "filter_targets": [
                     {
@@ -323,7 +326,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
     "effect_keys": [
         {
             "off_when_benched": true,
-            "effect_string": "change_upgrade_data,22229,0",
+            "effect_string": "change_upgrade_data,22229,1",
             "data": {
                 "filter_targets": [
                     {
