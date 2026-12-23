@@ -9,40 +9,6 @@ Skins that are upcoming. Most skins are real money purchases only.
 <span class="skinTableColumn">
     <span class="skinTableRow">
         <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Gingerbread Gromma Portrait](images/skin_portraits/gingerbreadgromma.png)<span class="featTooltipContents">ID: 773**Gingerbread Gromma (Gromma)**<img src="images/skin_models/gingerbreadgromma.webp" alt="Gingerbread Gromma Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Gingerbread Gromma
-        </span>
-        <span class="skinTableSource">
-            Newsletter
-        </span>
-        <span class="skinTableCost">
-            Free
-        </span>
-        <span class="skinTableDate">
-            23 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
-            <span class="skinTooltipHolder" style="width:max-content">![Snow Day Hank Portrait](images/skin_portraits/snowdayhank.png)<span class="featTooltipContents">ID: 772**Snow Day Hank (Hank)**<img src="images/skin_models/snowdayhank.webp" alt="Snow Day Hank Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
-        </span>
-        <span class="skinTableName">
-            Snow Day Hank
-        </span>
-        <span class="skinTableSource">
-            Snow Day Hank Skin & Feat Pack
-        </span>
-        <span class="skinTableCost">
-            1,680p
-        </span>
-        <span class="skinTableDate">
-            23 Dec 2026
-        </span>
-    </span>
-    <span class="skinTableRow">
-        <span class="skinTableIcon">
             <span class="skinTooltipHolder" style="width:max-content">![Frostreaver Laurana Portrait](images/skin_portraits/frostreaverlaurana.png)<span class="featTooltipContents">ID: 760**Frostreaver Laurana (Laurana)**<img src="images/skin_models/frostreaverlaurana.webp" alt="Frostreaver Laurana Model WebP" style="width:auto;height:auto;max-width:min-content;max-height:100%"></span></span>
         </span>
         <span class="skinTableName">
