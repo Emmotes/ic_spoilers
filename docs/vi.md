@@ -29,7 +29,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **A Good Example** (Guess)
 > Neutral (Good/Evil axis) Champions' damage is increased by 400% for each Good, Acquisitions Incorporated, or "C" Team Champion in the formation, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

@@ -178,7 +178,7 @@ Goldmoon will be a new champion in the Grand Revel event on 3 February 2027.
 **Blue Crystal Benediction** (Guess)
 > Goldmoon gains one stack of Benediction for each Champion adjacent to her. She increases the damage of those Champions by 100% for each stack of Benediction she has, stacking multiplicatively. Other abilities also increase her Benediction stacks.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

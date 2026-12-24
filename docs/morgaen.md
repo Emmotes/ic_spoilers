@@ -156,7 +156,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Double Tap** (Guess)
 > If neither of Môrgæn's arrows kill her target, the effect of Friends In Wealth is increased by 100%, stacking multiplicatively up to 20 times and resetting when completing a boss area.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

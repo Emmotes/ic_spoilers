@@ -135,7 +135,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **I've Got You, Friends** (Guess)
 > Fen gains a Friends stack for each Champion in the formation that is a member of the Black Dice Society, and an additional stack for each Champion in the formation with a WIS score of 15 or higher. For each Friends stack, the effect of Mischievous but Dangerous is increased by 100%, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

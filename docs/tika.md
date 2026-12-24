@@ -283,6 +283,8 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 <div markdown="1" class="abilityBorder"><div markdown="1" class="abilityBorderInner">
 **Spirited Defiance** (Guess)
 > When Tika attacks an enemy that has attacked a Champion in the formation or been on screen for at least 15 seconds, that enemy gains a Defiance stack. Each Defiance stack causes that enemy to take 100% additional damage from all Champions' attacks, stacking multiplicatively to a maximum of 10 stacks.
+
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -927,7 +929,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 **Humble Heroes** (Guess)
 > Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation with a total ability score of 78 or less, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -993,7 +995,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 **Hearty Heroes** (Guess)
 > Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation with a Constitution score of 13 or higher, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -1059,7 +1061,7 @@ Tika Waylan will be a new champion in the Wintershield event on 6 January 2027.
 **Hometown Heroes** (Guess)
 > Tika increases the effect of her Order Up! and Spirited Defiance abilities by 100% for each Champion in the formation who belongs to the Heroes of the Lance affiliation, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

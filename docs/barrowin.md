@@ -77,7 +77,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Blessed Hammer** (Guess)
 > Barrowin gains a stack of Blessed Hammer for each Champion in the formation who has an equal or higher base attack cooldown. Champions who attack twice as slow as Barrowin provide an additional stack. Champions who attack three times as slow as Barrowin provide another additional stack. Champions who attack four times as slow as Barrowin provide a third additional stack. For each stack, the damage of all Champions behind Barrowin is increased by $(active_upgrade_value 21680,0)%, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

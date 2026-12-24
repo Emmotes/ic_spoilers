@@ -29,7 +29,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Frosty Friendship** (Guess)
 > Gazrick increases the damage of all Champions in a snowflake shape (his column and in the 2 diagonal lines intersecting his formation slot) by 100%. This effect is increased by 100% for each Champion affected by this ability, stacking multiplicatively, and for each Champion affected by this ability the effect on them is increased by 400% for each slot away from Gazrick they are, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>

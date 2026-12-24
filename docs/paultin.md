@@ -74,7 +74,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Magical Secrets** (Guess)
 > Paultin gains one stack of Magical Secrets for each Champion adjacent to him. The damage of Champions not adjacent to Paultin is increased by 100% for each Magical Secrets stack, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -273,7 +273,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Specialisation: Stronger Together** (Guess)
 > Increase the effect of Magical Secrets by 100% for each member of the Wafflecrew, C-Team, or Acquisitions Incorporated in the formation, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -324,7 +324,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Specialisation: Play That Tune** (Guess)
 > Increase the effect of Magical Secrets by 100% for each Bard or Champion with a CHA score of 16 or higher in the formation, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
@@ -375,7 +375,7 @@ Please do me a favour and don't get all melodramatic about what you find here. I
 **Specialisation: Simons Dream** (Guess)
 > Increase the effect of Magical Secrets by 100% for each non-Good Champion in the formation, stacking multiplicatively.
 
-<span style="font-size:1.2em;">ⓘ</span> *Note: This ability is prestack.*
+<span style="font-size:1.2em;">ⓘ</span> *Note: This ability has a prestack component.*
 <details><summary><em>Raw Data</em></summary>
 <p>
 <pre>
