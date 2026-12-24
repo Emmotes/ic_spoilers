@@ -32,7 +32,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Golden Epic Icon for Rosie Slot 3](images/emergence_18/ge_972.png)<span class="itemTooltipContents">ID: 972**Honeycombed Beestinger Belt (Rosie)**What's the exact opposite of a chastity belt?<br><br><span style="color:var(--Flavescent)">Increases the effect of Rosie's Sassy ability by 275%. (Prestack)</span><code>buff_upgrade,275,15604,0</code></span></span>
+            <span class="tooltipHolder">![Golden Epic Icon for Rosie Slot 3](images/emergence_18/ge_972.png)<span class="itemTooltipContents">ID: 972**Honeycombed Beestinger Belt (Rosie)**What's the exact opposite of a chastity belt?<br><br><span style="color:var(--Flavescent)">Increases the effect of Rosie's Sassy ability by 275%. (Buffs the Prestack of Sassy)</span><code>buff_upgrade,275,15604,0</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Golden Epic**</span>
@@ -42,7 +42,7 @@ We know the next Emergence event will be Lycanthropes and that it will start on 
     </span>
     <span class="emergenceShopTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="tooltipHolder">![Golden Epic Icon for Tanis Slot 4](images/emergence_18/ge_4433.png)<span class="itemTooltipContents">ID: 4433**The Miceram (Tanis)**One of us will rule by day and by night - me. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Focused Effort ability by 100%. (Prestack)</span><code>buff_upgrade,100,21572</code></span></span>
+            <span class="tooltipHolder">![Golden Epic Icon for Tanis Slot 4](images/emergence_18/ge_4433.png)<span class="itemTooltipContents">ID: 4433**The Miceram (Tanis)**One of us will rule by day and by night - me. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Focused Effort ability by 100%. (Buffs the Prestack of Focused Effort)</span><code>buff_upgrade,100,21572</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Golden Epic**</span>

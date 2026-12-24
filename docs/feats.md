@@ -424,10 +424,10 @@ Feats that have already released in a premium pack and are in their exclusivity 
             <span class="featTableInner">Trixie</span>
         </span>
         <span class="featTableIcon4">
-            ![Showstopper Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2989**Showstopper (Trixie)**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span><code>buff_upgrade,80,19690</code></span>Showstopper
+            ![Showstopper Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2989**Showstopper (Trixie)**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Buffs the Prestack of Ultimate Undoing)</span><code>buff_upgrade,80,19690</code></span>Showstopper
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Buffs the Prestack of Ultimate Undoing)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">1,680 Platinum<br>50,000 Gems</span>
@@ -892,10 +892,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Regis</span>
         </span>
         <span class="featTableIcon4">
-            ![Amplified Exhultation Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2647**Amplified Exhultation (Regis)**That'll do it! Now we're having fun!<br><br><span style="color:var(--Flavescent)">Increases the effect of Regis's Ruby Amplification ability by 80%. (Prestack)</span><code>buff_upgrade,80,21591</code></span>Amplified Exhultation
+            ![Amplified Exhultation Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2647**Amplified Exhultation (Regis)**That'll do it! Now we're having fun!<br><br><span style="color:var(--Flavescent)">Increases the effect of Regis's Ruby Amplification ability by 80%. (Buffs the Prestack of Ruby Amplification)</span><code>buff_upgrade,80,21591</code></span>Amplified Exhultation
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Regis's Ruby Amplification ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Regis's Ruby Amplification ability by 80%. (Buffs the Prestack of Ruby Amplification)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1300,10 +1300,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Anson</span>
         </span>
         <span class="featTableIcon4">
-            ![Deep Thoughts Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2428**Deep Thoughts (Anson)**True mastery is a continuous cutting motion.<br><br><span style="color:var(--Flavescent)">Increases the effect of Anson's Combat Trance ability by 40%. (Prestack)</span><code>buff_upgrade,40,18472,0</code></span>Deep Thoughts
+            ![Deep Thoughts Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2428**Deep Thoughts (Anson)**True mastery is a continuous cutting motion.<br><br><span style="color:var(--Flavescent)">Increases the effect of Anson's Combat Trance ability by 40%. (Buffs the Prestack of Combat Trance)</span><code>buff_upgrade,40,18472,0</code></span>Deep Thoughts
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Anson's Combat Trance ability by 40%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Anson's Combat Trance ability by 40%. (Buffs the Prestack of Combat Trance)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>
@@ -1929,10 +1929,10 @@ These are the feats that have been filtered out of the list above due to having 
             <span class="featTableInner">Gromma</span>
         </span>
         <span class="featTableIcon4">
-            ![Still Spry Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1759**Still Spry (Gromma)**Just need to stretch a bit, and then I'll win this race.<br><br><span style="color:var(--Flavescent)">Increases the effect of Gromma's Runnin' With The Youngin's ability by 80%. (Prestack)</span><code>buff_upgrade,80,14876,0</code></span>Still Spry
+            ![Still Spry Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1759**Still Spry (Gromma)**Just need to stretch a bit, and then I'll win this race.<br><br><span style="color:var(--Flavescent)">Increases the effect of Gromma's Runnin' With The Youngin's ability by 80%. (Buffs the Prestack of Runnin' With The Youngin's)</span><code>buff_upgrade,80,14876,0</code></span>Still Spry
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Gromma's Runnin' With The Youngin's ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Gromma's Runnin' With The Youngin's ability by 80%. (Buffs the Prestack of Runnin' With The Youngin's)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">???</span>

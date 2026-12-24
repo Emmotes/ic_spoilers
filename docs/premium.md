@@ -2149,7 +2149,7 @@ Contents:
     </span>
     <span class="premiumsTableItem">
         <span class="emergenceShopTableIcon">
-            <span class="emergenceShopFeatIcon4 tooltipHolder">![Showstopper Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2989**Showstopper**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Prestack)</span><code>buff_upgrade,80,19690</code></span></span>
+            <span class="emergenceShopFeatIcon4 tooltipHolder">![Showstopper Feat Portrait](images/featicons/upgradefa.png)<span class="itemTooltipContents">ID: 2989**Showstopper**Are they watching? They are!? FINALLY!<br><br><span style="color:var(--Flavescent)">Increases the effect of Trixie's Ultimate Undoing ability by 80%. (Buffs the Prestack of Ultimate Undoing)</span><code>buff_upgrade,80,19690</code></span></span>
         </span>
         <span class="emergenceShopTableTextColumn">
             <span style="margin-left:5px">**Feat**</span>

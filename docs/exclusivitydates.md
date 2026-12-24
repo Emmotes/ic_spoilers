@@ -55,10 +55,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Morte</span>
         </span>
         <span class="featTableIcon4">
-            ![Bawdy Bone-Box Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2811**Bawdy Bone-Box (Morte)**Oh, Morte. Do you ever tire of being improper? ~Fall-from-Grace<br><br><span style="color:var(--Flavescent)">Increases the effect of Morte's Biting Wit ability by 80%. (Prestack)</span><code>buff_upgrade,80,20955</code></span>Bawdy Bone-Box
+            ![Bawdy Bone-Box Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2811**Bawdy Bone-Box (Morte)**Oh, Morte. Do you ever tire of being improper? ~Fall-from-Grace<br><br><span style="color:var(--Flavescent)">Increases the effect of Morte's Biting Wit ability by 80%. (Buffs the Prestack of Biting Wit)</span><code>buff_upgrade,80,20955</code></span>Bawdy Bone-Box
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Morte's Biting Wit ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Morte's Biting Wit ability by 80%. (Buffs the Prestack of Biting Wit)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -89,10 +89,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Kitiara</span>
         </span>
         <span class="featTableIcon4">
-            ![Total Eclipse Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2801**Total Eclipse (Kitiara)**You are a woman still, Kitiara. You love... And you hurt. ~Lord Soth<br><br><span style="color:var(--Flavescent)">Increases the effect of Kitiara's Specializations by 80%. (Prestack)</span><code>buff_upgrades,80,20602,20603,20604</code></span>Total Eclipse
+            ![Total Eclipse Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2801**Total Eclipse (Kitiara)**You are a woman still, Kitiara. You love... And you hurt. ~Lord Soth<br><br><span style="color:var(--Flavescent)">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Loyal to Her Past, Loyal to Herself and Loyal to Darkness)</span><code>buff_upgrades,80,20602,20603,20604</code></span>Total Eclipse
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Kitiara's Specializations by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Loyal to Her Past, Loyal to Herself and Loyal to Darkness)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -259,10 +259,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Tanis</span>
         </span>
         <span class="featTableIcon4">
-            ![Improvised Tactics Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2879**Improvised Tactics (Tanis)**My decision was made a long time ago, Kitiara. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span><code>buff_upgrade,80,21571</code></span>Improvised Tactics
+            ![Improvised Tactics Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2879**Improvised Tactics (Tanis)**My decision was made a long time ago, Kitiara. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Well-Rounded ability by 80%. (Buffs the Prestack of Well-Rounded)</span><code>buff_upgrade,80,21571</code></span>Improvised Tactics
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Tanis' Well-Rounded ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Tanis' Well-Rounded ability by 80%. (Buffs the Prestack of Well-Rounded)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -276,10 +276,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Krull</span>
         </span>
         <span class="featTableIcon4">
-            ![Hell's Glory Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2781**Hell's Glory (Krull)**I fight, and I kill, in Arkhan's name. But the pleasure of the act? All mine.<br><br><span style="color:var(--Flavescent)">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span><code>buff_upgrade,80,21581</code></span>Hell's Glory
+            ![Hell's Glory Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2781**Hell's Glory (Krull)**I fight, and I kill, in Arkhan's name. But the pleasure of the act? All mine.<br><br><span style="color:var(--Flavescent)">Increases the effect of Krull's Arkhan's Army ability by 80%. (Buffs the Prestack of Arkhan's Army)</span><code>buff_upgrade,80,21581</code></span>Hell's Glory
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Krull's Arkhan's Army ability by 80%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Krull's Arkhan's Army ability by 80%. (Buffs the Prestack of Arkhan's Army)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -327,10 +327,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Shadowheart</span>
         </span>
         <span class="featTableIcon4">
-            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shadowheart's Specializations by 100%. (Prestack)</span><code>buff_upgrade,100,13279,4<br>buff_upgrade,100,13280,1<br>buff_upgrade,100,13281,1</code></span>Burden of Knowledge
+            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Guidance, Sister of Darkness and Find Yourself)</span><code>buff_upgrade,100,13279,4<br>buff_upgrade,100,13280,1<br>buff_upgrade,100,13281,1</code></span>Burden of Knowledge
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Shadowheart's Specializations by 100%. (Prestack)</span>
+            <span class="featTableInner">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Guidance, Sister of Darkness and Find Yourself)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -467,7 +467,7 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Ezmerelda Slot 3](images/exclusivities/ge_8862.png)<span class="itemTooltipContents">ID: 1668**Dagger of Lathander (Ezmerelda)**Let the Morninglord light a new dawn throughout Barovia!<br><br><span style="color:var(--Flavescent)">Increases the effect of Ezmerelda's Training Montage ability by 275%. (Prestack)</span><code>buff_upgrade,275,15037,0</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Ezmerelda Slot 3](images/exclusivities/ge_8862.png)<span class="itemTooltipContents">ID: 1668**Dagger of Lathander (Ezmerelda)**Let the Morninglord light a new dawn throughout Barovia!<br><br><span style="color:var(--Flavescent)">Increases the effect of Ezmerelda's Training Montage ability by 275%. (Buffs the Prestack of Training Montage)</span><code>buff_upgrade,275,15037,0</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -871,7 +871,7 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Rosie Slot 3](images/exclusivities/ge_5156.png)<span class="itemTooltipContents">ID: 972**Honeycombed Beestinger Belt (Rosie)**What's the exact opposite of a chastity belt?<br><br><span style="color:var(--Flavescent)">Increases the effect of Rosie's Sassy ability by 275%. (Prestack)</span><code>buff_upgrade,275,15604,0</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Rosie Slot 3](images/exclusivities/ge_5156.png)<span class="itemTooltipContents">ID: 972**Honeycombed Beestinger Belt (Rosie)**What's the exact opposite of a chastity belt?<br><br><span style="color:var(--Flavescent)">Increases the effect of Rosie's Sassy ability by 275%. (Buffs the Prestack of Sassy)</span><code>buff_upgrade,275,15604,0</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -881,7 +881,7 @@ For Emergences - the items added will remain in the Thayan Enclave until the fol
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Tanis Slot 4](images/exclusivities/ge_31575.png)<span class="itemTooltipContents">ID: 4433**The Miceram (Tanis)**One of us will rule by day and by night - me. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Focused Effort ability by 100%. (Prestack)</span><code>buff_upgrade,100,21572</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Tanis Slot 4](images/exclusivities/ge_31575.png)<span class="itemTooltipContents">ID: 4433**The Miceram (Tanis)**One of us will rule by day and by night - me. ~Tanis<br><br><span style="color:var(--Flavescent)">Increases the effect of Tanis' Focused Effort ability by 100%. (Buffs the Prestack of Focused Effort)</span><code>buff_upgrade,100,21572</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -1389,7 +1389,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Harmony Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1169**Harmony (Birdsong)**Just keep it going!<br><br><span style="color:var(--Flavescent)">Increases the effect of Birdsong's Crescendo ability by 80%. (Prestack)</span><code>buff_upgrade,80,10776</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Harmony Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1169**Harmony (Birdsong)**Just keep it going!<br><br><span style="color:var(--Flavescent)">Increases the effect of Birdsong's Crescendo ability by 80%. (Buffs the Prestack of Crescendo)</span><code>buff_upgrade,80,10776</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -1831,7 +1831,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Very Important Person Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1424**Very Important Person (Valentine)**I had to put in an appearance.<br><br><span style="color:var(--Flavescent)">Increases the effect of Valentine's Socialite ability by 80%. (Prestack)</span><code>buff_upgrade,80,8147</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Very Important Person Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1424**Very Important Person (Valentine)**I had to put in an appearance.<br><br><span style="color:var(--Flavescent)">Increases the effect of Valentine's Socialite ability by 80%.</span><code>buff_upgrade,80,8147</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -1869,7 +1869,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Lae'zel Slot 3](images/exclusivities/ge_20257.png)<span class="itemTooltipContents">ID: 3061**Token of Vlaakith (Lae'zel)**The engraving on the back reads: 'Vlaakith'ka sivim hrath krash'ht'<br><br><span style="color:var(--Flavescent)">Increases the effect of Lae'zel's Ceremorphosis ability by 275%. (Prestack)</span><code>buff_upgrade,275,12114</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Lae'zel Slot 3](images/exclusivities/ge_20257.png)<span class="itemTooltipContents">ID: 3061**Token of Vlaakith (Lae'zel)**The engraving on the back reads: 'Vlaakith'ka sivim hrath krash'ht'<br><br><span style="color:var(--Flavescent)">Increases the effect of Lae'zel's Ceremorphosis ability by 275%. (Buffs the Prestack of Ceremorphosis)</span><code>buff_upgrade,275,12114</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -1975,7 +1975,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Training Montage Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1448**Training Montage (Evelyn)**That was great! Now let's do that 400 more times, and it will be perfect!<br><br><span style="color:var(--Flavescent)">Increases the effect of Evelyn's Lathander's Grace ability by 80%. (Prestack)</span><code>buff_upgrade,80,12209</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Training Montage Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1448**Training Montage (Evelyn)**That was great! Now let's do that 400 more times, and it will be perfect!<br><br><span style="color:var(--Flavescent)">Increases the effect of Evelyn's Lathander's Grace ability by 80%. (Buffs the Prestack of Lathander's Grace)</span><code>buff_upgrade,80,12209</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -1985,7 +1985,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Official Fan Club Card Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1229**Official Fan Club Card (Jim)**I'm Jim Darkmagic and YOUR NAME HERE is my #1 fan!<br><br><span style="color:var(--Flavescent)">Increases the pre-stack effect of Jim's Fan Club ability by 80%. (Prestack)</span><code>buff_upgrade,80,20143,0</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Official Fan Club Card Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1229**Official Fan Club Card (Jim)**I'm Jim Darkmagic and YOUR NAME HERE is my #1 fan!<br><br><span style="color:var(--Flavescent)">Increases the pre-stack effect of Jim's Fan Club ability by 80%. (Buffs the Prestack of Fan Club)</span><code>buff_upgrade,80,20143,0</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -1995,7 +1995,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Motivational Keynote Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1447**Motivational Keynote (Omin)**It's been proven that listening to me can make me richer.<br><br><span style="color:var(--Flavescent)">Increases the effect of Omin's Specializations by 80%. (Prestack)</span><code>buff_upgrades,80,20163,20164,20165</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Motivational Keynote Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1447**Motivational Keynote (Omin)**It's been proven that listening to me can make me richer.<br><br><span style="color:var(--Flavescent)">Increases the effect of Omin's Specializations by 80%. (Buffs the Prestack of Form Ranks, Favored Friends and Long Term Investments)</span><code>buff_upgrades,80,20163,20164,20165</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -2192,7 +2192,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Jang Sao Slot 5](images/exclusivities/ge_21172.png)<span class="itemTooltipContents">ID: 3333**Lunation (Jang Sao)**All of time and space, within your imagination<br><br><span style="color:var(--Flavescent)">Increases the effect of Jang Sao's first set of Specializations by 100%. (Prestack)</span><code>buff_upgrades,100,21248,21249</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Jang Sao Slot 5](images/exclusivities/ge_21172.png)<span class="itemTooltipContents">ID: 3333**Lunation (Jang Sao)**All of time and space, within your imagination<br><br><span style="color:var(--Flavescent)">Increases the effect of Jang Sao's first set of Specializations by 100%. (Buffs the Prestack of Wisdom of the Ages and Speed of Shooting Stars)</span><code>buff_upgrades,100,21248,21249</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -2298,7 +2298,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Centered Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1259**Centered (Nrakk)**There is no solution through rage.<br><br><span style="color:var(--Flavescent)">Increases the effect of Nrakk's Ki Master ability by 80%. (Prestack)</span><code>buff_upgrade,80,13001</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Centered Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1259**Centered (Nrakk)**There is no solution through rage.<br><br><span style="color:var(--Flavescent)">Increases the effect of Nrakk's Ki Master ability by 80%. (Buffs the Prestack of Ki Master)</span><code>buff_upgrade,80,13001</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -2561,7 +2561,7 @@ This is the list of recurring events that have had their exclusivity period end.
             <span class="postSeasonTableRowContents">
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon3 tooltipHolder">![Puzzling Answers Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1433**Puzzling Answers (Shaka)**The answer you get may not be the answer you need.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Riddling Rivals ability by 40%. (Prestack)</span><code>buff_upgrade,40,13419</code></span></span>
+                        <span class="emergenceShopFeatIcon3 tooltipHolder">![Puzzling Answers Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1433**Puzzling Answers (Shaka)**The answer you get may not be the answer you need.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Riddling Rivals ability by 40%. (Indirectly Prestack Through Riddling Rivals)</span><code>buff_upgrade,40,13419</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -2601,7 +2601,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Riddles Within Riddles Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1635**Riddles Within Riddles (Shaka)**There is far more to this than you might think.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Riddling Rivals ability by 80%. (Prestack)</span><code>buff_upgrade,80,13419</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Riddles Within Riddles Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1635**Riddles Within Riddles (Shaka)**There is far more to this than you might think.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Riddling Rivals ability by 80%. (Indirectly Prestack Through Riddling Rivals)</span><code>buff_upgrade,80,13419</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -2706,7 +2706,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Shaka Slot 5](images/exclusivities/ge_10342.png)<span class="itemTooltipContents">ID: 1892**Locket of the Rivals (Shaka)**It holds an image of my family.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Feast or Famine ability by 275%. (Prestack)</span><code>buff_upgrade,275,13418</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Shaka Slot 5](images/exclusivities/ge_10342.png)<span class="itemTooltipContents">ID: 1892**Locket of the Rivals (Shaka)**It holds an image of my family.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shaka's Feast or Famine ability by 275%. (Indirectly Prestack Through Feast or Famine)</span><code>buff_upgrade,275,13418</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -2838,7 +2838,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Dynaheir Slot 5](images/exclusivities/ge_22299.png)<span class="itemTooltipContents">ID: 3453**Old Empires Fire Wine (Dynaheir)**The decanter is for Minsc. The glass is all I require.<br><br><span style="color:var(--Flavescent)">Increases the effect of Dynaheir's specializations by 100%. (Prestack)</span><code>buff_upgrades,100,13879,13880,13881</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Dynaheir Slot 5](images/exclusivities/ge_22299.png)<span class="itemTooltipContents">ID: 3453**Old Empires Fire Wine (Dynaheir)**The decanter is for Minsc. The glass is all I require.<br><br><span style="color:var(--Flavescent)">Increases the effect of Dynaheir's specializations by 100%. (Indirectly Prestack Through Circle Magic)</span><code>buff_upgrades,100,13879,13880,13881</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
@@ -3066,7 +3066,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Aeon Slot 3](images/exclusivities/ge_23720.png)<span class="itemTooltipContents">ID: 3565**Bigby's Beneficent Bracelet (Aeon)**A recent gift from back home. Somewhere I haven't been in a long, long time.<br><br><span style="color:var(--Flavescent)">Increases the effect of Aeon's Uncover Weakness ability by 275%. (Prestack)</span><code>buff_upgrade,275,15197,0</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Aeon Slot 3](images/exclusivities/ge_23720.png)<span class="itemTooltipContents">ID: 3565**Bigby's Beneficent Bracelet (Aeon)**A recent gift from back home. Somewhere I haven't been in a long, long time.<br><br><span style="color:var(--Flavescent)">Increases the effect of Aeon's Uncover Weakness ability by 275%. (Buffs the Prestack of Uncover Weakness)</span><code>buff_upgrade,275,15197,0</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
