@@ -89,10 +89,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Kitiara</span>
         </span>
         <span class="featTableIcon4">
-            ![Total Eclipse Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2801**Total Eclipse (Kitiara)**You are a woman still, Kitiara. You love... And you hurt. ~Lord Soth<br><br><span style="color:var(--Flavescent)">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Kitiara's First Specializations)</span><code>buff_upgrades,80,20602,20603,20604</code></span>Total Eclipse
+            ![Total Eclipse Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2801**Total Eclipse (Kitiara)**You are a woman still, Kitiara. You love... And you hurt. ~Lord Soth<br><br><span style="color:var(--Flavescent)">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Kitiara's Specializations)</span><code>buff_upgrades,80,20602,20603,20604</code></span>Total Eclipse
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Kitiara's First Specializations)</span>
+            <span class="featTableInner">Increases the effect of Kitiara's Specializations by 80%. (Buffs the Prestack of Kitiara's Specializations)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -327,10 +327,10 @@ These are feats that were previously released in premium packs and are now sitti
             <span class="featTableInner">Shadowheart</span>
         </span>
         <span class="featTableIcon4">
-            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Shadowheart's First Specializations)</span><code>buff_upgrade,100,13279,4<br>buff_upgrade,100,13280,1<br>buff_upgrade,100,13281,1</code></span>Burden of Knowledge
+            ![Burden of Knowledge Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 2778**Burden of Knowledge (Shadowheart)**Some memories are inescapable - they're burned into you.<br><br><span style="color:var(--Flavescent)">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Shadowheart's Specializations)</span><code>buff_upgrade,100,13279,4<br>buff_upgrade,100,13280,1<br>buff_upgrade,100,13281,1</code></span>Burden of Knowledge
         </span>
         <span class="featTableEffect">
-            <span class="featTableInner">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Shadowheart's First Specializations)</span>
+            <span class="featTableInner">Increases the effect of Shadowheart's Specializations by 100%. (Buffs the Prestack of Shadowheart's Specializations)</span>
         </span>
         <span class="featTableSource">
             <span class="featTableInner">50,000 Gems</span>
@@ -1995,7 +1995,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Motivational Keynote Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1447**Motivational Keynote (Omin)**It's been proven that listening to me can make me richer.<br><br><span style="color:var(--Flavescent)">Increases the effect of Omin's Specializations by 80%. (Buffs the Prestack of Omin's First Specializations)</span><code>buff_upgrades,80,20163,20164,20165</code></span></span>
+                        <span class="emergenceShopFeatIcon4 tooltipHolder">![Motivational Keynote Feat Icon](images/featicons/upgradefa.png)<span class="featTooltipContents">ID: 1447**Motivational Keynote (Omin)**It's been proven that listening to me can make me richer.<br><br><span style="color:var(--Flavescent)">Increases the effect of Omin's Specializations by 80%. (Buffs the Prestack of Omin's Specializations)</span><code>buff_upgrades,80,20163,20164,20165</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Feat**</span>
@@ -2838,7 +2838,7 @@ This is the list of recurring events that have had their exclusivity period end.
                 </span>
                 <span class="postSeasonTableRowContentsItem">
                     <span class="emergenceShopTableIcon">
-                        <span class="tooltipHolder">![Golden Epic Icon for Dynaheir Slot 5](images/exclusivities/ge_22299.png)<span class="itemTooltipContents">ID: 3453**Old Empires Fire Wine (Dynaheir)**The decanter is for Minsc. The glass is all I require.<br><br><span style="color:var(--Flavescent)">Increases the effect of Dynaheir's specializations by 100%. (Indirectly Prestack Through Dynaheir's First Specializations)</span><code>buff_upgrades,100,13879,13880,13881</code></span></span>
+                        <span class="tooltipHolder">![Golden Epic Icon for Dynaheir Slot 5](images/exclusivities/ge_22299.png)<span class="itemTooltipContents">ID: 3453**Old Empires Fire Wine (Dynaheir)**The decanter is for Minsc. The glass is all I require.<br><br><span style="color:var(--Flavescent)">Increases the effect of Dynaheir's specializations by 100%. (Indirectly Prestack Through Dynaheir's Specializations)</span><code>buff_upgrades,100,13879,13880,13881</code></span></span>
                     </span>
                     <span class="emergenceShopTableTextColumn">
                         <span style="margin-left:5px">**Golden Epic**</span>
