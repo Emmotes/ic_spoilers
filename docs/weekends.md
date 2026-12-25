@@ -7,54 +7,6 @@ Here are the upcoming weekends with their *estimated* dates - the *estimated* pu
 <span class="weekendsTableColumn">
     <span class="weekendTableRow">
         <span class="weekendTableIcon">
-            <img src="images/weekends/859.png">
-            <span class="weekendTooltipContents">ID: 859**Gold Dragonclaw Chest**Loot for: Celeste, Calliope, Gromma, Diana and Kitiara<code>"for_crusaders":[2,5,16,148,180]</code></span>
-        </span>
-        <span class="weekendTableMain">
-            <span class="weekendTableTitleRow">
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    **Dragonrider**
-                </span>
-                <span class="weekendTableContents" style="font-size:1.3em">
-                    25 December 2026
-                </span>
-            </span>
-            <span class="weekendTableContentBlock">
-                <span class="weekendTableReward">
-                    <span class="weekendTableContents" style="padding-top:5px">
-                        Assumed Reward:
-                    </span>
-                    <span class="weekendTableContents">
-                        Golden Epic for Kitiara
-                    </span>
-                </span>
-                <span class="weekendTableChampions">
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/celeste.png')">
-                        <span class="weekendTableChampionNameplate">Celeste</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 2**Celeste**Increases the effect of Celeste's Crusader's Mantle ability by 200%.<code>buff_upgrade,200,24</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/calliope.png')">
-                        <span class="weekendTableChampionNameplate">Calliope</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 5**Calliope**Increases the effect of Calliope's Bardic Inspiration ability by 200%.<code>buff_upgrade,200,71</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/gromma.png')">
-                        <span class="weekendTableChampionNameplate">Gromma</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 16**Gromma Nander**</span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/diana.png')">
-                        <span class="weekendTableChampionNameplate">Diana</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 148**Diana**Increases the effect of Diana's Inspire: Acrobatic Assault, Inspire: Fledgling Fury and Inspire: Modest Might by 200%.<code>buff_upgrades,200,14791,14793,14792</code></span>
-                    </span>
-                    <span class="weekendTableChampion weekendTableIcon" style="background-image:url('images/portraits/kitiara.png')">
-                        <span class="weekendTableChampionNameplate">Kitiara</span>
-                        <span class="weekendTooltipContents" style="font-size:1.3em">ID: 180**Kitiara Uth Matar**Increases the effect of Kitiara's Merciless Resolve ability by 200%.<code>buff_upgrade,200,20597</code></span>
-                    </span>
-                </span>
-            </span>
-        </span>
-    </span>
-    <span class="weekendTableRow">
-        <span class="weekendTableIcon">
             <img src="images/weekends/864.png">
             <span class="weekendTooltipContents">ID: 864**Gold Banded Chest**Loot for: Minsc, Jarlaxle, Tanis, Flint and Tasslehoff<code>"for_crusaders":[7,4,182,178,174]</code></span>
         </span>
